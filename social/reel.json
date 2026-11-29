@@ -1,50 +1,50 @@
 {
- "date": "2026-11-28",
- "trade": "كهرباء",
+ "date": "2026-11-29",
+ "trade": "تكييف",
  "scenes": [
   {
-   "text": "انقطاع الكهرباء في وقت حرج",
-   "say": "عازم ضيوفك بالمدينة وفجأة طفت الكهرباء وانحرجت مرة",
-   "icon": "bolt",
-   "key": "الكهرباء",
+   "text": "علامات تدل إن الفريون يهرب",
+   "say": "علامتين لو شفتها بمكيفك يعني فريونك يهرب الحين",
+   "icon": "ac",
+   "key": "علامات تدل إن الفريون يهرب",
    "label": "",
-   "broll": "darkness",
-   "visual": "A close-up of a person flipping a light switch repeatedly in a dark room."
+   "broll": "air conditioner",
+   "visual": "Close-up of a modern split air conditioning unit running smoothly."
   },
   {
-   "text": "أرقام لا ترد ومواعيد وهمية",
-   "say": "والمشكلة قعدت تدور أرقام واللي ما يرد أو يماطل بالمواعيد",
-   "icon": "clock",
-   "key": "مواعيد",
-   "label": "العناء",
-   "broll": "phone",
-   "visual": "Fast scrolling through a phone contact list with many unnamed numbers."
+   "text": "ثلج على المواسير النحاس",
+   "say": "لو شفت ثلج على الماسورة الرفيعة هذا هو الدليل الأول",
+   "icon": "alert",
+   "key": "ثلج على المواسير النحاس",
+   "label": "العلامة الأولى",
+   "broll": "copper pipe",
+   "visual": "Close-up of thin copper pipes behind the AC unit with visible ice build-up."
   },
   {
-   "text": "فني المنجز ينقذ الموقف",
-   "say": "لكن من الرابط في البايو جاك فني خلص شغلك وبيض وجهك",
-   "icon": "check",
-   "key": "المنجز",
-   "label": "الحل",
+   "text": "فني المنجز يفحص قبل التعبئة",
+   "say": "فني يجي يعبي ويمشي لكن فني المنجز يفحص مكان التهريب",
+   "icon": "wrench",
+   "key": "فني المنجز يفحص قبل التعبئة",
+   "label": "العلامة الثانية",
    "broll": "technician",
-   "visual": "A technician wearing a tool belt examining an electrical breaker box with a flashlight."
+   "visual": "Technician using a pressure gauge to check AC lines professionally."
   },
   {
    "kind": "services",
-   "text": "فنيّ لكل شيء في بيتك",
+   "text": "بيتك كله في طلب واحد",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
+   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "لا تتعب نفسك تدوّر",
-   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
+   "text": "بيتك يستاهل راحة بالك",
+   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
   }
  ]
 }
