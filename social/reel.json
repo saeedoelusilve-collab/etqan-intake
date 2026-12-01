@@ -1,50 +1,50 @@
 {
- "date": "2026-11-30",
- "trade": "أجهزة كهربائية",
+ "date": "2026-12-02",
+ "trade": "تبليط",
  "scenes": [
   {
-   "text": "غرفتك الـ VIP معطلة؟",
-   "say": "أنت مدير فندق وغرفتك الـ في آي بي مقفلة بسبب التماس كهرباء.",
-   "icon": "building",
-   "key": "معطلة",
+   "text": "تركيب البلاط بدون فواصل غلطة",
+   "say": "كثير يطلبون تلزيق البلاط ببعضه عشان الشكل بس",
+   "icon": "tile",
+   "key": "غلطة",
    "label": "",
-   "broll": "hotel room",
-   "visual": "A close-up of a luxury hotel room door with an out-of-service sign."
+   "broll": "cracked floor",
+   "visual": "close-up of ceramic tiles popping up and cracking from the floor"
   },
   {
-   "text": "خسارة يومية وفني لا يرد",
-   "say": "والمشكلة فني حراج ما يرد وكل ليلة يضيع عليك دخل الغرفة.",
-   "icon": "clock",
-   "key": "خسارة",
-   "label": "الخسارة",
-   "broll": "smartphone",
-   "visual": "Hand scrolling through phone contacts with many missed outgoing calls."
+   "text": "حرارة الصيف تفجر بلاط بيتك",
+   "say": "لكن مع حر المدينة يتمدد البلاط وتسمع صوت انفجاره فجأة",
+   "icon": "thermo",
+   "key": "حرارة",
+   "label": "الخرافة",
+   "broll": "heat waves",
+   "visual": "intense sun shimmering over a house roof in Medina"
   },
   {
-   "text": "اطلب فني أجهزة من المنجز",
-   "say": "الحل تطلب فني من المنجز يخلصك وترجع الغرفة جاهزة للضيوف.",
-   "icon": "bolt",
-   "key": "المنجز",
-   "label": "الحل",
-   "broll": "technician",
-   "visual": "Technician using a multimeter to check a coffee machine and wall socket."
+   "text": "فواصل التمدد تحمي أرضية بيتك",
+   "say": "الحل فني من المنجز يوزن فواصل التمدد وفاصل صغير يحميك سنين",
+   "icon": "check",
+   "key": "تحمي",
+   "label": "الحقيقة",
+   "broll": "tile spacer",
+   "visual": "hands of a technician placing plastic spacers between floor tiles"
   },
   {
    "kind": "services",
-   "text": "كل ما يحتاجه بيتك",
+   "text": "بيتك كله في طلب واحد",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
+   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "طلب واحد.. والفني يتواصل معك",
-   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
+   "text": "بيتك يستاهل راحة بالك",
+   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
   }
  ]
 }
