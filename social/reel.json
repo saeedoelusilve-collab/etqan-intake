@@ -1,50 +1,50 @@
 {
- "date": "2026-12-02",
- "trade": "تبليط",
+ "date": "2026-12-03",
+ "trade": "دهان",
  "scenes": [
   {
-   "text": "تركيب البلاط بدون فواصل غلطة",
-   "say": "كثير يطلبون تلزيق البلاط ببعضه عشان الشكل بس",
-   "icon": "tile",
-   "key": "غلطة",
+   "text": "اتفاق انهار في لحظة",
+   "say": "أبو ريان اتفق مع دهان ولما كشط الجدار غير السعر",
+   "icon": "paint",
+   "key": "اتفاق انهار في لحظة",
    "label": "",
-   "broll": "cracked floor",
-   "visual": "close-up of ceramic tiles popping up and cracking from the floor"
+   "broll": "paint roller",
+   "visual": "close-up of a hand using a scraper to remove old paint from a wall"
   },
   {
-   "text": "حرارة الصيف تفجر بلاط بيتك",
-   "say": "لكن مع حر المدينة يتمدد البلاط وتسمع صوت انفجاره فجأة",
-   "icon": "thermo",
-   "key": "حرارة",
-   "label": "الخرافة",
-   "broll": "heat waves",
-   "visual": "intense sun shimmering over a house roof in Medina"
+   "text": "مماطلة وبيت مليان غبار",
+   "say": "المشكلة طلب مبالغ زيادة والبيت صار كله غبار وحالته صعبة",
+   "icon": "alert",
+   "key": "مماطلة وبيت مليان غبار",
+   "label": "المشكلة",
+   "broll": "dust",
+   "visual": "low angle shot of a messy room with dust and unfinished walls"
   },
   {
-   "text": "فواصل التمدد تحمي أرضية بيتك",
-   "say": "الحل فني من المنجز يوزن فواصل التمدد وفاصل صغير يحميك سنين",
+   "text": "المنجز يريحك من التعب",
+   "say": "لكن الحل مع المنجز جا فني التزم بالسعر وخلص الشغل وريحنا",
    "icon": "check",
-   "key": "تحمي",
-   "label": "الحقيقة",
-   "broll": "tile spacer",
-   "visual": "hands of a technician placing plastic spacers between floor tiles"
+   "key": "المنجز يريحك من التعب",
+   "label": "الحل",
+   "broll": "building",
+   "visual": "professional hands applying a smooth white coat of paint with a roller"
   },
   {
    "kind": "services",
-   "text": "بيتك كله في طلب واحد",
+   "text": "كل ما يحتاجه بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
+   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "بيتك يستاهل راحة بالك",
-   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
+   "text": "طلب واحد.. والفني يتواصل معك",
+   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
   }
  ]
 }
