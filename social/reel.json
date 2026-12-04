@@ -1,50 +1,50 @@
 {
- "date": "2026-12-03",
- "trade": "دهان",
+ "date": "2026-12-04",
+ "trade": "كل الخدمات",
  "scenes": [
   {
-   "text": "اتفاق انهار في لحظة",
-   "say": "أبو ريان اتفق مع دهان ولما كشط الجدار غير السعر",
-   "icon": "paint",
-   "key": "اتفاق انهار في لحظة",
+   "text": "شرار في طبلون الكهرباء!",
+   "say": "نص الليل وطبلون الكهرباء فجأة يطلع شرار انتبه تلمسه",
+   "icon": "bolt",
+   "key": "شرار",
    "label": "",
+   "broll": "electrical panel",
+   "visual": "close up of a home electrical circuit breaker panel with visible sparks"
+  },
+  {
+   "text": "السخان يهرب موية بالبيت؟",
+   "say": "لو السخان يهرب موية ومغرق البيت اطلب المنجز يلحقك",
+   "icon": "drop",
+   "key": "يهرب",
+   "label": "الحقيقة",
+   "broll": "water heater",
+   "visual": "close up of a leaking water heater valve with water dripping slowly"
+  },
+  {
+   "text": "جدد دهان بيتك الحين",
+   "say": "الحين وقت الدهان خل بيتك يواجه وتراه يفتح النفس",
+   "icon": "paint",
+   "key": "دهان",
+   "label": "النصيحة",
    "broll": "paint roller",
-   "visual": "close-up of a hand using a scraper to remove old paint from a wall"
-  },
-  {
-   "text": "مماطلة وبيت مليان غبار",
-   "say": "المشكلة طلب مبالغ زيادة والبيت صار كله غبار وحالته صعبة",
-   "icon": "alert",
-   "key": "مماطلة وبيت مليان غبار",
-   "label": "المشكلة",
-   "broll": "dust",
-   "visual": "low angle shot of a messy room with dust and unfinished walls"
-  },
-  {
-   "text": "المنجز يريحك من التعب",
-   "say": "لكن الحل مع المنجز جا فني التزم بالسعر وخلص الشغل وريحنا",
-   "icon": "check",
-   "key": "المنجز يريحك من التعب",
-   "label": "الحل",
-   "broll": "building",
-   "visual": "professional hands applying a smooth white coat of paint with a roller"
+   "visual": "a professional paint roller applying light beige paint to a smooth wall"
   },
   {
    "kind": "services",
-   "text": "كل ما يحتاجه بيتك",
+   "text": "فنيّ لكل شيء في بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
+   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "طلب واحد.. والفني يتواصل معك",
-   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
+   "text": "لا تتعب نفسك تدوّر",
+   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
   }
  ]
 }
