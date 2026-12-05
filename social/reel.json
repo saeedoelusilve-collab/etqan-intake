@@ -1,50 +1,50 @@
 {
- "date": "2026-12-04",
- "trade": "كل الخدمات",
+ "date": "2026-12-05",
+ "trade": "سمنت بورد",
  "scenes": [
   {
-   "text": "شرار في طبلون الكهرباء!",
-   "say": "نص الليل وطبلون الكهرباء فجأة يطلع شرار انتبه تلمسه",
-   "icon": "bolt",
-   "key": "شرار",
+   "text": "هل ملحقك مبني سمنت بورد؟",
+   "say": "أنت متأكد أن جدار ملحقك سمنت بورد ولا جبس عادي",
+   "icon": "alert",
+   "key": "سمنت",
    "label": "",
-   "broll": "electrical panel",
-   "visual": "close up of a home electrical circuit breaker panel with visible sparks"
+   "broll": "wall",
+   "visual": "Close-up of fine cracks appearing on an outdoor board wall."
   },
   {
-   "text": "السخان يهرب موية بالبيت؟",
-   "say": "لو السخان يهرب موية ومغرق البيت اطلب المنجز يلحقك",
-   "icon": "drop",
-   "key": "يهرب",
-   "label": "الحقيقة",
-   "broll": "water heater",
-   "visual": "close up of a leaking water heater valve with water dripping slowly"
+   "text": "تسرب المطر كشف غش الفني",
+   "say": "والمشكلة طارق طنش التشققات لين اختفى الفني ودخلت موية المطر",
+   "icon": "hammer",
+   "key": "غش",
+   "label": "الغش",
+   "broll": "hammer",
+   "visual": "Hands touching a damaged damp board wall outdoors."
   },
   {
-   "text": "جدد دهان بيتك الحين",
-   "say": "الحين وقت الدهان خل بيتك يواجه وتراه يفتح النفس",
-   "icon": "paint",
-   "key": "دهان",
-   "label": "النصيحة",
-   "broll": "paint roller",
-   "visual": "a professional paint roller applying light beige paint to a smooth wall"
+   "text": "فني المنجز ركب سمنت مقاوم",
+   "say": "لكن لما طلب من المنجز جا فني شاطر وركب سمنت بورد صح",
+   "icon": "check",
+   "key": "المنجز",
+   "label": "الحل",
+   "broll": "building",
+   "visual": "Technician securely installing a new exterior cement board panel."
   },
   {
    "kind": "services",
-   "text": "فنيّ لكل شيء في بيتك",
+   "text": "بيتك كله في طلب واحد",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
+   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "لا تتعب نفسك تدوّر",
-   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
+   "text": "بيتك يستاهل راحة بالك",
+   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
   }
  ]
 }
