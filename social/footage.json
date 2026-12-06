@@ -1728,6 +1728,45 @@
    "src": "Pixabay",
    "tags": "ruins, house, burnt, burned, building, water, wall, broken",
    "added": "2026-11-26"
+  },
+  {
+   "id": "pb29303",
+   "kind": "video",
+   "trade": "حدادة",
+   "desc": "Rusted decorative metal window frame",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2019/11/20/29303-374868312_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2019/11/20/29303-374868312_small.jpg",
+   "credit": "caelan",
+   "src": "Pixabay",
+   "tags": "abandoned, train, station, architecture, old, broken, building, forget, ruin, decay, past, dilapidated, hall, graffiti, track, railway, rust, travel, mood, atmosphere, spain, park, keep, out, beware",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "pb42062",
+   "kind": "video",
+   "trade": "حدادة",
+   "desc": "Rusted metal ladder with steps",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2020/06/14/42062-431422968_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/06/14/42062-431422968_small.jpg",
+   "credit": "Matthias_Groeneveld",
+   "src": "Pixabay",
+   "tags": "abandoned, rust, stairs, old, broken, rusted, ruin",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "pb31137",
+   "kind": "video",
+   "trade": "حدادة",
+   "desc": "Angle grinder grinding metal sparks",
+   "score": 8,
+   "url": "https://cdn.pixabay.com/video/2020/01/10/31137-384523232_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/01/10/31137-384523232_small.jpg",
+   "credit": "3632036",
+   "src": "Pixabay",
+   "tags": "hot rod, ford, custom, automobile, car, vehicle, vintage, classic, retro, chrome, power, american, engine, drive, transportation, auto, truck, rust, 1950s",
+   "added": "2026-12-06"
   }
  ]
 }

@@ -1,50 +1,50 @@
 {
- "date": "2026-12-05",
- "trade": "سمنت بورد",
+ "date": "2026-12-06",
+ "trade": "حدادة",
  "scenes": [
   {
-   "text": "هل ملحقك مبني سمنت بورد؟",
-   "say": "أنت متأكد أن جدار ملحقك سمنت بورد ولا جبس عادي",
+   "text": "علامتان في باب الحوش تحذرانك",
+   "say": "علامتين لو شفتها في باب الحوش انتبه منها",
    "icon": "alert",
-   "key": "سمنت",
+   "key": "علامتان",
    "label": "",
-   "broll": "wall",
-   "visual": "Close-up of fine cracks appearing on an outdoor board wall."
+   "broll": "gate",
+   "visual": "close-up of rusty metal gate hinge outdoors"
   },
   {
-   "text": "تسرب المطر كشف غش الفني",
-   "say": "والمشكلة طارق طنش التشققات لين اختفى الفني ودخلت موية المطر",
+   "text": "صرير القفل يعني ميلان الباب",
+   "say": "أولها صرير القفل يعني الباب مايل وممكن يطيح",
+   "icon": "door",
+   "key": "القفل",
+   "label": "العلامة الأولى",
+   "broll": "door lock",
+   "visual": "hands trying to turn a key in tight rusty metal lock"
+  },
+  {
+   "text": "بودرة الصدأ تأكل المفصلة السفلية",
+   "say": "وثانيها بودرة الصدأ بالمفصلة والمنجز يصلحها قبل يخرب يومك",
    "icon": "hammer",
-   "key": "غش",
-   "label": "الغش",
-   "broll": "hammer",
-   "visual": "Hands touching a damaged damp board wall outdoors."
-  },
-  {
-   "text": "فني المنجز ركب سمنت مقاوم",
-   "say": "لكن لما طلب من المنجز جا فني شاطر وركب سمنت بورد صح",
-   "icon": "check",
-   "key": "المنجز",
-   "label": "الحل",
-   "broll": "building",
-   "visual": "Technician securely installing a new exterior cement board panel."
+   "key": "الصدأ",
+   "label": "العلامة الثانية",
+   "broll": "rust",
+   "visual": "rusty metal hinge with brown powder flakes on ground"
   },
   {
    "kind": "services",
-   "text": "بيتك كله في طلب واحد",
+   "text": "كل ما يحتاجه بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
+   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "بيتك يستاهل راحة بالك",
-   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
+   "text": "طلب واحد.. والفني يتواصل معك",
+   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
   }
  ]
 }
