@@ -1,50 +1,50 @@
 {
- "date": "2026-12-06",
- "trade": "حدادة",
+ "date": "2026-12-07",
+ "trade": "بناء ولياسة",
  "scenes": [
   {
-   "text": "علامتان في باب الحوش تحذرانك",
-   "say": "علامتين لو شفتها في باب الحوش انتبه منها",
+   "text": "زوار الفندق وصلوا وجدار الاستقبال مكسور!",
+   "say": "باص الزوار بيوصل وعمال النقل كسروا جدار الاستقبال",
    "icon": "alert",
-   "key": "علامتان",
+   "key": "الاستقبال",
    "label": "",
-   "broll": "gate",
-   "visual": "close-up of rusty metal gate hinge outdoors"
+   "broll": "damaged wall",
+   "visual": "close-up of broken plaster pieces on a reception desk wall"
   },
   {
-   "text": "صرير القفل يعني ميلان الباب",
-   "say": "أولها صرير القفل يعني الباب مايل وممكن يطيح",
-   "icon": "door",
-   "key": "القفل",
-   "label": "العلامة الأولى",
-   "broll": "door lock",
-   "visual": "hands trying to turn a key in tight rusty metal lock"
+   "text": "تأخر الفني يهدد تقييمات الفندق",
+   "say": "فني حراج وعد وما جاء والتقييمات تبدأ تطيح",
+   "icon": "clock",
+   "key": "الفني",
+   "label": "المشكلة",
+   "broll": "broken brick",
+   "visual": "close-up of damaged concrete blocks lying on the tiles"
   },
   {
-   "text": "بودرة الصدأ تأكل المفصلة السفلية",
-   "say": "وثانيها بودرة الصدأ بالمفصلة والمنجز يصلحها قبل يخرب يومك",
+   "text": "المنجز رمم الجدار بسرعة وإتقان",
+   "say": "طلب فني من المنجز ورمم المدخل لان الانطباع الأول ما يتعوض",
    "icon": "hammer",
-   "key": "الصدأ",
-   "label": "العلامة الثانية",
-   "broll": "rust",
-   "visual": "rusty metal hinge with brown powder flakes on ground"
+   "key": "المنجز",
+   "label": "الحل",
+   "broll": "plastering wall",
+   "visual": "close-up of hands applying fresh plaster using a trowel"
   },
   {
    "kind": "services",
-   "text": "كل ما يحتاجه بيتك",
+   "text": "فنيّ لكل شيء في بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
+   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "طلب واحد.. والفني يتواصل معك",
-   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
+   "text": "لا تتعب نفسك تدوّر",
+   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
   }
  ]
 }
