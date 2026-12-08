@@ -1,50 +1,50 @@
 {
- "date": "2026-12-07",
- "trade": "بناء ولياسة",
+ "date": "2026-12-08",
+ "trade": "سباكة",
  "scenes": [
   {
-   "text": "زوار الفندق وصلوا وجدار الاستقبال مكسور!",
-   "say": "باص الزوار بيوصل وعمال النقل كسروا جدار الاستقبال",
-   "icon": "alert",
-   "key": "الاستقبال",
+   "text": "الضيوف في الطريق ولي المغسلة مكسور",
+   "say": "الساعة تسع والضيوف في الطريق وفجأة انكسر لي المغسلة",
+   "icon": "drop",
+   "key": "المغسلة",
    "label": "",
-   "broll": "damaged wall",
-   "visual": "close-up of broken plaster pieces on a reception desk wall"
+   "broll": "burst pipe",
+   "visual": "Close-up of water leaking from a broken flexible hose under a sink"
   },
   {
-   "text": "تأخر الفني يهدد تقييمات الفندق",
-   "say": "فني حراج وعد وما جاء والتقييمات تبدأ تطيح",
-   "icon": "clock",
-   "key": "الفني",
-   "label": "المشكلة",
-   "broll": "broken brick",
-   "visual": "close-up of damaged concrete blocks lying on the tiles"
+   "text": "المياه وصلت المجلس ولا أحد يجيب",
+   "say": "المشكلة الموية وصلت المجلس وكل ما كلمت فني ما يرد",
+   "icon": "alert",
+   "key": "المجلس",
+   "label": "الخطر",
+   "broll": "flooded floor",
+   "visual": "Water spreading quickly across a wooden parquet floor"
   },
   {
-   "text": "المنجز رمم الجدار بسرعة وإتقان",
-   "say": "طلب فني من المنجز ورمم المدخل لان الانطباع الأول ما يتعوض",
-   "icon": "hammer",
+   "text": "المنجز يحل أزمتك بضغطة زر",
+   "say": "لكن بضغطة زر في المنجز يوصل الفني ويصلحها وتبيض الوجه",
+   "icon": "wrench",
    "key": "المنجز",
    "label": "الحل",
-   "broll": "plastering wall",
-   "visual": "close-up of hands applying fresh plaster using a trowel"
+   "broll": "plumbing tools",
+   "visual": "Hands picking up a plumbing wrench from a toolkit"
   },
   {
    "kind": "services",
-   "text": "فنيّ لكل شيء في بيتك",
+   "text": "بيتك كله في طلب واحد",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
+   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "لا تتعب نفسك تدوّر",
-   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
+   "text": "بيتك يستاهل راحة بالك",
+   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
   }
  ]
 }

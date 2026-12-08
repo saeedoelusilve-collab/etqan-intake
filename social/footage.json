@@ -1767,6 +1767,45 @@
    "src": "Pixabay",
    "tags": "hot rod, ford, custom, automobile, car, vehicle, vintage, classic, retro, chrome, power, american, engine, drive, transportation, auto, truck, rust, 1950s",
    "added": "2026-12-06"
+  },
+  {
+   "id": "pb1958",
+   "kind": "video",
+   "trade": "سباكة",
+   "desc": "water flowing from a shower head",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2016/01/19/1958-152339838_medium.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2016/01/19/1958-152339838_small.jpg",
+   "credit": "mirada2833",
+   "src": "Pixabay",
+   "tags": "showerhead, shower, water, water-stream, spray, bathroom, tile, bathing, hygiene, cleanliness, washing, rinsing, plumbing, fixture, indoor, home, flow, close-up, refreshment, daily-routine",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "pb2805",
+   "kind": "video",
+   "trade": "سباكة",
+   "desc": "water dripping from a tap faucet",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2016/04/15/2805-162943479_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2016/04/15/2805-162943479_small.jpg",
+   "credit": "Luiz-Jorge-Artista",
+   "src": "Pixabay",
+   "tags": "faucet, tap, water, drip, leak, sink, basin, plumbing, water-waste, water-conservation, water-scarcity, drop, chrome, metal, white, close-up, household, maintenance, environment, resource",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "pb34475",
+   "kind": "video",
+   "trade": "تبليط",
+   "desc": "Mop cleaning a modern tiled floor",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2020/03/28/34475-402606925_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/03/28/34475-402606925_small.jpg",
+   "credit": "amuns99",
+   "src": "Pixabay",
+   "tags": "sneaker, shoe, sock, foot, removing, doorway, entryway, welcome, indoors, home, arrival, routine, footwear, clothing, floor, tile, white, casual, person, comfort, changing, lace-up",
+   "added": "2026-12-08"
   }
  ]
 }
