@@ -1,50 +1,50 @@
 {
- "date": "2026-12-08",
- "trade": "سباكة",
+ "date": "2026-12-09",
+ "trade": "كهرباء",
  "scenes": [
   {
-   "text": "الضيوف في الطريق ولي المغسلة مكسور",
-   "say": "الساعة تسع والضيوف في الطريق وفجأة انكسر لي المغسلة",
-   "icon": "drop",
-   "key": "المغسلة",
-   "label": "",
-   "broll": "burst pipe",
-   "visual": "Close-up of water leaking from a broken flexible hose under a sink"
-  },
-  {
-   "text": "المياه وصلت المجلس ولا أحد يجيب",
-   "say": "المشكلة الموية وصلت المجلس وكل ما كلمت فني ما يرد",
+   "text": "65% من حرائق البيوت سببها هذا!",
+   "say": "خمسة وستين بالمية من حرائق البيت سببها هالشي بالكهرباء.",
    "icon": "alert",
-   "key": "المجلس",
-   "label": "الخطر",
-   "broll": "flooded floor",
-   "visual": "Water spreading quickly across a wooden parquet floor"
+   "key": "حرائق",
+   "label": "",
+   "broll": "electrical panel",
+   "visual": "Close-up of a home electrical circuit breaker panel."
   },
   {
-   "text": "المنجز يحل أزمتك بضغطة زر",
-   "say": "لكن بضغطة زر في المنجز يوصل الفني ويصلحها وتبيض الوجه",
-   "icon": "wrench",
-   "key": "المنجز",
-   "label": "الحل",
-   "broll": "plumbing tools",
-   "visual": "Hands picking up a plumbing wrench from a toolkit"
+   "text": "رفع أمبير القاطع أكبر خطأ",
+   "say": "والمشكلة أغلب الناس يرفعون أمبير القاطع عشان السخان والدفاية ما يطفون.",
+   "icon": "bolt",
+   "key": "القاطع",
+   "label": "الخرافة",
+   "broll": "circuit breaker",
+   "visual": "A electrician hand touching a large breaker switch inside a box."
+  },
+  {
+   "text": "الأسلاك تسخن والقاطع لا يفصل",
+   "say": "لكن كذا الأسلاك تسخن بالجدار وما يفصل، وفني المنجز يفحصها صح.",
+   "icon": "flame",
+   "key": "الأسلاك",
+   "label": "الحقيقة",
+   "broll": "burnt wire",
+   "visual": "Close-up of damaged melted electrical wiring behind a socket."
   },
   {
    "kind": "services",
-   "text": "بيتك كله في طلب واحد",
+   "text": "كل ما يحتاجه بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
+   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "بيتك يستاهل راحة بالك",
-   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
+   "text": "طلب واحد.. والفني يتواصل معك",
+   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
   }
  ]
 }
