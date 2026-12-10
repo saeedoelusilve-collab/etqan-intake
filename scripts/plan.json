@@ -188,7 +188,8 @@
     "trade": "مبلط",
     "district": "الخالدية",
     "topic": "مبلط في حي الخالدية بالمدينة المنورة — المشاكل الشائعة وكيفية التعامل معها",
-    "done": false
+    "done": true,
+    "publishedAt": "2026-12-10"
   },
   {
     "slug": "painter-khalidia",
