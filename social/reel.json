@@ -1,50 +1,50 @@
 {
- "date": "2026-12-09",
- "trade": "كهرباء",
+ "date": "2026-12-10",
+ "trade": "تكييف",
  "scenes": [
   {
-   "text": "65% من حرائق البيوت سببها هذا!",
-   "say": "خمسة وستين بالمية من حرائق البيت سببها هالشي بالكهرباء.",
+   "text": "فني واحد عطل مشروعك",
+   "say": "تخيل بيتك في المدينة واقف، والسبب فني واحد سحب عليك.",
    "icon": "alert",
-   "key": "حرائق",
+   "key": "فني",
    "label": "",
-   "broll": "electrical panel",
-   "visual": "Close-up of a home electrical circuit breaker panel."
+   "broll": "building",
+   "visual": "wide shot of an unfinished building interior with construction debris"
   },
   {
-   "text": "رفع أمبير القاطع أكبر خطأ",
-   "say": "والمشكلة أغلب الناس يرفعون أمبير القاطع عشان السخان والدفاية ما يطفون.",
-   "icon": "bolt",
-   "key": "القاطع",
-   "label": "الخرافة",
-   "broll": "circuit breaker",
-   "visual": "A electrician hand touching a large breaker switch inside a box."
+   "text": "العمال ينتظرون والوقت يضيع",
+   "say": "المشكلة المليس والدهان ينتظرونه، والوقت يروح وأنت تلاحق وراه.",
+   "icon": "clock",
+   "key": "ينتظرون",
+   "label": "المشكلة",
+   "broll": "construction",
+   "visual": "close up of a tea cup on a wooden plank at a construction site"
   },
   {
-   "text": "الأسلاك تسخن والقاطع لا يفصل",
-   "say": "لكن كذا الأسلاك تسخن بالجدار وما يفصل، وفني المنجز يفحصها صح.",
-   "icon": "flame",
-   "key": "الأسلاك",
+   "text": "المنجز يوفر فنيي التكييف",
+   "say": "بطلب من المنجز جاك الفني الصح، البيت اللي يتأسس صح يريحك عمر.",
+   "icon": "ac",
+   "key": "المنجز",
    "label": "الحقيقة",
-   "broll": "burnt wire",
-   "visual": "Close-up of damaged melted electrical wiring behind a socket."
+   "broll": "fan",
+   "visual": "close up of a technician hands connecting copper pipes"
   },
   {
    "kind": "services",
-   "text": "كل ما يحتاجه بيتك",
+   "text": "فنيّ لكل شيء في بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
+   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "طلب واحد.. والفني يتواصل معك",
-   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
+   "text": "لا تتعب نفسك تدوّر",
+   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
   }
  ]
 }
