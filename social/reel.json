@@ -1,50 +1,75 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "trade": "تكييف",
  "scenes": [
   {
-   "text": "فني واحد عطل مشروعك",
-   "say": "تخيل بيتك في المدينة واقف، والسبب فني واحد سحب عليك.",
-   "icon": "alert",
-   "key": "فني",
-   "label": "",
-   "broll": "building",
-   "visual": "wide shot of an unfinished building interior with construction debris"
-  },
-  {
-   "text": "العمال ينتظرون والوقت يضيع",
-   "say": "المشكلة المليس والدهان ينتظرونه، والوقت يروح وأنت تلاحق وراه.",
-   "icon": "clock",
-   "key": "ينتظرون",
-   "label": "المشكلة",
-   "broll": "construction",
-   "visual": "close up of a tea cup on a wooden plank at a construction site"
-  },
-  {
-   "text": "المنجز يوفر فنيي التكييف",
-   "say": "بطلب من المنجز جاك الفني الصح، البيت اللي يتأسس صح يريحك عمر.",
    "icon": "ac",
-   "key": "المنجز",
-   "label": "الحقيقة",
-   "broll": "fan",
-   "visual": "close up of a technician hands connecting copper pipes"
+   "key": "وقف",
+   "label": "",
+   "broll": [
+    "air conditioner",
+    "split air conditioner"
+   ],
+   "visual": "indoor split air conditioner on a wall",
+   "text": "الضيوف جايين والمكيف وقف",
+   "say": "الساعة عشرة بالليل، الضيوف بعد ساعة، والمكيف فجأة وقف.",
+   "gen": "traditional Saudi majlis at night with floor cushions, a white split air conditioner on the wall switched off, warm lamps, a coffee dallah on a tray"
+  },
+  {
+   "icon": "phone",
+   "key": "يرد",
+   "label": "المشكلة",
+   "broll": [
+    "air conditioning",
+    "hvac"
+   ],
+   "visual": "air conditioner unit close-up",
+   "text": "تتصل.. ولا أحد يرد",
+   "say": "تتصل على فني، وثاني، وثالث، ولا أحد يرد عليك.",
+   "gen": "a man's hand holding a smartphone to his ear, dim living room at night, blurred split air conditioner in background"
+  },
+  {
+   "icon": "fan",
+   "key": "فلتر",
+   "label": "السبب",
+   "broll": [
+    "air filter",
+    "air conditioner"
+   ],
+   "visual": "dirty air conditioner filter being removed",
+   "text": "والسبب ممكن فلتر وسخ",
+   "say": "وأحياناً السبب بسيط: فلتر ما انغسل من بداية الصيف.",
+   "gen": "close-up of a very dusty clogged air conditioner filter being pulled out of a white split AC unit"
+  },
+  {
+   "icon": "check",
+   "key": "يتواصل",
+   "label": "الحل",
+   "broll": [
+    "hvac technician",
+    "air conditioner repair"
+   ],
+   "visual": "technician servicing an air conditioner",
+   "text": "فني تكييف يتواصل معك",
+   "say": "مع المنجز، تكتب طلبك، وفني التكييف هو اللي يتواصل معك.",
+   "gen": "a man's gloved hands cleaning the filter of a white split air conditioner on a wall, technician tools"
   },
   {
    "kind": "services",
-   "text": "فنيّ لكل شيء في بيتك",
+   "text": "بيتك كله في طلب واحد",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
+   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "لا تتعب نفسك تدوّر",
-   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
+   "text": "بيتك يستاهل راحة بالك",
+   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
   }
  ]
 }
