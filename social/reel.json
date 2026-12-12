@@ -1,75 +1,75 @@
 {
- "date": "2026-12-11",
- "trade": "تكييف",
+ "date": "2026-12-12",
+ "trade": "كهرباء",
  "scenes": [
   {
-   "icon": "ac",
-   "key": "وقف",
+   "icon": "plug",
+   "key": "تسخن؟",
    "label": "",
    "broll": [
-    "air conditioner",
-    "split air conditioner"
+    "electric socket",
+    "power outlet"
    ],
-   "visual": "indoor split air conditioner on a wall",
-   "text": "الضيوف جايين والمكيف وقف",
-   "say": "الساعة عشرة بالليل، الضيوف بعد ساعة، والمكيف فجأة وقف.",
-   "gen": "traditional Saudi majlis at night with floor cushions, a white split air conditioner on the wall switched off, warm lamps, a coffee dallah on a tray"
+   "visual": "wall electrical socket close-up",
+   "text": "فيشة تسخن؟ لا تطنّشها",
+   "say": "لو فيشة في بيتك تسخن، أو ريحتها محروقة، لا تطنّشها.",
+   "gen": "close-up of a white wall power socket with brown scorch marks around it, a plug half inserted"
   },
   {
-   "icon": "phone",
-   "key": "يرد",
-   "label": "المشكلة",
+   "icon": "flame",
+   "key": "التماس",
+   "label": "الحقيقة",
    "broll": [
-    "air conditioning",
-    "hvac"
+    "electrical wiring",
+    "electrician"
    ],
-   "visual": "air conditioner unit close-up",
-   "text": "تتصل.. ولا أحد يرد",
-   "say": "تتصل على فني، وثاني، وثالث، ولا أحد يرد عليك.",
-   "gen": "a man's hand holding a smartphone to his ear, dim living room at night, blurred split air conditioner in background"
+   "visual": "electrical wires and cables close-up",
+   "text": "التماس من أخطر الأسباب",
+   "say": "الدفاع المدني يقول إن التماس الكهربائي من أكثر أسباب حرائق البيوت.",
+   "gen": "close-up of old tangled electrical wires behind an open wall socket, dark background"
   },
   {
-   "icon": "fan",
-   "key": "فلتر",
+   "icon": "bolt",
+   "key": "خطر",
    "label": "السبب",
    "broll": [
-    "air filter",
-    "air conditioner"
+    "power strip",
+    "electric plug"
    ],
-   "visual": "dirty air conditioner filter being removed",
-   "text": "والسبب ممكن فلتر وسخ",
-   "say": "وأحياناً السبب بسيط: فلتر ما انغسل من بداية الصيف.",
-   "gen": "close-up of a very dusty clogged air conditioner filter being pulled out of a white split AC unit"
+   "visual": "many plugs in a power strip",
+   "text": "أفياش فوق بعض = خطر",
+   "say": "والأفياش المركّبة فوق بعض، تحمّل السلك فوق طاقته.",
+   "gen": "a wall socket overloaded with stacked multi-plug adapters and many plugs, cables everywhere"
   },
   {
    "icon": "check",
-   "key": "يتواصل",
+   "key": "يفحصها",
    "label": "الحل",
    "broll": [
-    "hvac technician",
-    "air conditioner repair"
+    "electrician",
+    "electrical panel"
    ],
-   "visual": "technician servicing an air conditioner",
-   "text": "فني تكييف يتواصل معك",
-   "say": "مع المنجز، تكتب طلبك، وفني التكييف هو اللي يتواصل معك.",
-   "gen": "a man's gloved hands cleaning the filter of a white split air conditioner on a wall, technician tools"
+   "visual": "electrician testing a socket with a tester",
+   "text": "كهربائي يفحصها قبل المشكلة",
+   "say": "اطلب كهربائي من المنجز، يفحص الأفياش والتمديدات قبل لا تصير مشكلة.",
+   "gen": "a man's gloved hands testing a wall socket with a voltage tester screwdriver, open toolbox"
   },
   {
    "kind": "services",
-   "text": "بيتك كله في طلب واحد",
+   "text": "كل ما يحتاجه بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
+   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "بيتك يستاهل راحة بالك",
-   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
+   "text": "طلب واحد.. والفني يتواصل معك",
+   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
   }
  ]
 }

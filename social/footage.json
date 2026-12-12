@@ -1845,6 +1845,71 @@
    "src": "Pixabay",
    "tags": "bulb, idea, innovation, inspiration, light, energy, lightbulb, creative, lamp, electricity, invention, creativity, imagination, think, technology, power",
    "added": "2026-12-11"
+  },
+  {
+   "id": "pb137301",
+   "kind": "video",
+   "trade": "كهرباء",
+   "desc": "lightbulb in power strip",
+   "score": 10,
+   "url": "https://cdn.pixabay.com/video/2022/10/31/137301-766326257_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2022/10/31/137301-766326257_small.jpg",
+   "credit": "fotoblend",
+   "src": "Pixabay",
+   "tags": "renewable energy, wind turbine, toy, wooden, spinning, light bulb, electricity, energy saving, wind power, euro banknote, money, electricity cost, power strip, plug, electric cable, sustainability, household, rotation, illuminated, tabletop",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pb139026",
+   "kind": "video",
+   "trade": "كهرباء",
+   "desc": "electricians working on electrical panel",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2022/11/14/139026-771365644_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2022/11/14/139026-771365644_small.jpg",
+   "credit": "blackmarketmusic",
+   "src": "Pixabay",
+   "tags": "worker, hard hat, respirator, face mask, protective clothing, glove, inspection, electrical cabinet, control panel, industrial interior, abandoned building, exploration, industrial equipment, machinery, safety, documentary, decay, darkness, maintenance, protective gear, teamwork",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pb112514",
+   "kind": "video",
+   "trade": "تكييف",
+   "desc": "hand adjusting radiator thermostat valve",
+   "score": 9,
+   "url": "https://cdn.pixabay.com/video/2022/03/31/112514-694704708_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2022/03/31/112514-694704708_small.jpg",
+   "credit": "Matthias_koll_leverkusen",
+   "src": "Pixabay",
+   "tags": "radiator, thermostat, thermostatic valve, heating, temperature, hand, turning, adjustment, home, indoor, energy saving, energy efficiency, central heating, plumbing, control, warmth, close-up, white, dial, five",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pb138497",
+   "kind": "video",
+   "trade": "تبليط",
+   "desc": "outdoor tiled staircase leading up",
+   "score": 8,
+   "url": "https://cdn.pixabay.com/video/2022/11/10/138497-769724704_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2022/11/10/138497-769724704_small.jpg",
+   "credit": "Matthias_Groeneveld",
+   "src": "Pixabay",
+   "tags": "corridor, staircase, covered walkway, interior, abandoned building, concrete, dim light, shadow, empty, eerie, horror, architecture, passage, bench, tile floor, ceiling light, slow tracking shot, urban, deserted, suspense",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pb85347",
+   "kind": "video",
+   "trade": "دهان",
+   "desc": "person painting interior wall",
+   "score": 9,
+   "url": "https://cdn.pixabay.com/video/2021/08/16/85347-590746465_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2021/08/16/85347-590746465_small.jpg",
+   "credit": "AlexKopeykin",
+   "src": "Pixabay",
+   "tags": "painter, painting, paint roller, wall, interior, renovation, home improvement, decorating, ladder, paint bucket, white paint, extension pole, room, repair, floor, window, daylight, manual work, roller painting, renovation work",
+   "added": "2026-12-12"
   }
  ]
 }
