@@ -1923,6 +1923,58 @@
    "src": "Pixabay",
    "tags": "painter, paint, painting, wall, paint-roller, renovation, interior, room, ladder, home-improvement, decorating, repair, white, daylight, floor, window, door, sunlight, diy, residential",
    "added": "2026-12-13"
+  },
+  {
+   "id": "pb106615",
+   "kind": "video",
+   "trade": "سباكة",
+   "desc": "man working on plumbing project",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2022/02/03/106615-673570417_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2022/02/03/106615-673570417_small.jpg",
+   "credit": "Tolmachev_Alexander",
+   "src": "Pixabay",
+   "tags": "plumber, plumbing, plastic-pipe, pipe, pipe-cutting, pipe-cutter, hand-tool, repair, workshop, workbench, craftsman, hand, manual-work, DIY, construction, PVC, pipe-fitting, assembly, vise, wrench, washer, close-up",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pb53860",
+   "kind": "video",
+   "trade": "كل الخدمات",
+   "desc": "worker cutting ceiling with grinder",
+   "score": 9,
+   "url": "https://cdn.pixabay.com/video/2020/10/31/53860-475905138_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/10/31/53860-475905138_small.jpg",
+   "credit": "sandeepbarot",
+   "src": "Pixabay",
+   "tags": "worker, ceiling, drilling, power-tool, dust, drywall, renovation, construction, ceiling-repair, interior, handyman, electrical-installation, cable, wire, repair, overhead-work, home-improvement, plaster, cutting, worksite",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pb106609",
+   "kind": "video",
+   "trade": "كل الخدمات",
+   "desc": "hands using power drill close up",
+   "score": 8,
+   "url": "https://cdn.pixabay.com/video/2022/02/03/106609-673570390_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2022/02/03/106609-673570390_small.jpg",
+   "credit": "Tolmachev_Alexander",
+   "src": "Pixabay",
+   "tags": "cordless drill, power tool, screw, metal bracket, assembly, fastening, drilling, handyman, craftsmanship, workshop, workbench, manual work, DIY, furniture, white tube, repair, construction, close-up, hand, installation",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pb40813",
+   "kind": "video",
+   "trade": "كل الخدمات",
+   "desc": "angle grinder cutting metal rod",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2020/06/01/40813-426920959_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/06/01/40813-426920959_small.jpg",
+   "credit": "AlexKopeykin",
+   "src": "Pixabay",
+   "tags": "work, worker, repair, workers, builder, people, business, industry, professional, building, employee, person, construction",
+   "added": "2026-12-14"
   }
  ]
 }
