@@ -1,75 +1,75 @@
 {
- "date": "2026-12-16",
- "trade": "دهان",
+ "date": "2026-12-17",
+ "trade": "سباكة",
  "scenes": [
   {
-   "icon": "paint",
-   "key": "قشّر",
+   "icon": "drop",
+   "key": "يكلّفك",
    "label": "",
    "broll": [
-    "wall paint",
-    "painting wall"
+    "dripping faucet",
+    "faucet"
    ],
-   "visual": "peeling paint on an interior wall",
-   "text": "الدهان قشّر قدّام الضيوف",
-   "say": "دهنت المجلس قبل شهرين، واليوم الدهان يقشّر قدّام الضيوف.",
-   "gen": "Saudi majlis wall with paint peeling and flaking off in large pieces, floor cushions below, daylight"
+   "visual": "water dripping from a faucet close-up",
+   "text": "صوت النقطة هذا يكلّفك",
+   "say": "هالنقطة اللي تسمعها بالليل من المغسلة، مو بسيطة زي ما تتوقع.",
+   "gen": "close-up of a chrome faucet with a single water drop falling into a white bathroom sink at night, moody light"
   },
   {
    "icon": "alert",
-   "key": "الرطوبة",
-   "label": "السبب",
+   "key": "لتر",
+   "label": "الحقيقة",
    "broll": [
-    "painter",
-    "wall"
+    "water tap",
+    "sink"
    ],
-   "visual": "damp stained wall before painting",
-   "text": "دهنوا فوق الرطوبة",
-   "say": "لأن الدهّان دهن فوق الرطوبة، وما عالج الجدار قبلها.",
-   "gen": "close-up of a damp wall with dark moisture stains and bubbling paint"
+   "visual": "water drops falling into a sink",
+   "text": "11 ألف لتر في السنة",
+   "say": "الحنفية اللي تنقّط تهدر قرابة أحد عشر ألف لتر بالسنة.",
+   "gen": "water dripping from a chrome tap into a white basin, drops frozen mid-air, close-up"
   },
   {
    "icon": "clock",
-   "key": "مرتين",
+   "key": "فلوس",
    "label": "العاقبة",
    "broll": [
-    "paint roller",
-    "house painting"
+    "faucet",
+    "bathroom sink"
    ],
-   "visual": "paint roller and paint tray",
-   "text": "دفعت مرتين",
-   "say": "يعني دفعت مرة، وبتدفع مرة ثانية عشان تعيده من جديد.",
-   "gen": "paint roller and tray on the floor next to a wall with peeling paint"
+   "visual": "running tap in a bathroom sink",
+   "text": "فلوس تروح وأنت ما تدري",
+   "say": "يعني موية وفلوس تروح، وأنت ما تدري.",
+   "gen": "coins scattered in a white sink under a dripping chrome tap"
   },
   {
-   "icon": "check",
-   "key": "صح",
+   "icon": "wrench",
+   "key": "الهدر",
    "label": "الحل",
    "broll": [
-    "painter",
-    "paint roller"
+    "plumber",
+    "faucet repair"
    ],
-   "visual": "painter rolling fresh paint on a wall",
-   "text": "دهّان يجهّز الجدار صح",
-   "say": "مع المنجز، تلقى دهّان يعالج الجدار ويجهّزه قبل أول طبقة.",
-   "gen": "a man's hand rolling fresh white paint on a smooth primed wall with a paint roller"
+   "visual": "plumber repairing a faucet with a wrench",
+   "text": "سبّاك يقفل الهدر",
+   "say": "والحل بسيط: سبّاك من المنجز يغيّر الجلدة أو الخلاط، وترتاح.",
+   "gen": "a man's hands tightening a chrome faucet with an adjustable wrench under a bathroom sink"
   },
   {
    "kind": "services",
-   "text": "فنيّ لكل شيء في بيتك",
+   "text": "بيتك كله في طلب واحد",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
+   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "لا تتعب نفسك تدوّر",
-   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
+   "text": "بيتك يستاهل راحة بالك",
+   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
   }
  ]
 }
