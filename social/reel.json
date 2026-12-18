@@ -1,75 +1,75 @@
 {
- "date": "2026-12-17",
- "trade": "سباكة",
+ "date": "2026-12-18",
+ "trade": "أجهزة كهربائية",
  "scenes": [
   {
-   "icon": "drop",
-   "key": "يكلّفك",
+   "icon": "alert",
+   "key": "وقفت",
    "label": "",
    "broll": [
-    "dripping faucet",
-    "faucet"
+    "washing machine",
+    "laundry"
    ],
-   "visual": "water dripping from a faucet close-up",
-   "text": "صوت النقطة هذا يكلّفك",
-   "say": "هالنقطة اللي تسمعها بالليل من المغسلة، مو بسيطة زي ما تتوقع.",
-   "gen": "close-up of a chrome faucet with a single water drop falling into a white bathroom sink at night, moody light"
+   "visual": "front load washing machine with clothes inside",
+   "text": "الغسالة وقفت نص الغسيل",
+   "say": "نص الغسيل، الغسالة وقفت، والموية والملابس داخلها.",
+   "gen": "front load washing machine stopped mid-cycle with water and clothes trapped inside the glass door, laundry room"
   },
   {
-   "icon": "alert",
-   "key": "لتر",
-   "label": "الحقيقة",
+   "icon": "phone",
+   "key": "بكرة",
+   "label": "المشكلة",
    "broll": [
-    "water tap",
-    "sink"
+    "washing machine",
+    "appliance"
    ],
-   "visual": "water drops falling into a sink",
-   "text": "11 ألف لتر في السنة",
-   "say": "الحنفية اللي تنقّط تهدر قرابة أحد عشر ألف لتر بالسنة.",
-   "gen": "water dripping from a chrome tap into a white basin, drops frozen mid-air, close-up"
+   "visual": "washing machine control panel close-up",
+   "text": "وكل واحد يقول: بكرة",
+   "say": "تتصل على أكثر من محل، وكل واحد يقول: بكرة إن شاء الله.",
+   "gen": "close-up of a washing machine glass door with soapy water trapped inside"
   },
   {
    "icon": "clock",
-   "key": "فلوس",
+   "key": "يتكدّس",
    "label": "العاقبة",
    "broll": [
-    "faucet",
-    "bathroom sink"
+    "laundry basket",
+    "laundry"
    ],
-   "visual": "running tap in a bathroom sink",
-   "text": "فلوس تروح وأنت ما تدري",
-   "say": "يعني موية وفلوس تروح، وأنت ما تدري.",
-   "gen": "coins scattered in a white sink under a dripping chrome tap"
+   "visual": "pile of clothes in a laundry basket",
+   "text": "والغسيل يتكدّس",
+   "say": "والغسيل يتكدّس، والبيت كله ينتظر.",
+   "gen": "overflowing laundry basket full of clothes on a tiled floor next to a washing machine"
   },
   {
-   "icon": "wrench",
-   "key": "الهدر",
+   "icon": "check",
+   "key": "يتواصل",
    "label": "الحل",
    "broll": [
-    "plumber",
-    "faucet repair"
+    "appliance repair",
+    "washing machine repair"
    ],
-   "visual": "plumber repairing a faucet with a wrench",
-   "text": "سبّاك يقفل الهدر",
-   "say": "والحل بسيط: سبّاك من المنجز يغيّر الجلدة أو الخلاط، وترتاح.",
-   "gen": "a man's hands tightening a chrome faucet with an adjustable wrench under a bathroom sink"
+   "visual": "technician repairing a washing machine",
+   "text": "فني أجهزة يتواصل معك",
+   "say": "اكتب طلبك في المنجز، وفني الأجهزة يتواصل معك مباشرة.",
+   "gen": "a man's gloved hands repairing the back panel of a washing machine with a screwdriver"
   },
   {
    "kind": "services",
-   "text": "بيتك كله في طلب واحد",
+   "text": "كل ما يحتاجه بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
+   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "بيتك يستاهل راحة بالك",
-   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
+   "text": "طلب واحد.. والفني يتواصل معك",
+   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
   }
  ]
 }
