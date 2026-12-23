@@ -2287,6 +2287,32 @@
    "src": "Pixabay",
    "tags": "woodworking, wood, craftsman, hand, glove, chisel, woodcarving, carpentry, artisan, workshop, tool, timber, handmade, sanding, surface, close-up, craftsmanship, traditional, brown, restoration, working",
    "added": "2026-12-21"
+  },
+  {
+   "id": "pb8064",
+   "kind": "video",
+   "trade": "تكييف",
+   "desc": "black plastic cooling fan blades",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2017/03/01/8064-206468120_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2017/03/01/8064-206468120_small.jpg",
+   "credit": "Felix-Mittermeier",
+   "src": "Pixabay",
+   "tags": "computer fan, case fan, cooling, ventilation, airflow, LED, red, glowing, spinning, rotation, close-up, macro, computer, hardware, electronics, technology, gaming, light, dark, rotor",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "pb111835",
+   "kind": "video",
+   "trade": "أجهزة كهربائية",
+   "desc": "empty dishwasher wire rack",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2022/03/24/111835-692674351_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2022/03/24/111835-692674351_small.jpg",
+   "credit": "ilkerkaraca26",
+   "src": "Pixabay",
+   "tags": "dish rack, dish, plate, dishwasher, kitchen, appliance, metal, wire, rack, dishwashing, cleaning, household, close-up, shallow-focus, horizontal, black, stainless-steel, organized, interior, domestic",
+   "added": "2026-12-23"
   }
  ]
 }
