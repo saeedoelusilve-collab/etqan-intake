@@ -1,77 +1,50 @@
 {
- "date": "2026-12-26",
- "trade": "كل الخدمات",
+ "date": "2026-12-27",
+ "trade": "سمنت بورد",
  "scenes": [
   {
-   "icon": "calendar",
-   "key": "فني",
+   "text": "علامات تنذر بقرب الكارثة",
+   "say": "علامتين لو شفتها بسقف ملحقك يعني الكارثة بدأت تقرب.",
+   "icon": "alert",
+   "key": "علامات",
    "label": "",
-   "broll": [
-    "construction site",
-    "renovation"
-   ],
-   "visual": "interior renovation work in progress",
-   "text": "التسليم قرّب.. وينقصك فني",
-   "say": "عندك مشروع، والتسليم قرّب، وينقصك مبلّط أو دهّان.",
-   "gen": "villa interior renovation in progress, stacked floor tiles, scaffolding, daylight"
+   "broll": "building",
+   "visual": "Close-up of a small hairline crack in a cement board corner outdoor."
   },
   {
-   "icon": "clock",
-   "key": "تأخير",
-   "label": "المشكلة",
-   "broll": [
-    "tiling",
-    "tile installation"
-   ],
-   "visual": "tiler laying floor tiles",
-   "text": "كل يوم تأخير يكلّفك",
-   "say": "وكل يوم تأخير، يعني ضغط من العميل وخسارة من جيبك.",
-   "trade": "تبليط",
-   "gen": "a man's hands laying large floor tiles with a trowel in an unfinished villa"
+   "text": "تشقق الزوايا يعني صدأ داخلي",
+   "say": "أولها تشققات الزوايا والمشكلة إن الموية وصلت للحديد وبدأ يصدي.",
+   "icon": "hammer",
+   "key": "صدأ",
+   "label": "العلامة الأولى",
+   "broll": "construction",
+   "visual": "Macro shot of rust on internal metal studs behind a cracked board."
   },
   {
-   "icon": "phone",
-   "key": "يومك",
-   "label": "العاقبة",
-   "broll": [
-    "painter",
-    "paint roller"
-   ],
-   "visual": "painter rolling paint on a wall",
-   "text": "والبحث يضيّع يومك",
-   "say": "وتقضي يومك تتصل وتسأل، بدل ما تتابع الشغل.",
-   "trade": "دهان",
-   "gen": "half-painted villa interior wall with paint buckets and a roller"
-  },
-  {
-   "icon": "check",
-   "key": "المنجز",
-   "label": "الحل",
-   "broll": [
-    "construction worker",
-    "builder"
-   ],
-   "visual": "construction workers on a building site",
-   "text": "فنيين من شبكة المنجز",
-   "say": "اكتب احتياجك في المنجز، ويتواصل معك فنيين من شبكتنا في المدينة.",
-   "gen": "construction tools and materials organized at a villa site, hard hats"
+   "text": "المنجز يكشف قبل سقوط السقف",
+   "say": "والثانية انتفاخ البويا فنيين المنجز بالمدينة يكشفون لك قبل يطيح السقف.",
+   "icon": "paint",
+   "key": "يكشف",
+   "label": "العلامة الثانية",
+   "broll": "wall",
+   "visual": "Hand pointing at bubbling paint on an exterior cement board wall."
   },
   {
    "kind": "services",
-   "text": "بيتك كله في طلب واحد",
+   "text": "كل ما يحتاجه بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
+   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "بيتك يستاهل راحة بالك",
-   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
+   "text": "طلب واحد.. والفني يتواصل معك",
+   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
   }
  ]
 }
