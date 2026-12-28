@@ -228,7 +228,8 @@
     "trade": "مبلط",
     "district": "النخيل",
     "topic": "مبلط في حي النخيل بالمدينة المنورة — المشاكل الشائعة وكيفية التعامل معها",
-    "done": false
+    "done": true,
+    "publishedAt": "2026-12-28"
   },
   {
     "slug": "painter-nakheel",
