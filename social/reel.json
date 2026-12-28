@@ -1,50 +1,50 @@
 {
- "date": "2026-12-27",
- "trade": "سمنت بورد",
+ "date": "2026-12-28",
+ "trade": "حدادة",
  "scenes": [
   {
-   "text": "علامات تنذر بقرب الكارثة",
-   "say": "علامتين لو شفتها بسقف ملحقك يعني الكارثة بدأت تقرب.",
-   "icon": "alert",
-   "key": "علامات",
+   "text": "خسارة دخل ليلة بسبب مفصلة",
+   "say": "تخيل تخسر حجز ليلة بالمدينة عشان مفصلة باب مكسورة",
+   "icon": "door",
+   "key": "خسارة",
    "label": "",
+   "broll": "door",
+   "visual": "close-up of a broken heavy metal door hinge in a hotel suite."
+  },
+  {
+   "text": "الموسم زحمة والتقييم في خطر",
+   "say": "والمشكلة الحين موسم والزوار بكل مكان ولا ودك تخسر تقييمك بسبة تأخير",
+   "icon": "alert",
+   "key": "الموسم",
+   "label": "العاقبة",
    "broll": "building",
-   "visual": "Close-up of a small hairline crack in a cement board corner outdoor."
+   "visual": "busy hotel lobby with guests moving around in the background."
   },
   {
-   "text": "تشقق الزوايا يعني صدأ داخلي",
-   "say": "أولها تشققات الزوايا والمشكلة إن الموية وصلت للحديد وبدأ يصدي.",
+   "text": "فني حدادة ينهي المشكلة",
+   "say": "اطلب فني حدادة من المنجز يضبط لك الباب ويخلي فندقك دايم جاهز",
    "icon": "hammer",
-   "key": "صدأ",
-   "label": "العلامة الأولى",
-   "broll": "construction",
-   "visual": "Macro shot of rust on internal metal studs behind a cracked board."
-  },
-  {
-   "text": "المنجز يكشف قبل سقوط السقف",
-   "say": "والثانية انتفاخ البويا فنيين المنجز بالمدينة يكشفون لك قبل يطيح السقف.",
-   "icon": "paint",
-   "key": "يكشف",
-   "label": "العلامة الثانية",
-   "broll": "wall",
-   "visual": "Hand pointing at bubbling paint on an exterior cement board wall."
+   "key": "فني",
+   "label": "الحل",
+   "broll": "welder",
+   "visual": "a professional blacksmith fixing a metal door frame efficiently."
   },
   {
    "kind": "services",
-   "text": "كل ما يحتاجه بيتك",
+   "text": "فنيّ لكل شيء في بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
+   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "طلب واحد.. والفني يتواصل معك",
-   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
+   "text": "لا تتعب نفسك تدوّر",
+   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
   }
  ]
 }
