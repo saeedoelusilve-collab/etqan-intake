@@ -1,50 +1,50 @@
 {
- "date": "2026-12-28",
- "trade": "حدادة",
+ "date": "2026-12-29",
+ "trade": "بناء ولياسة",
  "scenes": [
   {
-   "text": "خسارة دخل ليلة بسبب مفصلة",
-   "say": "تخيل تخسر حجز ليلة بالمدينة عشان مفصلة باب مكسورة",
-   "icon": "door",
-   "key": "خسارة",
-   "label": "",
-   "broll": "door",
-   "visual": "close-up of a broken heavy metal door hinge in a hotel suite."
-  },
-  {
-   "text": "الموسم زحمة والتقييم في خطر",
-   "say": "والمشكلة الحين موسم والزوار بكل مكان ولا ودك تخسر تقييمك بسبة تأخير",
+   "text": "بيتك الجديد يستحق شغلا نظيفا",
+   "say": "عبدالعزيز في بيته الجديد بالمدينة وقاعد يراقب فني اللياسة بدقة.",
    "icon": "alert",
-   "key": "الموسم",
-   "label": "العاقبة",
+   "key": "بيتك الجديد يستحق شغلا نظيفا",
+   "label": "",
    "broll": "building",
-   "visual": "busy hotel lobby with guests moving around in the background."
+   "visual": "Close-up of a hand holding a metal ruler against a raw cement wall."
   },
   {
-   "text": "فني حدادة ينهي المشكلة",
-   "say": "اطلب فني حدادة من المنجز يضبط لك الباب ويخلي فندقك دايم جاهز",
+   "text": "سؤال بسيط يكشف الفني الغشيم",
+   "say": "بس لما سأله عن تربيع الزوايا الفني تلعثم وضاعت علومه وبان ارتباكه.",
    "icon": "hammer",
-   "key": "فني",
-   "label": "الحل",
-   "broll": "welder",
-   "visual": "a professional blacksmith fixing a metal door frame efficiently."
+   "key": "سؤال بسيط يكشف الفني الغشيم",
+   "label": "العلامة",
+   "broll": "construction",
+   "visual": "A skeptical man looking at a corner of a room with unfinished walls."
+  },
+  {
+   "text": "غلطة اللياسة تخرب تركيب المطبخ",
+   "say": "ميلان بسيط في اللياسة يفسد عليك تركيب المطبخ عشان كذا اطلب المنجز.",
+   "icon": "home",
+   "key": "غلطة اللياسة تخرب تركيب المطبخ",
+   "label": "الحقيقة",
+   "broll": "wall",
+   "visual": "A measuring tape showing a gap between a cabinet and a crooked wall."
   },
   {
    "kind": "services",
-   "text": "فنيّ لكل شيء في بيتك",
+   "text": "بيتك كله في طلب واحد",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
+   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "لا تتعب نفسك تدوّر",
-   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
+   "text": "بيتك يستاهل راحة بالك",
+   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
   }
  ]
 }

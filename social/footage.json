@@ -2365,6 +2365,32 @@
    "src": "Pixabay",
    "tags": "welding, tig, machine, bow, work, electric, light, welder, technology, electricity",
    "added": "2026-12-28"
+  },
+  {
+   "id": "pb154951",
+   "kind": "video",
+   "trade": "بناء ولياسة",
+   "desc": "forklift carrying construction bags",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2023/03/16/154951-809834556_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2023/03/16/154951-809834556_small.jpg",
+   "credit": "AlexKopeykin",
+   "src": "Pixabay",
+   "tags": "forklift, forklift-driver, warehouse, cement, cement-bag, construction-material, pallet, loading, cargo, worker, industrial, logistics, machinery, transport, stack, concrete-mix, indoor, red, tire, movement",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "pb149450",
+   "kind": "video",
+   "trade": "جبس بورد",
+   "desc": "long indoor corridor ceiling",
+   "score": 7,
+   "url": "https://cdn.pixabay.com/video/2023/02/05/149450-797188963_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2023/02/05/149450-797188963_small.jpg",
+   "credit": "Matthias_Groeneveld",
+   "src": "Pixabay",
+   "tags": "hallway, corridor, mall, interior, empty, vacant, dimly-lit, fluorescent-light, ceiling, tile, reflective-floor, storefront, glass, perspective, eerie, spooky, horror, cinematic, tracking-shot, architecture, commercial-building",
+   "added": "2026-12-29"
   }
  ]
 }
