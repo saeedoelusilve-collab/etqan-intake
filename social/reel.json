@@ -1,50 +1,50 @@
 {
- "date": "2026-12-29",
- "trade": "بناء ولياسة",
+ "date": "2026-12-30",
+ "trade": "سباكة",
  "scenes": [
   {
-   "text": "بيتك الجديد يستحق شغلا نظيفا",
-   "say": "عبدالعزيز في بيته الجديد بالمدينة وقاعد يراقب فني اللياسة بدقة.",
-   "icon": "alert",
-   "key": "بيتك الجديد يستحق شغلا نظيفا",
+   "text": "خطأ يكلفك خلاطا جديدا",
+   "say": "أكبر غلط تسويه لما السباك يقولك غير الخلاط بالكامل",
+   "icon": "wrench",
+   "key": "خلاطا",
    "label": "",
-   "broll": "building",
-   "visual": "Close-up of a hand holding a metal ruler against a raw cement wall."
+   "broll": "plumber",
+   "visual": "close-up of a wrench tightening a silver faucet"
   },
   {
-   "text": "سؤال بسيط يكشف الفني الغشيم",
-   "say": "بس لما سأله عن تربيع الزوايا الفني تلعثم وضاعت علومه وبان ارتباكه.",
-   "icon": "hammer",
-   "key": "سؤال بسيط يكشف الفني الغشيم",
-   "label": "العلامة",
-   "broll": "construction",
-   "visual": "A skeptical man looking at a corner of a room with unfinished walls."
+   "text": "تسريب يضيع ألفي لتر ماء",
+   "say": "والمشكلة العطل بس جلدة وهالتهريب يضيع ألف وتسعمئة لتر موية",
+   "icon": "alert",
+   "key": "تسريب",
+   "label": "الخرافة",
+   "broll": "faucet",
+   "visual": "a plumber pointing at a whole shower mixer unit"
   },
   {
-   "text": "غلطة اللياسة تخرب تركيب المطبخ",
-   "say": "ميلان بسيط في اللياسة يفسد عليك تركيب المطبخ عشان كذا اطلب المنجز.",
-   "icon": "home",
-   "key": "غلطة اللياسة تخرب تركيب المطبخ",
+   "text": "فني المنجز يصلح العطل الحقيقي",
+   "say": "والحل فني المنجز يفك الخلاط قدامك ويصلح الجلدة بكل أمانة",
+   "icon": "drop",
+   "key": "العطل",
    "label": "الحقيقة",
-   "broll": "wall",
-   "visual": "A measuring tape showing a gap between a cabinet and a crooked wall."
+   "broll": "leak",
+   "visual": "slow motion of water dripping from a shower head"
   },
   {
    "kind": "services",
-   "text": "بيتك كله في طلب واحد",
+   "text": "كل ما يحتاجه بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "أي شي في بيتك يحتاج فني، تلقاه في المنجز."
+   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "بيتك يستاهل راحة بالك",
-   "say": "بيتك يستاهل راحة بالك. اطلب فنيّك مجاناً من المنجز، الرابط في البايو."
+   "text": "طلب واحد.. والفني يتواصل معك",
+   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
   }
  ]
 }
