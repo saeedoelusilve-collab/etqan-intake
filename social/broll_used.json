@@ -1,23 +1,5 @@
 [
  {
-  "id": "pp389260",
-  "date": "2026-10-08",
-  "credit": "GregoryButler",
-  "src": "Pixabay (صورة)"
- },
- {
-  "id": "pb40296",
-  "date": "2026-10-08",
-  "credit": "LadislavBur",
-  "src": "Pixabay"
- },
- {
-  "id": "pb285772",
-  "date": "2026-10-08",
-  "credit": "OneWithNature",
-  "src": "Pixabay"
- },
- {
   "id": "pb20910",
   "date": "2026-10-08",
   "credit": "MilanWulf",
@@ -1797,6 +1779,24 @@
   "id": "pb242346",
   "date": "2026-12-30",
   "credit": "dansterman",
+  "src": "Pixabay"
+ },
+ {
+  "id": "pb137301",
+  "date": "2026-12-31",
+  "credit": "fotoblend",
+  "src": "Pixabay · مكتبة"
+ },
+ {
+  "id": "pb4938",
+  "date": "2026-12-31",
+  "credit": "motion5",
+  "src": "Pixabay · مكتبة"
+ },
+ {
+  "id": "pb159674",
+  "date": "2026-12-31",
+  "credit": "CreativeCommonsCentral",
   "src": "Pixabay"
  }
 ]

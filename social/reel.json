@@ -1,50 +1,50 @@
 {
- "date": "2026-12-30",
- "trade": "سباكة",
+ "date": "2026-12-31",
+ "trade": "كهرباء",
  "scenes": [
   {
-   "text": "خطأ يكلفك خلاطا جديدا",
-   "say": "أكبر غلط تسويه لما السباك يقولك غير الخلاط بالكامل",
-   "icon": "wrench",
-   "key": "خلاطا",
+   "text": "السخانات تفصل طبلون العمارة بالشتاء",
+   "say": "تجهز شققك بالمدينة في الشتاء، وفجأة السخانات تفصل الطبلون!",
+   "icon": "bolt",
+   "key": "السخانات",
    "label": "",
-   "broll": "plumber",
-   "visual": "close-up of a wrench tightening a silver faucet"
+   "broll": "electrical panel",
+   "visual": "close-up shot of an open electrical distribution board with tripped breakers"
   },
   {
-   "text": "تسريب يضيع ألفي لتر ماء",
-   "say": "والمشكلة العطل بس جلدة وهالتهريب يضيع ألف وتسعمئة لتر موية",
+   "text": "الفني تأخر والحجوزات بدأت",
+   "say": "والمشكلة الفني ما جا، والحجوزات بدت والنزلاء واصلين يشتكون من الموية الباردة.",
    "icon": "alert",
-   "key": "تسريب",
-   "label": "الخرافة",
-   "broll": "faucet",
-   "visual": "a plumber pointing at a whole shower mixer unit"
+   "key": "الحجوزات",
+   "label": "التصعيد",
+   "broll": "multimeter",
+   "visual": "close-up of hands testing electrical voltage with a digital multimeter"
   },
   {
-   "text": "فني المنجز يصلح العطل الحقيقي",
-   "say": "والحل فني المنجز يفك الخلاط قدامك ويصلح الجلدة بكل أمانة",
-   "icon": "drop",
-   "key": "العطل",
-   "label": "الحقيقة",
-   "broll": "leak",
-   "visual": "slow motion of water dripping from a shower head"
+   "text": "توزيع أحمال مضبوط يريح بالك",
+   "say": "لكن بطلب من المنجز، جا فني وزن الاحمال، وافتتحت موسمك وانت مرتاح.",
+   "icon": "check",
+   "key": "أحمال",
+   "label": "الحل",
+   "broll": "wires",
+   "visual": "electrician hands carefully organizing and securing cables inside a circuit panel"
   },
   {
    "kind": "services",
-   "text": "كل ما يحتاجه بيتك",
+   "text": "فنيّ لكل شيء في بيتك",
    "key": "",
    "label": "",
    "icon": "",
    "broll": "",
    "visual": "",
-   "say": "من أصغر عطل لين تشطيب البيت كامل، كل اللي يحتاجه بيتك بطلب واحد من المنجز."
+   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
   },
   {
    "icon": "phone",
    "key": "مجاناً",
    "label": "",
-   "text": "طلب واحد.. والفني يتواصل معك",
-   "say": "اكتب طلبك مرة وحدة، والفني يتواصل معك مباشرة. الرابط في البايو."
+   "text": "لا تتعب نفسك تدوّر",
+   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
   }
  ]
 }
