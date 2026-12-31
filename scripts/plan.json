@@ -236,7 +236,8 @@
     "trade": "دهان",
     "district": "النخيل",
     "topic": "دهان في حي النخيل بالمدينة المنورة — المشاكل الشائعة وكيفية التعامل معها",
-    "done": false
+    "done": true,
+    "publishedAt": "2026-12-31"
   },
   {
     "slug": "plumber-areed",
