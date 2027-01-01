@@ -1,50 +1,65 @@
 {
- "date": "2026-12-31",
- "trade": "كهرباء",
+ "date": "2027-01-01",
+ "trade": "سباكة",
  "scenes": [
   {
-   "text": "السخانات تفصل طبلون العمارة بالشتاء",
-   "say": "تجهز شققك بالمدينة في الشتاء، وفجأة السخانات تفصل الطبلون!",
-   "icon": "bolt",
-   "key": "السخانات",
-   "label": "",
-   "broll": "electrical panel",
-   "visual": "close-up shot of an open electrical distribution board with tripped breakers"
-  },
-  {
-   "text": "الفني تأخر والحجوزات بدأت",
-   "say": "والمشكلة الفني ما جا، والحجوزات بدت والنزلاء واصلين يشتكون من الموية الباردة.",
-   "icon": "alert",
-   "key": "الحجوزات",
-   "label": "التصعيد",
-   "broll": "multimeter",
-   "visual": "close-up of hands testing electrical voltage with a digital multimeter"
-  },
-  {
-   "text": "توزيع أحمال مضبوط يريح بالك",
-   "say": "لكن بطلب من المنجز، جا فني وزن الاحمال، وافتتحت موسمك وانت مرتاح.",
-   "icon": "check",
-   "key": "أحمال",
-   "label": "الحل",
-   "broll": "wires",
-   "visual": "electrician hands carefully organizing and securing cables inside a circuit panel"
-  },
-  {
-   "kind": "services",
-   "text": "فنيّ لكل شيء في بيتك",
+   "icon": "",
    "key": "",
    "label": "",
-   "icon": "",
-   "broll": "",
-   "visual": "",
-   "say": "صيانة، تشطيب، أو بناء، المنجز يوصلك بالفني المناسب لكل شي في بيتك."
+   "broll": [
+    "dripping faucet",
+    "faucet"
+   ],
+   "visual": "close-up of a chrome faucet with a water drop falling into a white sink, moody light",
+   "kind": "quiz",
+   "series": "سؤال المنجز",
+   "text": "حنفية تنقّط نقطة كل ثانية.. كم لتر تهدر بالسنة؟",
+   "options": [
+    "١٬٠٠٠ لتر",
+    "٥٬٠٠٠ لتر",
+    "١١٬٠٠٠ لتر"
+   ],
+   "answer": 2,
+   "say": "حنفية تنقّط نقطة كل ثانية، كم لتر تهدر بالسنة؟ ألف؟ خمسة آلاف؟ ولا أحد عشر ألف؟ ثلاثة، اثنين، واحد.",
+   "gen": "close-up of a chrome faucet with a water drop falling into a white sink, moody light"
   },
   {
-   "icon": "phone",
-   "key": "مجاناً",
+   "icon": "",
+   "key": "",
    "label": "",
-   "text": "لا تتعب نفسك تدوّر",
-   "say": "لا تتعب نفسك تدوّر على فني. اطلب فنيّك مجاناً من المنجز، والرابط في البايو."
+   "broll": [
+    "water tap",
+    "sink"
+   ],
+   "visual": "water drops falling from a tap into a white basin, close-up",
+   "kind": "reveal",
+   "text": "قرابة ١١٬٠٠٠ لتر!",
+   "say": "قرابة أحد عشر ألف لتر بالسنة، حسب وكالة حماية البيئة الأمريكية.",
+   "gen": "water drops falling from a tap into a white basin, close-up"
+  },
+  {
+   "icon": "wrench",
+   "key": "صغيرة",
+   "label": "ليش؟",
+   "broll": [
+    "faucet repair",
+    "plumber"
+   ],
+   "visual": "a man's hands holding a small rubber washer next to a disassembled faucet",
+   "text": "والسبب غالباً جلدة صغيرة",
+   "say": "والغريب إن السبب غالباً جلدة صغيرة، ما تكلّف شي.",
+   "gen": "a man's hands holding a small rubber washer next to a disassembled faucet"
+  },
+  {
+   "icon": "",
+   "key": "",
+   "label": "",
+   "broll": [],
+   "visual": "",
+   "kind": "comment",
+   "text": "كم كان جوابك؟",
+   "comment": "قلت ألف.. طلعت أحد عشر ألف 😅",
+   "say": "كم كان جوابك قبل لا تعرف؟ قل لنا في التعليقات. وإذا عندك حنفية تنقّط، سبّاك المنجز في البايو."
   }
  ]
 }
