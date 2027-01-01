@@ -41,3 +41,4 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://almunjiz-eqy.pages.dev/sitemap.xml
+Sitemap: https://almunjiz-eqy.pages.dev/sitemap-products.xml
