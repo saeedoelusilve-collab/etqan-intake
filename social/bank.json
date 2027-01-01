@@ -1,1149 +1,1955 @@
 {
- "note": "سيناريوهات معتمدة يدوياً — تُستخدم بالترتيب قبل التوليد الآلي. أضف أو عدّل بنفس الشكل.",
+ "version": 2,
+ "note": "بنك المحتوى الترفيهي: أسئلة، صح ولا غلط، قاموس، أنواع الناس، حيل، قوائم. يُعاد تدويره تلقائياً (الأقدم استخداماً أولاً).",
  "items": [
   {
-   "id": "tile-expansion",
-   "trade": "تبليط",
-   "topic": "بلاط الحوش وفواصل التمدد",
-   "reel": [
-    {
-     "text": "البلاط انتفخ قبل العزيمة",
-     "say": "قبل عزيمة ولدك بأسبوع، تطلع الحوش وتلقى البلاط منتفخ ومكسّر.",
-     "icon": "tile",
-     "key": "انتفخ",
-     "label": "",
-     "broll": [
-      "floor tiles",
-      "tiles"
-     ],
-     "visual": "outdoor floor tiles close-up",
-     "gen": "sunny courtyard of a Saudi villa, beige ceramic floor tiles buckled and lifted up into a tented ridge, cracked tiles, beige stone walls"
-    },
-    {
-     "text": "بلّطوه بدون فواصل تمدد",
-     "say": "والسبب؟ المبلّط ركّب البلاط لاصق في بعض، بدون فواصل تمدد.",
-     "icon": "alert",
-     "key": "فواصل",
-     "label": "السبب",
-     "broll": [
-      "tiling",
-      "tile installation"
-     ],
-     "visual": "tiler laying floor tiles with spacers",
-     "gen": "close-up of outdoor floor tiles laid tightly edge to edge with no gaps, a long crack through the grout line"
-    },
-    {
-     "text": "والحر ما يرحم البلاط",
-     "say": "وجات حرارة الصيف، تمدد البلاط، وما لقى مكان فانكسر.",
-     "icon": "thermo",
-     "key": "الحر",
-     "label": "العاقبة",
-     "broll": [
-      "ceramic tiles",
-      "floor tiles"
-     ],
-     "visual": "damaged ceramic floor tiles",
-     "gen": "harsh midday summer sun over an outdoor tiled courtyard, heat haze, several broken ceramic tiles popped up from the floor"
-    },
-    {
-     "text": "مبلّط يعرف شغله صح",
-     "say": "عشان كذا، اطلب مبلّط من المنجز يترك فواصل التمدد صح من البداية.",
-     "icon": "check",
-     "key": "صح",
-     "label": "الحل",
-     "broll": [
-      "tile installation",
-      "tiler"
-     ],
-     "visual": "professional tiler leveling new floor tiles",
-     "gen": "a man's gloved hands placing plastic tile spacers between new ceramic floor tiles, spirit level nearby, outdoor courtyard"
-    },
-    {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
-    }
-   ],
-   "facebook": "قبل عزيمة ولدك بأسبوع، تلقى بلاط الحوش منتفخ ومكسّر 😩\nالسبب غالباً: بلاط مركّب بدون فواصل تمدد.\nومع حر المدينة، البلاط يتمدد وما يلقى له مكان.\nالتأسيس الصح من البداية يوفّر عليك الإعادة.\nهل انتفخ بلاط عندكم قبل؟",
-   "first_comment": "بلاط حوشكم سيراميك ولا بورسلان؟ 👇",
-   "whatsapp": "🧱 بلاط الحوش انتفخ؟\nالسبب غالباً فواصل التمدد\nاطلب مبلّط من المنجز مجاناً",
-   "poll": "هل انتفخ بلاط عندكم قبل؟ ◀ إيه / لا الحمد لله",
-   "hashtags": [
-    "#المدينة_المنورة",
-    "#المنجز",
-    "#تبليط",
-    "#بلاط",
-    "#ترميم"
-   ]
-  },
-  {
-   "id": "ac-guests",
-   "trade": "تكييف",
-   "topic": "المكيف يوقف والضيوف جايين",
-   "reel": [
-    {
-     "text": "الضيوف جايين والمكيف وقف",
-     "say": "الساعة عشرة بالليل، الضيوف بعد ساعة، والمكيف فجأة وقف.",
-     "icon": "ac",
-     "key": "وقف",
-     "label": "",
-     "broll": [
-      "air conditioner",
-      "split air conditioner"
-     ],
-     "visual": "indoor split air conditioner on a wall",
-     "gen": "traditional Saudi majlis at night with floor cushions, a white split air conditioner on the wall switched off, warm lamps, a coffee dallah on a tray"
-    },
-    {
-     "text": "تتصل.. ولا أحد يرد",
-     "say": "تتصل على فني، وثاني، وثالث، ولا أحد يرد عليك.",
-     "icon": "phone",
-     "key": "يرد",
-     "label": "المشكلة",
-     "broll": [
-      "air conditioning",
-      "hvac"
-     ],
-     "visual": "air conditioner unit close-up",
-     "gen": "a man's hand holding a smartphone to his ear, dim living room at night, blurred split air conditioner in background"
-    },
-    {
-     "text": "والسبب ممكن فلتر وسخ",
-     "say": "وأحياناً السبب بسيط: فلتر ما انغسل من بداية الصيف.",
-     "icon": "fan",
-     "key": "فلتر",
-     "label": "السبب",
-     "broll": [
-      "air filter",
-      "air conditioner"
-     ],
-     "visual": "dirty air conditioner filter being removed",
-     "gen": "close-up of a very dusty clogged air conditioner filter being pulled out of a white split AC unit"
-    },
-    {
-     "text": "فني تكييف يتواصل معك",
-     "say": "مع المنجز، تكتب طلبك، وفني التكييف هو اللي يتواصل معك.",
-     "icon": "check",
-     "key": "يتواصل",
-     "label": "الحل",
-     "broll": [
-      "hvac technician",
-      "air conditioner repair"
-     ],
-     "visual": "technician servicing an air conditioner",
-     "gen": "a man's gloved hands cleaning the filter of a white split air conditioner on a wall, technician tools"
-    },
-    {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
-    }
-   ],
-   "facebook": "الساعة عشرة بالليل، الضيوف بعد ساعة، والمكيف وقف 🥵\nتتصل على أكثر من فني ولا أحد يرد.\nوأحياناً السبب بسيط: فلتر ما انغسل من بداية الصيف.\nمع المنجز تكتب طلبك، والفني يتواصل معك.\nمتى آخر مرة غسلت مكيفك؟",
-   "first_comment": "كم مكيف في بيتكم؟ 👇",
-   "whatsapp": "❄️ المكيف وقف والضيوف جايين؟\nاكتب طلبك في المنجز\nوالفني يتواصل معك",
-   "poll": "متى غسلت مكيفك آخر مرة؟ ◀ هالصيف / ما أذكر",
-   "hashtags": [
-    "#المدينة_المنورة",
-    "#المنجز",
-    "#تكييف",
-    "#صيانة_مكيفات",
-    "#غسيل_مكيفات"
-   ]
-  },
-  {
-   "id": "elec-socket",
-   "trade": "كهرباء",
-   "topic": "الفيشة اللي تسخن",
-   "reel": [
-    {
-     "text": "فيشة تسخن؟ لا تطنّشها",
-     "say": "لو فيشة في بيتك تسخن، أو ريحتها محروقة، لا تطنّشها.",
-     "icon": "plug",
-     "key": "تسخن؟",
-     "label": "",
-     "broll": [
-      "electric socket",
-      "power outlet"
-     ],
-     "visual": "wall electrical socket close-up",
-     "gen": "close-up of a white wall power socket with brown scorch marks around it, a plug half inserted"
-    },
-    {
-     "text": "التماس من أخطر الأسباب",
-     "say": "الدفاع المدني يقول إن التماس الكهربائي من أكثر أسباب حرائق البيوت.",
-     "icon": "flame",
-     "key": "التماس",
-     "label": "الحقيقة",
-     "broll": [
-      "electrical wiring",
-      "electrician"
-     ],
-     "visual": "electrical wires and cables close-up",
-     "gen": "close-up of old tangled electrical wires behind an open wall socket, dark background"
-    },
-    {
-     "text": "أفياش فوق بعض = خطر",
-     "say": "والأفياش المركّبة فوق بعض، تحمّل السلك فوق طاقته.",
-     "icon": "bolt",
-     "key": "خطر",
-     "label": "السبب",
-     "broll": [
-      "power strip",
-      "electric plug"
-     ],
-     "visual": "many plugs in a power strip",
-     "gen": "a wall socket overloaded with stacked multi-plug adapters and many plugs, cables everywhere"
-    },
-    {
-     "text": "كهربائي يفحصها قبل المشكلة",
-     "say": "اطلب كهربائي من المنجز، يفحص الأفياش والتمديدات قبل لا تصير مشكلة.",
-     "icon": "check",
-     "key": "يفحصها",
-     "label": "الحل",
-     "broll": [
-      "electrician",
-      "electrical panel"
-     ],
-     "visual": "electrician testing a socket with a tester",
-     "gen": "a man's gloved hands testing a wall socket with a voltage tester screwdriver, open toolbox"
-    },
-    {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
-    }
-   ],
-   "facebook": "فيشة تسخن أو ريحتها محروقة؟ لا تطنّشها ⚠️\nالدفاع المدني يذكر أن التماس الكهربائي من أكثر أسباب حرائق البيوت.\nوالأفياش المركّبة فوق بعض تحمّل السلك فوق طاقته.\nالفحص البسيط اليوم يريحك بكرة.\nكم فيشة مركّبة فوق بعض عندكم؟",
-   "first_comment": "عندكم فيشة تسخن؟ 👇",
-   "whatsapp": "⚡ فيشة تسخن؟ لا تطنّشها\nكهربائي من المنجز يفحصها\nاطلب مجاناً",
-   "poll": "عندك فيشة مركّبة فوق فيشة؟ ◀ إيه / لا",
-   "hashtags": [
-    "#المدينة_المنورة",
-    "#المنجز",
-    "#كهرباء",
-    "#كهربائي",
-    "#سلامة_المنزل"
-   ]
-  },
-  {
-   "id": "brand-newhome",
-   "trade": "كل الخدمات",
-   "topic": "بيت جديد وملاحظات كثيرة",
-   "reel": [
-    {
-     "text": "استلمت البيت.. وبدأت الملاحظات",
-     "say": "استلمت بيتك الجديد، وبعد أسبوع بدأت الملاحظات وحدة ورا الثانية.",
-     "icon": "home",
-     "key": "الملاحظات",
-     "label": "",
-     "broll": [
-      "house interior",
-      "home renovation"
-     ],
-     "visual": "empty new apartment interior",
-     "gen": "brand new empty Saudi apartment living room, beige walls, marble floor, cardboard moving boxes, daylight"
-    },
-    {
-     "text": "الحمّام يسرّب",
-     "say": "الحمّام يسرّب، والموية تحت المغسلة ما وقفت.",
-     "icon": "drop",
-     "key": "يسرّب",
-     "label": "ملاحظة ١",
-     "broll": [
-      "plumber",
-      "bathroom sink"
-     ],
-     "visual": "plumber fixing pipe under a sink",
-     "trade": "سباكة",
-     "gen": "water leaking from a pipe under a bathroom sink cabinet, small puddle on the floor"
-    },
-    {
-     "text": "والفيشة ما تشتغل",
-     "say": "وفيشة المطبخ ما تشتغل، وباب الغرفة ما يقفل.",
-     "icon": "plug",
-     "key": "الفيشة",
-     "label": "ملاحظة ٢",
-     "broll": [
-      "electrician",
-      "electric socket"
-     ],
-     "visual": "electrician repairing a wall socket",
-     "trade": "كهرباء",
-     "gen": "close-up of a new kitchen wall socket with a plug inserted and an unlit kettle beside it"
-    },
-    {
-     "text": "كل الخدمات في مكان واحد",
-     "say": "مع المنجز، كل خدمة يحتاجها بيتك تطلبها من مكان واحد.",
-     "icon": "check",
-     "key": "واحد",
-     "label": "الحل",
-     "broll": [
-      "handyman",
-      "home repair"
-     ],
-     "visual": "handyman with tools repairing at home",
-     "gen": "an organized toolbox with a pipe wrench, voltage tester, paint roller and hammer on the marble floor of a new home"
-    },
-    {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
-    }
-   ],
-   "facebook": "استلمت بيتك الجديد، وبعد أسبوع بدأت الملاحظات 🏠\nتسريب في الحمّام، فيشة ما تشتغل، وباب ما يقفل.\nوكل ملاحظة تحتاج فني مختلف.\nمع المنجز، كل خدمة يحتاجها بيتك تطلبها من مكان واحد.\nإيش أول ملاحظة لقيتها في بيتك الجديد؟",
-   "first_comment": "إيش أكثر شي يخرب عندكم في البيت؟ 👇",
-   "whatsapp": "🏠 بيت جديد وملاحظات كثيرة؟\nكل الخدمات في مكان واحد\nاطلب فنيّك مجاناً من المنجز",
-   "poll": "أكثر شي يخرب عندكم؟ ◀ السباكة / الكهرباء",
-   "hashtags": [
-    "#المدينة_المنورة",
-    "#المنجز",
-    "#صيانة_منزلية",
-    "#تشطيب",
-    "#بيت_جديد"
-   ]
-  },
-  {
-   "id": "plumb-drip",
+   "id": "q-drip",
+   "format": "quiz",
    "trade": "سباكة",
-   "topic": "الحنفية اللي تنقّط",
-   "reel": [
+   "topic": "كم تهدر الحنفية اللي تنقّط",
+   "scenes": [
     {
-     "text": "صوت النقطة هذا يكلّفك",
-     "say": "هالنقطة اللي تسمعها بالليل من المغسلة، مو بسيطة زي ما تتوقع.",
-     "icon": "drop",
-     "key": "يكلّفك",
-     "label": "",
+     "kind": "quiz",
+     "series": "سؤال المنجز",
+     "text": "حنفية تنقّط نقطة كل ثانية.. كم لتر تهدر بالسنة؟",
+     "options": [
+      "١٬٠٠٠ لتر",
+      "٥٬٠٠٠ لتر",
+      "١١٬٠٠٠ لتر"
+     ],
+     "answer": 2,
+     "say": "حنفية تنقّط نقطة كل ثانية، كم لتر تهدر بالسنة؟ ألف؟ خمسة آلاف؟ ولا أحد عشر ألف؟ ثلاثة، اثنين، واحد.",
      "broll": [
       "dripping faucet",
       "faucet"
      ],
-     "visual": "water dripping from a faucet close-up",
-     "gen": "close-up of a chrome faucet with a single water drop falling into a white bathroom sink at night, moody light"
+     "gen": "close-up of a chrome faucet with a water drop falling into a white sink, moody light",
+     "visual": "close-up of a chrome faucet with a water drop falling into a white sink, moody light"
     },
     {
-     "text": "11 ألف لتر في السنة",
-     "say": "الحنفية اللي تنقّط تهدر قرابة أحد عشر ألف لتر بالسنة.",
-     "icon": "alert",
-     "key": "لتر",
-     "label": "الحقيقة",
+     "kind": "reveal",
+     "text": "قرابة ١١٬٠٠٠ لتر!",
+     "say": "قرابة أحد عشر ألف لتر بالسنة، حسب وكالة حماية البيئة الأمريكية.",
      "broll": [
       "water tap",
       "sink"
      ],
-     "visual": "water drops falling into a sink",
-     "gen": "water dripping from a chrome tap into a white basin, drops frozen mid-air, close-up"
+     "gen": "water drops falling from a tap into a white basin, close-up",
+     "visual": "water drops falling from a tap into a white basin, close-up"
     },
     {
-     "text": "فلوس تروح وأنت ما تدري",
-     "say": "يعني موية وفلوس تروح، وأنت ما تدري.",
-     "icon": "clock",
-     "key": "فلوس",
-     "label": "العاقبة",
-     "broll": [
-      "faucet",
-      "bathroom sink"
-     ],
-     "visual": "running tap in a bathroom sink",
-     "gen": "coins scattered in a white sink under a dripping chrome tap"
-    },
-    {
-     "text": "سبّاك يقفل الهدر",
-     "say": "والحل بسيط: سبّاك من المنجز يغيّر الجلدة أو الخلاط، وترتاح.",
+     "text": "والسبب غالباً جلدة صغيرة",
+     "say": "والغريب إن السبب غالباً جلدة صغيرة، ما تكلّف شي.",
+     "label": "ليش؟",
      "icon": "wrench",
-     "key": "الهدر",
-     "label": "الحل",
+     "key": "صغيرة",
      "broll": [
-      "plumber",
-      "faucet repair"
+      "faucet repair",
+      "plumber"
      ],
-     "visual": "plumber repairing a faucet with a wrench",
-     "gen": "a man's hands tightening a chrome faucet with an adjustable wrench under a bathroom sink"
+     "gen": "a man's hands holding a small rubber washer next to a disassembled faucet",
+     "visual": "a man's hands holding a small rubber washer next to a disassembled faucet"
     },
     {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
+     "kind": "comment",
+     "text": "كم كان جوابك؟",
+     "comment": "قلت ألف.. طلعت أحد عشر ألف 😅",
+     "say": "كم كان جوابك قبل لا تعرف؟ قل لنا في التعليقات. وإذا عندك حنفية تنقّط، سبّاك المنجز في البايو."
     }
    ],
-   "facebook": "النقطة اللي تسمعها بالليل من المغسلة مو بسيطة 💧\nحسب وكالة حماية البيئة الأمريكية، الحنفية اللي تنقّط تهدر قرابة 11 ألف لتر بالسنة.\nيعني موية وفلوس تروح وأنت ما تدري.\nوالحل غالباً بسيط: جلدة أو خلاط جديد.\nكم حنفية تنقّط عندكم؟",
-   "first_comment": "عندكم حنفية تنقّط الحين؟ 👇",
-   "whatsapp": "💧 حنفية تنقّط؟\nتهدر قرابة 11 ألف لتر بالسنة\nسبّاك من المنجز يقفل الهدر",
-   "poll": "عندكم حنفية تنقّط؟ ◀ إيه / لا",
+   "services": false,
+   "tiktok_caption": "حنفية تنقّط نقطة كل ثانية.. كم لتر تهدر بالسنة؟ 💧 جاوب قبل لا تشوف الجواب 👇",
+   "first_comment": "المصدر: وكالة حماية البيئة الأمريكية (EPA). جاوبتها صح؟",
    "hashtags": [
     "#المدينة_المنورة",
     "#المنجز",
+    "#صيانة_منزلية",
     "#سباكة",
-    "#سباك",
-    "#ترشيد_المياه"
+    "#ترشيد_المياه",
+    "#سؤال_المنجز"
    ]
   },
   {
-   "id": "paint-humidity",
-   "trade": "دهان",
-   "topic": "دهان يقشّر بسبب الرطوبة",
-   "reel": [
+   "id": "t-heater",
+   "format": "types",
+   "trade": "سباكة",
+   "topic": "أنواع الناس لما يخرب السخان",
+   "scenes": [
     {
-     "text": "الدهان قشّر قدّام الضيوف",
-     "say": "دهنت المجلس قبل شهرين، واليوم الدهان يقشّر قدّام الضيوف.",
-     "icon": "paint",
-     "key": "قشّر",
-     "label": "",
-     "broll": [
-      "wall paint",
-      "painting wall"
-     ],
-     "visual": "peeling paint on an interior wall",
-     "gen": "Saudi majlis wall with paint peeling and flaking off in large pieces, floor cushions below, daylight"
+     "text": "أنواع الناس لما يخرب السخان بالشتاء",
+     "key": "السخان",
+     "say": "أنواع الناس لما يخرب السخان، في عز البرد.",
+     "icon": "thermo",
+     "broll": [],
+     "gen": "",
+     "visual": ""
     },
     {
-     "text": "دهنوا فوق الرطوبة",
-     "say": "لأن الدهّان دهن فوق الرطوبة، وما عالج الجدار قبلها.",
-     "icon": "alert",
-     "key": "الرطوبة",
-     "label": "السبب",
-     "broll": [
-      "painter",
-      "wall"
-     ],
-     "visual": "damp stained wall before painting",
-     "gen": "close-up of a damp wall with dark moisture stains and bubbling paint"
-    },
-    {
-     "text": "دفعت مرتين",
-     "say": "يعني دفعت مرة، وبتدفع مرة ثانية عشان تعيده من جديد.",
-     "icon": "clock",
-     "key": "مرتين",
-     "label": "العاقبة",
-     "broll": [
-      "paint roller",
-      "house painting"
-     ],
-     "visual": "paint roller and paint tray",
-     "gen": "paint roller and tray on the floor next to a wall with peeling paint"
-    },
-    {
-     "text": "دهّان يجهّز الجدار صح",
-     "say": "مع المنجز، تلقى دهّان يعالج الجدار ويجهّزه قبل أول طبقة.",
-     "icon": "check",
-     "key": "صح",
-     "label": "الحل",
-     "broll": [
-      "painter",
-      "paint roller"
-     ],
-     "visual": "painter rolling fresh paint on a wall",
-     "gen": "a man's hand rolling fresh white paint on a smooth primed wall with a paint roller"
-    },
-    {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
-    }
-   ],
-   "facebook": "دهنت المجلس قبل شهرين، واليوم الدهان يقشّر 🎨\nالسبب غالباً: دهان فوق رطوبة ما انعالجت.\nوالنتيجة: تدفع مرة ثانية عشان تعيده.\nالتجهيز الصح للجدار أهم من نوع الدهان نفسه.\nعندكم جدار يقشّر؟",
-   "first_comment": "إيش اللون اللي تحبونه للمجلس؟ 👇",
-   "whatsapp": "🎨 الدهان يقشّر؟\nالسبب غالباً الرطوبة\nاطلب دهّان من المنجز مجاناً",
-   "poll": "عندكم جدار يقشّر؟ ◀ إيه / لا",
-   "hashtags": [
-    "#المدينة_المنورة",
-    "#المنجز",
-    "#دهانات",
-    "#دهان",
-    "#ديكور"
-   ]
-  },
-  {
-   "id": "appl-washer",
-   "trade": "أجهزة كهربائية",
-   "topic": "الغسالة وقفت نص الغسيل",
-   "reel": [
-    {
-     "text": "الغسالة وقفت نص الغسيل",
-     "say": "نص الغسيل، الغسالة وقفت، والموية والملابس داخلها.",
-     "icon": "alert",
-     "key": "وقفت",
-     "label": "",
-     "broll": [
-      "washing machine",
-      "laundry"
-     ],
-     "visual": "front load washing machine with clothes inside",
-     "gen": "front load washing machine stopped mid-cycle with water and clothes trapped inside the glass door, laundry room"
-    },
-    {
-     "text": "وكل واحد يقول: بكرة",
-     "say": "تتصل على أكثر من محل، وكل واحد يقول: بكرة إن شاء الله.",
-     "icon": "phone",
-     "key": "بكرة",
-     "label": "المشكلة",
-     "broll": [
-      "washing machine",
-      "appliance"
-     ],
-     "visual": "washing machine control panel close-up",
-     "gen": "close-up of a washing machine glass door with soapy water trapped inside"
-    },
-    {
-     "text": "والغسيل يتكدّس",
-     "say": "والغسيل يتكدّس، والبيت كله ينتظر.",
-     "icon": "clock",
-     "key": "يتكدّس",
-     "label": "العاقبة",
-     "broll": [
-      "laundry basket",
-      "laundry"
-     ],
-     "visual": "pile of clothes in a laundry basket",
-     "gen": "overflowing laundry basket full of clothes on a tiled floor next to a washing machine"
-    },
-    {
-     "text": "فني أجهزة يتواصل معك",
-     "say": "اكتب طلبك في المنجز، وفني الأجهزة يتواصل معك مباشرة.",
-     "icon": "check",
-     "key": "يتواصل",
-     "label": "الحل",
-     "broll": [
-      "appliance repair",
-      "washing machine repair"
-     ],
-     "visual": "technician repairing a washing machine",
-     "gen": "a man's gloved hands repairing the back panel of a washing machine with a screwdriver"
-    },
-    {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
-    }
-   ],
-   "facebook": "نص الغسيل، الغسالة وقفت والموية والملابس داخلها 😩\nتتصل على أكثر من محل، وكل واحد يقول: بكرة.\nوالغسيل يتكدّس والبيت ينتظر.\nاكتب طلبك في المنجز، وفني الأجهزة يتواصل معك مباشرة.\nإيش أكثر جهاز يخرب عندكم؟",
-   "first_comment": "غسالتكم فتحة أمامية ولا علوية؟ 👇",
-   "whatsapp": "🧺 الغسالة وقفت؟\nفني أجهزة من المنجز يتواصل معك\nاطلب مجاناً",
-   "poll": "أكثر جهاز يخرب عندكم؟ ◀ الغسالة / الثلاجة",
-   "hashtags": [
-    "#المدينة_المنورة",
-    "#المنجز",
-    "#صيانة_أجهزة",
-    "#صيانة_غسالات",
-    "#أجهزة_منزلية"
-   ]
-  },
-  {
-   "id": "iron-gate",
-   "trade": "حدادة",
-   "topic": "باب الحوش يصرّ ويعلّق",
-   "reel": [
-    {
-     "text": "باب الحوش يعلّق كل يوم",
-     "say": "كل ما تفتح باب الحوش، يصرّ ويعلّق، وتدفّه بكتفك.",
-     "icon": "door",
-     "key": "يعلّق",
-     "label": "",
-     "broll": [
-      "metal gate",
-      "iron gate"
-     ],
-     "visual": "metal house gate close-up",
-     "gen": "old metal courtyard gate of a Saudi house in beige stone walls, sunny, gate half open"
-    },
-    {
-     "text": "الصدا أكل المفصلات",
-     "say": "والسبب صدا أكل المفصلات، وشمس الصيف زادت عليه.",
-     "icon": "alert",
-     "key": "الصدا",
-     "label": "السبب",
-     "broll": [
-      "rusty metal",
-      "metal hinge"
-     ],
-     "visual": "rusty metal hinge close-up",
-     "gen": "extreme close-up of a rusty corroded metal hinge on an iron gate"
-    },
-    {
-     "text": "التأخير يكبّر الإصلاح",
-     "say": "وكل ما تأخرت، يتحول الإصلاح البسيط لتغيير كامل.",
-     "icon": "clock",
-     "key": "التأخير",
-     "label": "العاقبة",
-     "broll": [
-      "metal work",
-      "welding"
-     ],
-     "visual": "metal workshop with steel parts",
-     "gen": "badly rusted bottom edge of a metal gate with flaking paint"
-    },
-    {
-     "text": "حدّاد يرجّعه زي الجديد",
-     "say": "حدّاد من المنجز يصلّح المفصلات، ويدهن الباب ضد الصدا.",
-     "icon": "hammer",
-     "key": "حدّاد",
-     "label": "الحل",
-     "broll": [
-      "welder",
-      "welding"
-     ],
-     "visual": "welder working on a metal gate with sparks",
-     "gen": "a welder in a welding mask welding a metal gate hinge with bright sparks"
-    },
-    {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
-    }
-   ],
-   "facebook": "باب الحوش يصرّ ويعلّق كل ما تفتحه؟ 🚪\nالسبب غالباً صدا في المفصلات، وشمس الصيف تزيده.\nوكل ما تأخرت، يكبر الإصلاح.\nحدّاد يصلّح المفصلات ويدهن الباب ضد الصدا.\nباب حوشكم حديد ولا ألمنيوم؟",
-   "first_comment": "باب حوشكم يصرّ؟ 👇",
-   "whatsapp": "🔩 باب الحوش يعلّق؟\nحدّاد من المنجز يصلّحه\nاطلب مجاناً",
-   "poll": "باب حوشكم يصرّ؟ ◀ إيه / لا",
-   "hashtags": [
-    "#المدينة_المنورة",
-    "#المنجز",
-    "#حدادة",
-    "#أبواب_حديد",
-    "#صيانة_منزلية"
-   ]
-  },
-  {
-   "id": "hotel-ac",
-   "trade": "تكييف",
-   "topic": "فندق في الموسم ومكيف خربان",
-   "reel": [
-    {
-     "text": "النزيل وصل.. والمكيف خربان",
-     "say": "نزيل وصل الفندق بعد سفر طويل، ومكيف غرفته ما يبرّد.",
-     "icon": "ac",
-     "key": "خربان",
-     "label": "",
-     "broll": [
-      "hotel room",
-      "air conditioner"
-     ],
-     "visual": "hotel room with air conditioner",
-     "gen": "clean hotel room with a made bed and a white split air conditioner on the wall, a suitcase by the door"
-    },
-    {
-     "text": "كل غرفة مقفلة خسارة",
-     "say": "وفي موسم الزوار، كل غرفة مقفلة يعني حجز ضايع.",
-     "icon": "calendar",
-     "key": "خسارة",
-     "label": "المشكلة",
-     "broll": [
-      "hotel room",
-      "hotel"
-     ],
-     "visual": "empty hotel room bed",
-     "gen": "empty hotel corridor with closed room doors, warm lights"
-    },
-    {
-     "text": "وفريق الصيانة مشغول",
-     "say": "وفريق الصيانة عندك مشغول ببلاغات ثانية.",
-     "icon": "wrench",
-     "key": "مشغول",
-     "label": "العاقبة",
-     "broll": [
-      "maintenance",
-      "hvac technician"
-     ],
-     "visual": "maintenance technician with tools",
-     "gen": "hotel maintenance tool cart in a corridor"
-    },
-    {
-     "text": "فنيين من شبكة المنجز",
-     "say": "المنجز يوصلك بفنيين تكييف وسباكة وكهرباء في المدينة، بطلب واحد.",
-     "icon": "check",
-     "key": "المنجز",
-     "label": "الحل",
-     "broll": [
-      "hvac technician",
-      "air conditioner repair"
-     ],
-     "visual": "technician servicing an air conditioner",
-     "gen": "a man's gloved hands servicing a split air conditioner in a hotel room"
-    },
-    {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
-    }
-   ],
-   "facebook": "للفنادق والشقق المفروشة في المدينة 🏨\nنزيل وصل بعد سفر طويل، ومكيف غرفته ما يبرّد.\nفي موسم الزوار، كل غرفة مقفلة يعني حجز ضايع.\nالمنجز يوصلك بفنيين تكييف وسباكة وكهرباء بطلب واحد.\nكم غرفة عندكم تحتاج صيانة دورية؟",
-   "first_comment": "تديرون فندق أو شقق مفروشة؟ 👇",
-   "whatsapp": "🏨 فندقك يحتاج فني بسرعة؟\nالمنجز يوصلك بفنيين في المدينة\nاطلب مجاناً",
-   "poll": "صيانة فندقك؟ ◀ فريق داخلي / فنيين من برّا",
-   "hashtags": [
-    "#المدينة_المنورة",
-    "#المنجز",
-    "#فنادق_المدينة",
-    "#شقق_مفروشة",
-    "#صيانة_فنادق"
-   ]
-  },
-  {
-   "id": "carp-hinge",
-   "trade": "نجارة",
-   "topic": "باب الدولاب طاح",
-   "reel": [
-    {
-     "text": "باب الدولاب طاح فجأة",
-     "say": "تفتح باب الدولاب، وفجأة يطيح في يدك.",
-     "icon": "door",
-     "key": "طاح",
-     "label": "",
-     "broll": [
-      "wardrobe door",
-      "cabinet door"
-     ],
-     "visual": "wooden wardrobe door close-up",
-     "gen": "wooden wardrobe with one door hanging crooked from a broken hinge, bedroom"
-    },
-    {
-     "text": "مفصلة رخيصة ومرتخية",
-     "say": "والسبب مفصلة رخيصة، ومسامير ما انشدّت من يوم التركيب.",
-     "icon": "alert",
-     "key": "مفصلة",
-     "label": "السبب",
-     "broll": [
-      "door hinge",
-      "cabinet hinge"
-     ],
-     "visual": "cabinet hinge close-up",
-     "gen": "close-up of a loose cabinet hinge with screws pulled out of the wood"
-    },
-    {
-     "text": "والترقيع ما يدوم",
-     "say": "تلزقها، تربطها، وبعد أسبوع ترجع نفس المشكلة.",
-     "icon": "clock",
-     "key": "الترقيع",
-     "label": "العاقبة",
-     "broll": [
-      "carpenter",
-      "wooden cabinet"
-     ],
-     "visual": "loose wooden cabinet door",
-     "gen": "wardrobe door held with tape as a temporary fix, close-up"
-    },
-    {
-     "text": "نجار يضبطه صح",
-     "say": "اطلب نجار من المنجز، يغيّر المفصلات ويضبط الباب صح.",
-     "icon": "hammer",
-     "key": "نجار",
-     "label": "الحل",
-     "broll": [
-      "carpenter",
-      "woodworking"
-     ],
-     "visual": "carpenter fixing a cabinet door with a drill",
-     "gen": "a man's hands installing a new cabinet hinge with a cordless drill"
-    },
-    {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
-    }
-   ],
-   "facebook": "تفتح باب الدولاب، وفجأة يطيح في يدك 🚪\nالسبب غالباً مفصلة رخيصة ومسامير ما انشدّت من يوم التركيب.\nوالترقيع ما يدوم أكثر من أسبوع.\nنجار يغيّر المفصلات ويضبط الباب صح.\nعندكم باب دولاب مرتخي؟",
-   "first_comment": "دواليبكم خشب ولا ألمنيوم؟ 👇",
-   "whatsapp": "🪵 باب الدولاب مرتخي؟\nنجار من المنجز يضبطه\nاطلب مجاناً",
-   "poll": "عندكم باب دولاب مرتخي؟ ◀ إيه / لا",
-   "hashtags": [
-    "#المدينة_المنورة",
-    "#المنجز",
-    "#نجارة",
-    "#نجار",
-    "#دواليب"
-   ]
-  },
-  {
-   "id": "gyps-crack",
-   "trade": "جبس بورد",
-   "topic": "شق في سقف الجبس",
-   "reel": [
-    {
-     "text": "شق السقف يكبر",
-     "say": "شق صغير في سقف الجبس، تقول عادي، بس هو يكبر كل يوم.",
-     "icon": "home",
-     "key": "يكبر",
-     "label": "",
-     "broll": [
-      "ceiling",
-      "drywall"
-     ],
-     "visual": "white gypsum ceiling close-up",
-     "gen": "white gypsum board ceiling with a long crack running across it, living room with a chandelier"
-    },
-    {
-     "text": "تثبيت ضعيف أو تسريب",
-     "say": "وغالباً السبب تثبيت ضعيف، أو تسريب موية فوقه.",
+     "style": "head",
+     "text": "الأول: «عادي، الموية الباردة صحية»",
+     "key": "صحية»",
+     "say": "الأول: يقول عادي، الموية الباردة صحية، ويطلع من الحمام يرجف.",
+     "label": "النوع ١",
      "icon": "drop",
-     "key": "تسريب",
-     "label": "السبب",
-     "broll": [
-      "ceiling",
-      "plasterboard"
-     ],
-     "visual": "ceiling with water stain",
-     "gen": "gypsum ceiling with a brown water stain and a crack"
+     "nobg": true
     },
     {
-     "text": "ممكن لوح كامل ينزل",
-     "say": "ولو تأخرت، ممكن لوح كامل ينزل على الأرض.",
-     "icon": "alert",
-     "key": "لوح",
-     "label": "العاقبة",
-     "broll": [
-      "drywall",
-      "ceiling repair"
-     ],
-     "visual": "damaged drywall ceiling panel",
-     "gen": "sagging damaged gypsum ceiling panel in a room"
+     "style": "head",
+     "text": "الثاني: يفكّه من يوتيوب",
+     "key": "يوتيوب",
+     "say": "الثاني: يفتح يوتيوب، ويفك السخان بنفسه، ويطلع له برغي زايد.",
+     "label": "النوع ٢",
+     "icon": "wrench",
+     "nobg": true
     },
     {
-     "text": "فني جبس يصلّحه من أصله",
-     "say": "فني جبس بورد من المنجز يكشف السبب، ويصلّح الشق من أصله.",
+     "style": "head",
+     "text": "الثالث: يسخّن الموية في القدر",
+     "key": "القدر",
+     "say": "الثالث: يرجع لأيام زمان، ويسخّن الموية في القدر.",
+     "label": "النوع ٣",
+     "icon": "flame",
+     "nobg": true
+    },
+    {
+     "style": "head",
+     "text": "الرابع: يكتب طلبه في المنجز",
+     "key": "المنجز",
+     "say": "والرابع: يكتب طلبه في المنجز، والسبّاك يتواصل معه.",
+     "label": "النوع ٤",
      "icon": "check",
-     "key": "أصله",
-     "label": "الحل",
-     "broll": [
-      "drywall",
-      "plasterer"
-     ],
-     "visual": "worker installing drywall ceiling",
-     "gen": "a man on a ladder fixing a gypsum board ceiling with a drill"
+     "nobg": true
     },
     {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
+     "kind": "comment",
+     "text": "وأنت أي نوع؟",
+     "comment": "أنا الثاني.. والبرغي للحين عندي 😂",
+     "say": "وأنت أي نوع؟ اعترف في التعليقات."
     }
    ],
-   "facebook": "شق صغير في سقف الجبس؟ لا تقول عادي 🏠\nغالباً السبب تثبيت ضعيف أو تسريب موية فوقه.\nولو تأخرت، ممكن لوح كامل ينزل.\nالكشف المبكر يوفّر عليك تغيير السقف كامل.\nعندكم شقوق في السقف؟",
-   "first_comment": "تحبون الجبس بورد بإضاءة مخفية؟ 👇",
-   "whatsapp": "🏠 شق في سقف الجبس؟\nفني جبس بورد من المنجز يصلّحه\nاطلب مجاناً",
-   "poll": "عندكم شق في السقف؟ ◀ إيه / لا",
+   "services": false,
+   "tiktok_caption": "أنواع الناس لما يخرب السخان بالشتاء 🥶 وأنت أي نوع؟ 👇",
+   "first_comment": "إذا سخانك يطقطق أو يسرّب من تحت، لا تفكّه بنفسك — الكهرباء والموية ما يجتمعون.",
    "hashtags": [
     "#المدينة_المنورة",
     "#المنجز",
-    "#جبس_بورد",
-    "#ديكورات_جبس",
-    "#أسقف"
+    "#صيانة_منزلية",
+    "#سخان",
+    "#شتاء",
+    "#ضحك"
    ]
   },
   {
-   "id": "ac-bill",
+   "id": "m-ac16",
+   "format": "myth",
    "trade": "تكييف",
-   "topic": "فاتورة الكهرباء والتكييف",
-   "reel": [
+   "topic": "المكيف على ١٦ يبرّد أسرع؟",
+   "scenes": [
     {
-     "text": "ليش الفاتورة كذا؟",
-     "say": "جات فاتورة الكهرباء، وتقول في نفسك: ليش كذا؟",
-     "icon": "bolt",
-     "key": "الفاتورة",
-     "label": "",
-     "broll": [
-      "electricity meter",
-      "air conditioner"
+     "kind": "quiz",
+     "series": "صح ولا غلط؟",
+     "text": "«حط المكيف على ١٦ عشان يبرّد أسرع»",
+     "options": [
+      "صح",
+      "غلط"
      ],
-     "visual": "electricity meter close-up",
-     "gen": "electricity meter on the outside wall of a Saudi house, sunny"
-    },
-    {
-     "text": "التكييف 70% من الاستهلاك",
-     "say": "حسب كفاءة، التكييف ياخذ قرابة سبعين بالمية من استهلاك البيت.",
-     "icon": "ac",
-     "key": "التكييف",
-     "label": "الحقيقة",
+     "answer": 1,
+     "say": "صح ولا غلط؟ تحط المكيف على ستة عشر، عشان يبرّد أسرع. فكّر. ثلاثة، اثنين، واحد.",
      "broll": [
       "air conditioner",
       "split air conditioner"
      ],
-     "visual": "air conditioner unit on a wall",
-     "gen": "several white split air conditioner outdoor units on a house wall, hot summer day"
+     "gen": "a white split air conditioner on a living room wall, remote control in hand",
+     "visual": "a white split air conditioner on a living room wall, remote control in hand"
     },
     {
-     "text": "مكيف وسخ يشتغل أكثر",
-     "say": "ولو المكيف ما انغسل، يشتغل أكثر عشان يبرّد نفس الغرفة.",
+     "kind": "reveal",
+     "text": "غلط!",
+     "say": "غلط! المكيف يبرّد بنفس السرعة، بس يشتغل أطول ويصرف كهرباء أكثر.",
+     "broll": [
+      "air conditioner",
+      "thermostat"
+     ],
+     "gen": "air conditioner remote control showing the temperature display, close-up",
+     "visual": "air conditioner remote control showing the temperature display, close-up"
+    },
+    {
+     "text": "اضبطه على اللي تبيه من البداية",
+     "say": "حسب وزارة الطاقة الأمريكية، اضبطه على الدرجة اللي تبيها من البداية.",
+     "label": "الصح",
+     "icon": "thermo",
+     "key": "البداية",
+     "broll": [
+      "air conditioner",
+      "air conditioning"
+     ],
+     "gen": "hand adjusting a split AC with a remote control",
+     "visual": "hand adjusting a split AC with a remote control"
+    },
+    {
+     "kind": "comment",
+     "text": "كنت تسويها؟",
+     "comment": "كل يوم أحطه على ١٦ 🙈",
+     "say": "كنت تحطه على ستة عشر؟ اعترف في التعليقات."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "صح ولا غلط؟ المكيف على ١٦ يبرّد أسرع ❄️ جاوب قبل الجواب 👇",
+   "first_comment": "المصدر: وزارة الطاقة الأمريكية. وتذكير: ٢٤ درجة خيار مريح وموفّر.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#تكييف",
+    "#صح_ولا_غلط",
+    "#ترشيد_الكهرباء"
+   ]
+  },
+  {
+   "id": "tip-toilet-dye",
+   "format": "tip",
+   "trade": "سباكة",
+   "topic": "اكتشف تسريب السيفون بالصبغة",
+   "scenes": [
+    {
+     "text": "سيفونك يسرّب وأنت ما تدري؟",
+     "key": "يسرّب",
+     "say": "سيفونك ممكن يسرّب بصمت، وأنت ما تدري. جرّب هالحيلة.",
+     "icon": "drop",
+     "broll": [
+      "toilet",
+      "bathroom"
+     ],
+     "gen": "a clean white toilet in a bathroom, tank lid visible",
+     "visual": "a clean white toilet in a bathroom, tank lid visible"
+    },
+    {
+     "text": "نقطتين صبغة طعام في الخزان",
+     "say": "حط كم نقطة صبغة طعام في خزان السيفون، مو في الكرسي.",
+     "label": "الخطوة ١",
+     "icon": "drop",
+     "key": "الخزان",
+     "broll": [
+      "toilet tank",
+      "food coloring"
+     ],
+     "gen": "hands adding drops of blue food coloring into a toilet tank",
+     "visual": "hands adding drops of blue food coloring into a toilet tank",
+     "style": "head"
+    },
+    {
+     "text": "انتظر عشر دقايق بدون سحب",
+     "say": "انتظر عشر دقايق، وانتبه لا تسحب السيفون.",
+     "label": "الخطوة ٢",
+     "icon": "clock",
+     "key": "سحب",
+     "broll": [
+      "toilet",
+      "bathroom"
+     ],
+     "gen": "a toilet with the tank lid off and a phone timer beside it",
+     "visual": "a toilet with the tank lid off and a phone timer beside it",
+     "style": "head"
+    },
+    {
+     "text": "اللون نزل؟ عندك تسريب",
+     "say": "إذا نزل اللون للكرسي، عندك تسريب. وهذا ممكن يهدر مئات اللترات باليوم.",
+     "label": "النتيجة",
+     "icon": "alert",
+     "key": "تسريب",
+     "broll": [
+      "toilet bowl",
+      "toilet"
+     ],
+     "gen": "blue tinted water in a white toilet bowl, close-up",
+     "visual": "blue tinted water in a white toilet bowl, close-up",
+     "style": "head"
+    },
+    {
+     "kind": "comment",
+     "text": "جرّبها وقل لنا",
+     "comment": "جربتها.. وطلع عندي تسريب 😳",
+     "say": "جربها اليوم، وقل لنا النتيجة في التعليقات. ولو طلع تسريب، سبّاك المنجز في البايو."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "حيلة ١٠ دقايق تكشف تسريب السيفون الصامت 🚽💧 جربها وقل لنا النتيجة 👇",
+   "first_comment": "المصدر: وكالة حماية البيئة الأمريكية (EPA). احفظ المقطع لين تجربها.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#سباكة",
+    "#حيلة",
+    "#نصائح_منزلية"
+   ]
+  },
+  {
+   "id": "d-tech1",
+   "format": "dict",
+   "trade": "كل الخدمات",
+   "topic": "قاموس المعلمين",
+   "scenes": [
+    {
+     "text": "قاموس المعلمين",
+     "key": "المعلمين",
+     "say": "قاموس المعلمين. ترجمة الجمل اللي نسمعها كل يوم.",
+     "icon": "home",
+     "broll": [],
+     "gen": "",
+     "visual": ""
+    },
+    {
+     "kind": "dict",
+     "phrase": "«ربع ساعة وأنا عندك»",
+     "meaning": "تغدّى.. وتعشّى.. وانتظر",
+     "say": "ربع ساعة وأنا عندك. يعني: تغدّى، وتعشّى، وانتظر.",
+     "icon": "clock",
+     "nobg": true
+    },
+    {
+     "kind": "dict",
+     "phrase": "«شغلة بسيطة»",
+     "meaning": "الفاتورة مو بسيطة",
+     "say": "شغلة بسيطة. يعني: الفاتورة مو بسيطة.",
+     "icon": "wrench",
+     "nobg": true
+    },
+    {
+     "kind": "dict",
+     "phrase": "«أنا في الطريق»",
+     "meaning": "توّه صحى",
+     "say": "أنا في الطريق. يعني: توّه صحى.",
+     "icon": "phone",
+     "nobg": true
+    },
+    {
+     "kind": "comment",
+     "text": "وش أشهر جملة سمعتها؟",
+     "comment": "«القطعة مو موجودة، بكرة أجيبها»",
+     "say": "وأنت، وش أشهر جملة سمعتها من معلم؟ اكتبها تحت. ولما تحتاج فني، المنجز في البايو."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "قاموس المعلمين 📖😂 وش أشهر جملة سمعتها؟ 👇",
+   "first_comment": "مع احترامنا لكل فني يحترم وقت الناس 🤝 كمّلوا القاموس في التعليقات",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#ضحك",
+    "#قاموس_المعلمين",
+    "#فنيين"
+   ]
+  },
+  {
+   "id": "q-fan",
+   "format": "quiz",
+   "trade": "كهرباء",
+   "topic": "اتجاه المروحة السقفية بالشتاء",
+   "scenes": [
+    {
+     "kind": "quiz",
+     "series": "سؤال المنجز",
+     "text": "المروحة السقفية بالشتاء.. تدوّرها مع عقارب الساعة ولا عكسها؟",
+     "options": [
+      "مع عقارب الساعة",
+      "عكس عقارب الساعة"
+     ],
+     "answer": 0,
+     "say": "المروحة السقفية بالشتاء، تدوّرها مع عقارب الساعة ولا عكسها؟ ثلاثة، اثنين، واحد.",
+     "broll": [
+      "ceiling fan"
+     ],
+     "gen": "a ceiling fan in a cozy Saudi living room at night, warm lights",
+     "visual": "a ceiling fan in a cozy Saudi living room at night, warm lights"
+    },
+    {
+     "kind": "reveal",
+     "text": "مع عقارب الساعة.. وعلى خفيف",
+     "say": "مع عقارب الساعة، وعلى سرعة خفيفة. عشان تنزّل الهوا الدافي اللي متجمع فوق.",
+     "broll": [
+      "ceiling fan"
+     ],
+     "gen": "ceiling fan rotating slowly, view from below",
+     "visual": "ceiling fan rotating slowly, view from below"
+    },
+    {
+     "text": "وبالصيف رجّعها عكس عقارب الساعة",
+     "say": "وبالصيف رجّعها عكس عقارب الساعة. وفيه زر صغير في جسم المروحة يغيّر الاتجاه.",
+     "label": "وبالصيف؟",
      "icon": "fan",
-     "key": "وسخ",
+     "key": "الساعة",
+     "broll": [
+      "ceiling fan"
+     ],
+     "gen": "close-up of the direction switch on a ceiling fan motor housing",
+     "visual": "close-up of the direction switch on a ceiling fan motor housing"
+    },
+    {
+     "kind": "comment",
+     "text": "كنت تعرفها؟",
+     "comment": "عمري ما دريت إن فيه زر 😳",
+     "say": "كنت تعرف إن المروحة لها اتجاهين؟ قل لنا في التعليقات."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "المروحة السقفية بالشتاء.. مع عقارب الساعة ولا عكسها؟ 🌀 جاوب 👇",
+   "first_comment": "المصدر: وزارة الطاقة الأمريكية. الزر غالباً في جسم المروحة — افصل الكهرباء ووقّفها قبل لا تغيّره.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#كهرباء",
+    "#سؤال_المنجز",
+    "#شتاء"
+   ]
+  },
+  {
+   "id": "c-rain",
+   "format": "checklist",
+   "trade": "كل الخدمات",
+   "topic": "افحصها قبل المطر",
+   "scenes": [
+    {
+     "text": "٣ أشياء افحصها قبل المطرة الجاية",
+     "key": "المطرة",
+     "say": "ثلاث أشياء افحصها في بيتك قبل المطرة الجاية.",
+     "icon": "home",
+     "broll": [
+      "rain on roof",
+      "rain"
+     ],
+     "gen": "rain falling on the flat rooftop of a Saudi house, beige walls",
+     "visual": "rain falling on the flat rooftop of a Saudi house, beige walls"
+    },
+    {
+     "text": "مزراب السطح نظيف؟",
+     "say": "أولاً: مزراب السطح. إذا انسد بالغبار، الموية تتجمع وتنزل من السقف.",
+     "label": "١ من ٣",
+     "icon": "drop",
+     "key": "نظيف؟",
+     "broll": [
+      "roof drain",
+      "rain gutter"
+     ],
+     "gen": "a clogged roof drain with dust and leaves on a flat concrete roof",
+     "visual": "a clogged roof drain with dust and leaves on a flat concrete roof",
+     "style": "head"
+    },
+    {
+     "text": "شقوق السطح والعزل",
+     "say": "ثانياً: الشقوق في السطح. شق صغير اليوم، بقعة في سقف الغرفة بكرة.",
+     "label": "٢ من ٣",
+     "icon": "alert",
+     "key": "والعزل",
+     "broll": [
+      "roof",
+      "waterproofing"
+     ],
+     "gen": "cracked waterproofing layer on a flat rooftop",
+     "visual": "cracked waterproofing layer on a flat rooftop",
+     "style": "head"
+    },
+    {
+     "text": "التوصيلات اللي برّا",
+     "say": "ثالثاً: أي توصيلة كهربا برّا، ارفعها وغطّها، الموية والكهربا ما يجتمعون.",
+     "label": "٣ من ٣",
+     "icon": "plug",
+     "key": "برّا",
+     "broll": [
+      "outdoor socket",
+      "extension cord"
+     ],
+     "gen": "outdoor electrical socket with a weatherproof cover on a house wall",
+     "visual": "outdoor electrical socket with a weatherproof cover on a house wall",
+     "style": "head"
+    },
+    {
+     "kind": "comment",
+     "text": "وش نسينا؟",
+     "comment": "النوافذ.. تدخل منها الموية كل سنة 😩",
+     "say": "وش نسينا؟ كمّل القائمة في التعليقات."
+    }
+   ],
+   "services": true,
+   "tiktok_caption": "٣ أشياء افحصها قبل المطرة الجاية 🌧️ وش نسينا؟ 👇",
+   "first_comment": "احفظ المقطع وارجع له قبل المطر. وإذا لقيت شي، المنجز يوصلك بالفني المناسب.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#مطر",
+    "#عزل_أسطح",
+    "#نصائح_منزلية"
+   ]
+  },
+  {
+   "id": "d-cust",
+   "format": "dict",
+   "trade": "كل الخدمات",
+   "topic": "قاموس الزباين",
+   "scenes": [
+    {
+     "text": "قاموس الزباين.. من عيون الفني",
+     "key": "الزباين",
+     "say": "وبما إننا ترجمنا جمل المعلمين، هذا قاموس الزباين، من عيون الفني.",
+     "icon": "wrench",
+     "broll": [],
+     "gen": "",
+     "visual": ""
+    },
+    {
+     "kind": "dict",
+     "phrase": "«شغلة دقيقتين بس»",
+     "meaning": "نص يوم شغل",
+     "say": "شغلة دقيقتين بس. يعني: نص يوم شغل.",
+     "icon": "clock",
+     "nobg": true
+    },
+    {
+     "kind": "dict",
+     "phrase": "«الفني اللي قبلك قال سهلة»",
+     "meaning": "الفني اللي قبلك خرّبها",
+     "say": "الفني اللي قبلك قال سهلة. يعني: الفني اللي قبلك خرّبها.",
+     "icon": "alert",
+     "nobg": true
+    },
+    {
+     "kind": "dict",
+     "phrase": "«كم آخر سعر؟»",
+     "meaning": "نزّل النص",
+     "say": "كم آخر سعر؟ يعني: نزّل النص.",
+     "icon": "star",
+     "nobg": true
+    },
+    {
+     "kind": "comment",
+     "text": "يا فنيين.. كمّلوا القاموس",
+     "comment": "«ترى عندنا كل الأدوات، بس ما نعرف وينها»",
+     "say": "يا فنيين، وش أغرب جملة سمعتوها من زبون؟ كمّلوا القاموس في التعليقات."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "قاموس الزباين.. من عيون الفني 😂🔧 يا فنيين كمّلوا القاموس 👇",
+   "first_comment": "الطرفين لهم قاموس 😄 وش جملتك المفضلة؟",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#ضحك",
+    "#فنيين",
+    "#قاموس_المعلمين"
+   ]
+  },
+  {
+   "id": "m-acid",
+   "format": "myth",
+   "trade": "سباكة",
+   "topic": "ماء النار يحل الانسداد؟",
+   "scenes": [
+    {
+     "kind": "quiz",
+     "series": "صح ولا غلط؟",
+     "text": "«ماء النار يحل أي انسداد»",
+     "options": [
+      "صح",
+      "غلط"
+     ],
+     "answer": 1,
+     "say": "صح ولا غلط؟ ماء النار يحل أي انسداد في المغسلة. ثلاثة، اثنين، واحد.",
+     "broll": [
+      "clogged sink",
+      "sink drain"
+     ],
+     "gen": "a clogged bathroom sink full of standing water",
+     "visual": "a clogged bathroom sink full of standing water"
+    },
+    {
+     "kind": "reveal",
+     "text": "غلط!",
+     "say": "غلط! ممكن يضر المواسير، ويضرك أنت لو طرطش على يدك أو عيونك.",
+     "broll": [
+      "sink drain",
+      "plumbing"
+     ],
+     "gen": "close-up of a sink drain",
+     "visual": "close-up of a sink drain"
+    },
+    {
+     "text": "جرّب المكبس أول",
+     "say": "جرّب المكبس أول، وإذا ما نفع، السبّاك يفتحه بدون ما يخرب المواسير.",
+     "label": "الصح",
+     "icon": "wrench",
+     "key": "أول",
+     "broll": [
+      "plunger",
+      "plumber"
+     ],
+     "gen": "a rubber plunger over a sink drain",
+     "visual": "a rubber plunger over a sink drain"
+    },
+    {
+     "kind": "comment",
+     "text": "وش تستخدم أنت؟",
+     "comment": "أنا أصب موية حارة وأدعي 😅",
+     "say": "وأنت، وش تستخدم لما تنسد المغسلة؟ قل لنا."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "صح ولا غلط؟ ماء النار يحل أي انسداد 🧪 جاوب 👇",
+   "first_comment": "السلامة أول: لا تخلط منظفات المجاري مع بعض أبداً.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#سباكة",
+    "#صح_ولا_غلط",
+    "#انسداد"
+   ]
+  },
+  {
+   "id": "t-breaker",
+   "format": "types",
+   "trade": "كهرباء",
+   "topic": "أنواع الناس لما تطفي الكهربا",
+   "scenes": [
+    {
+     "text": "أنواع الناس لما تطفي الكهربا",
+     "key": "الكهربا",
+     "say": "أنواع الناس لما تطفي الكهربا فجأة.",
+     "icon": "bolt",
+     "broll": [],
+     "gen": "",
+     "visual": ""
+    },
+    {
+     "style": "head",
+     "text": "الأول: يدوّر الطبلون بكشاف الجوال",
+     "key": "الطبلون",
+     "say": "الأول: يشغّل كشاف الجوال، ويدوّر الطبلون ربع ساعة.",
+     "label": "النوع ١",
+     "icon": "phone",
+     "nobg": true
+    },
+    {
+     "style": "head",
+     "text": "الثاني: يرفع القاطع.. ويطيح.. ويرفعه",
+     "key": "القاطع..",
+     "say": "الثاني: يرفع القاطع، يطيح، يرفعه مرة ثانية. وهذا غلط، القاطع يحميك.",
+     "label": "النوع ٢",
+     "icon": "alert",
+     "nobg": true
+    },
+    {
+     "style": "head",
+     "text": "الثالث: «عندكم كهربا؟»",
+     "key": "كهربا؟»",
+     "say": "الثالث: يرسل للجيران، عندكم كهربا؟",
+     "label": "النوع ٣",
+     "icon": "home",
+     "nobg": true
+    },
+    {
+     "style": "head",
+     "text": "الرابع: يطلب كهربائي",
+     "key": "كهربائي",
+     "say": "والرابع: إذا القاطع يطيح كل شوي، يطلب كهربائي من المنجز.",
+     "label": "النوع ٤",
+     "icon": "check",
+     "nobg": true
+    },
+    {
+     "kind": "comment",
+     "text": "وأنت أي نوع؟",
+     "comment": "أنا الثالث.. وأرسل للقروب كله 😂",
+     "say": "وأنت أي نوع؟ قل لنا في التعليقات."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "أنواع الناس لما تطفي الكهربا ⚡ وأنت أي نوع؟ 👇",
+   "first_comment": "معلومة: القاطع اللي يطيح كل شوي يعني حمل زايد أو تماس — لا ترفعه مرة ورا مرة، ولا تركّب قاطع أكبر.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#كهرباء",
+    "#ضحك",
+    "#سلامة_المنزل"
+   ]
+  },
+  {
+   "id": "tip-drain-smell",
+   "format": "tip",
+   "trade": "سباكة",
+   "topic": "ريحة البلاعة في الحمام",
+   "scenes": [
+    {
+     "text": "ريحة البلاعة طالعة؟",
+     "key": "البلاعة",
+     "say": "ريحة البلاعة طالعة من الحمام اللي ما أحد يستخدمه؟ السبب أبسط مما تتوقع.",
+     "icon": "drop",
+     "broll": [
+      "floor drain",
+      "bathroom"
+     ],
+     "gen": "a floor drain in a tiled bathroom, close-up",
+     "visual": "a floor drain in a tiled bathroom, close-up"
+    },
+    {
+     "text": "الحاجز المائي نشف",
+     "say": "تحت كل بلاعة فيه موية بسيطة تسد الريحة، ولما ما تستخدمها، تنشف.",
      "label": "السبب",
+     "icon": "alert",
+     "key": "نشف",
+     "broll": [
+      "floor drain",
+      "bathroom floor"
+     ],
+     "gen": "dry floor drain in a bathroom corner",
+     "visual": "dry floor drain in a bathroom corner",
+     "style": "head"
+    },
+    {
+     "text": "صب موية كل أسبوع",
+     "say": "الحل: صب كاسة موية في البلاعات اللي ما تستخدمها، كل أسبوع.",
+     "label": "الحل",
+     "icon": "check",
+     "key": "أسبوع",
+     "broll": [
+      "pouring water",
+      "floor drain"
+     ],
+     "gen": "hand pouring water from a cup into a bathroom floor drain",
+     "visual": "hand pouring water from a cup into a bathroom floor drain",
+     "style": "head"
+    },
+    {
+     "text": "ما راحت؟ نادِ السبّاك",
+     "say": "وإذا الريحة ما راحت، ممكن يكون في التصريف مشكلة، وهنا تحتاج سبّاك.",
+     "label": "وإذا ما نفع؟",
+     "icon": "wrench",
+     "key": "السبّاك",
+     "broll": [
+      "plumber",
+      "drain pipe"
+     ],
+     "gen": "plumber inspecting a drain pipe",
+     "visual": "plumber inspecting a drain pipe",
+     "style": "head"
+    },
+    {
+     "kind": "comment",
+     "text": "جربتها؟",
+     "comment": "صبيت موية.. والريحة راحت فعلاً 👌",
+     "say": "جربها وقل لنا. واحفظ المقطع للحمام اللي فوق."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "ريحة البلاعة في الحمام اللي ما أحد يستخدمه؟ 🤢 الحل بكاسة موية 👇",
+   "first_comment": "احفظ المقطع وارسله لأحد يحتاجه 🙏",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#سباكة",
+    "#حيلة",
+    "#نصائح_منزلية"
+   ]
+  },
+  {
+   "id": "q-ac-share",
+   "format": "quiz",
+   "trade": "تكييف",
+   "topic": "كم ياخذ التكييف من الكهرباء",
+   "scenes": [
+    {
+     "kind": "quiz",
+     "series": "سؤال المنجز",
+     "text": "كم ياخذ التكييف من كهرباء بيتك؟",
+     "options": [
+      "٢٠٪",
+      "٤٠٪",
+      "قرابة ٧٠٪"
+     ],
+     "answer": 2,
+     "say": "كم ياخذ التكييف من كهرباء بيتك؟ عشرين بالمية؟ أربعين؟ ولا قرابة سبعين؟ ثلاثة، اثنين، واحد.",
+     "broll": [
+      "air conditioner",
+      "electricity meter"
+     ],
+     "gen": "row of split air conditioner outdoor units on a house wall, sunny",
+     "visual": "row of split air conditioner outdoor units on a house wall, sunny"
+    },
+    {
+     "kind": "reveal",
+     "text": "يوصل لقرابة ٧٠٪",
+     "say": "يوصل لقرابة سبعين بالمية، حسب المركز السعودي لكفاءة الطاقة.",
+     "broll": [
+      "air conditioner"
+     ],
+     "gen": "split air conditioner on a wall, cool light",
+     "visual": "split air conditioner on a wall, cool light"
+    },
+    {
+     "text": "فلتر نظيف يوفّر ٥ إلى ١٥٪",
+     "say": "والخبر الحلو: الفلتر النظيف ممكن يوفّر من خمسة إلى خمسة عشر بالمية من استهلاكه.",
+     "label": "وفّر",
+     "icon": "fan",
+     "key": "١٥٪",
      "broll": [
       "air filter",
       "air conditioner cleaning"
      ],
-     "visual": "dusty air conditioner filter",
-     "gen": "close-up of thick dust inside the fins and filter of a split air conditioner"
+     "gen": "hands rinsing a dusty split AC filter under a tap",
+     "visual": "hands rinsing a dusty split AC filter under a tap"
     },
     {
-     "text": "غسيل وصيانة.. وخلّه على 24",
-     "say": "اطلب فني تكييف من المنجز للغسيل، وخلّ الحرارة على أربعة وعشرين.",
+     "kind": "comment",
+     "text": "كم كان جوابك؟",
+     "comment": "قلت عشرين.. وطلعت سبعين 😳",
+     "say": "كم كان جوابك؟ قل لنا. وإذا مكيفك يبي غسيل، المنجز في البايو."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "كم ياخذ التكييف من كهرباء بيتك؟ ⚡❄️ جاوب قبل الجواب 👇",
+   "first_comment": "المصادر: المركز السعودي لكفاءة الطاقة، ووزارة الطاقة الأمريكية (للفلتر).",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#تكييف",
+    "#سؤال_المنجز",
+    "#فاتورة_الكهرباء"
+   ]
+  },
+  {
+   "id": "c-winter",
+   "format": "checklist",
+   "trade": "كل الخدمات",
+   "topic": "جهّز بيتك للبرد",
+   "scenes": [
+    {
+     "text": "٣ أشياء جهّزها قبل البرد",
+     "key": "البرد",
+     "say": "البرد بدأ. ثلاث أشياء جهّزها في بيتك.",
      "icon": "thermo",
-     "key": "24",
-     "label": "الحل",
+     "broll": [],
+     "gen": "",
+     "visual": ""
+    },
+    {
+     "text": "السخان: طقطقة؟ صدأ؟ تسريب؟",
+     "say": "أولاً: السخان. صوت طقطقة، أو صدأ، أو موية تحته، كلها علامات لا تطنّشها.",
+     "label": "١ من ٣",
+     "icon": "drop",
+     "key": "تسريب؟",
+     "broll": [
+      "water heater"
+     ],
+     "gen": "an electric water heater tank mounted on a wall",
+     "visual": "an electric water heater tank mounted on a wall",
+     "style": "head"
+    },
+    {
+     "text": "الدفاية بعيد متر عن أي شي",
+     "say": "ثانياً: الدفاية. خلها بعيد متر عن الستاير والكنب، وشبّكها في الجدار مو في توصيلة.",
+     "label": "٢ من ٣",
+     "icon": "flame",
+     "key": "شي",
+     "broll": [
+      "electric heater"
+     ],
+     "gen": "a portable electric heater in a living room, with space around it",
+     "visual": "a portable electric heater in a living room, with space around it",
+     "style": "head"
+    },
+    {
+     "text": "المروحة: مع عقارب الساعة",
+     "say": "ثالثاً: المروحة السقفية، خلها مع عقارب الساعة وعلى خفيف.",
+     "label": "٣ من ٣",
+     "icon": "fan",
+     "key": "الساعة",
+     "broll": [
+      "ceiling fan"
+     ],
+     "gen": "ceiling fan in a cozy room",
+     "visual": "ceiling fan in a cozy room",
+     "style": "head"
+    },
+    {
+     "kind": "comment",
+     "text": "وش نسينا؟",
+     "comment": "البطانية الثالثة 😂",
+     "say": "وش نسينا؟ كمّل القائمة تحت."
+    }
+   ],
+   "services": true,
+   "tiktok_caption": "٣ أشياء جهّزها في بيتك قبل البرد 🥶 وش نسينا؟ 👇",
+   "first_comment": "المصدر للدفايات: الجمعية الوطنية للحماية من الحرائق (NFPA): متر بعيد عن أي شي يحترق، وطفّها إذا نمت أو طلعت.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#شتاء",
+    "#سلامة_المنزل",
+    "#نصائح_منزلية"
+   ]
+  },
+  {
+   "id": "m-rug",
+   "format": "myth",
+   "trade": "كهرباء",
+   "topic": "سلك التوصيلة تحت الزولية",
+   "scenes": [
+    {
+     "kind": "quiz",
+     "series": "صح ولا غلط؟",
+     "text": "«تمرير سلك التوصيلة تحت الزولية عادي»",
+     "options": [
+      "صح",
+      "غلط"
+     ],
+     "answer": 1,
+     "say": "صح ولا غلط؟ تمرير سلك التوصيلة تحت الزولية عادي. ثلاثة، اثنين، واحد.",
+     "broll": [
+      "extension cord",
+      "carpet"
+     ],
+     "gen": "an extension cord running under a living room rug",
+     "visual": "an extension cord running under a living room rug"
+    },
+    {
+     "kind": "reveal",
+     "text": "غلط!",
+     "say": "غلط! الدعس يجرح السلك، والزولية تحبس حرارته، وهذا خطر حريق.",
+     "broll": [
+      "extension cord",
+      "electric cable"
+     ],
+     "gen": "damaged worn electrical cable, close-up",
+     "visual": "damaged worn electrical cable, close-up"
+    },
+    {
+     "text": "مرّره على جنب الجدار",
+     "say": "مرّره على جنب الجدار، وإذا تحتاج فيش في نص الغرفة، الكهربائي يركّبه صح.",
+     "label": "الصح",
+     "icon": "plug",
+     "key": "الجدار",
+     "broll": [
+      "electrician",
+      "electric socket"
+     ],
+     "gen": "electrician installing a new wall socket",
+     "visual": "electrician installing a new wall socket"
+    },
+    {
+     "kind": "comment",
+     "text": "عندك سلك تحت الزولية؟",
+     "comment": "رحت أشيله الحين 🏃‍♂️",
+     "say": "عندك سلك تحت الزولية الحين؟ قل لنا بصراحة."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "صح ولا غلط؟ سلك التوصيلة تحت الزولية عادي 🔌 جاوب 👇",
+   "first_comment": "المصدر: الجمعية الوطنية للحماية من الحرائق (NFPA).",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#كهرباء",
+    "#صح_ولا_غلط",
+    "#سلامة_المنزل"
+   ]
+  },
+  {
+   "id": "t-drip",
+   "format": "types",
+   "trade": "سباكة",
+   "topic": "أنواع الناس مع الحنفية اللي تنقّط",
+   "scenes": [
+    {
+     "text": "أنواع الناس مع الحنفية اللي تنقّط",
+     "key": "تنقّط",
+     "say": "أنواع الناس مع الحنفية اللي تنقّط.",
+     "icon": "drop",
+     "broll": [],
+     "gen": "",
+     "visual": ""
+    },
+    {
+     "style": "head",
+     "text": "الأول: يحط تحتها كاسة",
+     "key": "كاسة",
+     "say": "الأول: يحط تحتها كاسة، ويقول حلّيناها.",
+     "label": "النوع ١",
+     "icon": "drop",
+     "nobg": true
+    },
+    {
+     "style": "head",
+     "text": "الثاني: يشدّها لين تنكسر",
+     "key": "تنكسر",
+     "say": "الثاني: يشدّها بكل قوته، لين تنكسر في يده.",
+     "label": "النوع ٢",
+     "icon": "wrench",
+     "nobg": true
+    },
+    {
+     "style": "head",
+     "text": "الثالث: يتعوّد على الصوت",
+     "key": "الصوت",
+     "say": "الثالث: يتعوّد على الصوت، ويصير ينام عليه.",
+     "label": "النوع ٣",
+     "icon": "clock",
+     "nobg": true
+    },
+    {
+     "style": "head",
+     "text": "الرابع: يطلب سبّاك",
+     "key": "سبّاك",
+     "say": "والرابع: يعرف إنها تهدر أحد عشر ألف لتر بالسنة، ويطلب سبّاك من المنجز.",
+     "label": "النوع ٤",
+     "icon": "check",
+     "nobg": true
+    },
+    {
+     "kind": "comment",
+     "text": "وأنت أي نوع؟",
+     "comment": "الثالث.. صارت موسيقى النوم 😂",
+     "say": "وأنت أي نوع؟ قل لنا في التعليقات."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "أنواع الناس مع الحنفية اللي تنقّط 💧😂 وأنت أي نوع؟ 👇",
+   "first_comment": "معلومة: الحنفية اللي تنقّط نقطة كل ثانية تهدر قرابة ١١ ألف لتر بالسنة (EPA).",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#سباكة",
+    "#ضحك",
+    "#ترشيد_المياه"
+   ]
+  },
+  {
+   "id": "tip-meter",
+   "format": "tip",
+   "trade": "سباكة",
+   "topic": "اكتشف التسريب المخفي بالعداد",
+   "scenes": [
+    {
+     "text": "فاتورة الموية زادت فجأة؟",
+     "key": "زادت",
+     "say": "فاتورة الموية زادت فجأة، وما تغيّر شي؟ افحص العداد بنفسك.",
+     "icon": "drop",
+     "broll": [
+      "water meter"
+     ],
+     "gen": "a residential water meter, close-up of the dial",
+     "visual": "a residential water meter, close-up of the dial"
+    },
+    {
+     "text": "سكّر كل الحنفيات",
+     "say": "سكّر كل الحنفيات، وتأكد ما أحد يستخدم موية.",
+     "label": "الخطوة ١",
+     "icon": "wrench",
+     "key": "الحنفيات",
+     "broll": [
+      "water tap",
+      "faucet"
+     ],
+     "gen": "hand closing a chrome tap",
+     "visual": "hand closing a chrome tap",
+     "style": "head"
+    },
+    {
+     "text": "صوّر قراءة العداد",
+     "say": "صوّر قراءة العداد، وارجع له بعد ساعتين.",
+     "label": "الخطوة ٢",
+     "icon": "clock",
+     "key": "العداد",
+     "broll": [
+      "water meter"
+     ],
+     "gen": "phone taking a photo of a water meter dial",
+     "visual": "phone taking a photo of a water meter dial",
+     "style": "head"
+    },
+    {
+     "text": "تغيّرت؟ عندك تسريب مخفي",
+     "say": "إذا تغيّرت القراءة، عندك تسريب مخفي، يمكن في الجدار أو تحت الأرض.",
+     "label": "النتيجة",
+     "icon": "alert",
+     "key": "مخفي",
+     "broll": [
+      "water leak",
+      "pipe leak"
+     ],
+     "gen": "water stain on a wall near the floor",
+     "visual": "water stain on a wall near the floor",
+     "style": "head"
+    },
+    {
+     "kind": "comment",
+     "text": "جرّبها وقل لنا",
+     "comment": "العداد يمشي وأنا نايم 😱",
+     "say": "جربها، وقل لنا النتيجة. ولو طلع تسريب، السبّاك في المنجز."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "فاتورة الموية زادت فجأة؟ 💸 حيلة العداد تكشف التسريب المخفي 👇",
+   "first_comment": "المصدر: وكالة حماية البيئة الأمريكية (EPA). احفظ المقطع.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#سباكة",
+    "#حيلة",
+    "#فاتورة_المياه"
+   ]
+  },
+  {
+   "id": "q-fire",
+   "format": "quiz",
+   "trade": "كهرباء",
+   "topic": "من أكثر أسباب حرائق البيوت",
+   "scenes": [
+    {
+     "kind": "quiz",
+     "series": "سؤال المنجز",
+     "text": "حسب الدفاع المدني.. وش من أكثر أسباب حرائق البيوت؟",
+     "options": [
+      "الشموع",
+      "التماس الكهربائي",
+      "الشوي في الحوش"
+     ],
+     "answer": 1,
+     "say": "حسب الدفاع المدني، وش من أكثر أسباب حرائق البيوت؟ الشموع؟ التماس الكهربائي؟ ولا الشوي في الحوش؟ ثلاثة، اثنين، واحد.",
+     "broll": [
+      "electrical wiring",
+      "power strip"
+     ],
+     "gen": "many plugs crowded into a power strip on the floor",
+     "visual": "many plugs crowded into a power strip on the floor"
+    },
+    {
+     "kind": "reveal",
+     "text": "التماس الكهربائي",
+     "say": "التماس الكهربائي. وأكثر شي نشوفه: توصيلة فوق توصيلة، وفيش يسخن.",
+     "broll": [
+      "electric plug",
+      "power strip"
+     ],
+     "gen": "a melted scorched plug close-up",
+     "visual": "a melted scorched plug close-up"
+    },
+    {
+     "text": "فيش يسخن؟ افصله",
+     "say": "إذا فيش يسخن أو ريحته محروقة، افصله، واطلب كهربائي يفحصه.",
+     "label": "الصح",
+     "icon": "plug",
+     "key": "افصله",
+     "broll": [
+      "electrician",
+      "electric socket"
+     ],
+     "gen": "electrician testing a wall socket with a tester",
+     "visual": "electrician testing a wall socket with a tester"
+    },
+    {
+     "kind": "comment",
+     "text": "كم توصيلة عندك؟",
+     "comment": "عندي توصيلة فيها ثلاث توصيلات 😬",
+     "say": "كم توصيلة فوق توصيلة عندكم؟ قل لنا بصراحة."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "حسب الدفاع المدني.. وش من أكثر أسباب حرائق البيوت؟ 🔥 جاوب 👇",
+   "first_comment": "المصدر: المديرية العامة للدفاع المدني. افحص أفياشك اليوم.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#كهرباء",
+    "#سؤال_المنجز",
+    "#سلامة_المنزل"
+   ]
+  },
+  {
+   "id": "d-tech2",
+   "format": "dict",
+   "trade": "كل الخدمات",
+   "topic": "قاموس المعلمين ٢",
+   "scenes": [
+    {
+     "text": "قاموس المعلمين.. الجزء الثاني",
+     "key": "الثاني",
+     "say": "رجع لكم قاموس المعلمين، الجزء الثاني.",
+     "icon": "home",
+     "broll": [],
+     "gen": "",
+     "visual": ""
+    },
+    {
+     "kind": "dict",
+     "phrase": "«بس أخلّص اللي عندي»",
+     "meaning": "بكرة.. أو اللي بعده",
+     "say": "بس أخلّص اللي عندي. يعني: بكرة، أو اللي بعده.",
+     "icon": "clock",
+     "nobg": true
+    },
+    {
+     "kind": "dict",
+     "phrase": "«القطعة مو موجودة بالسوق»",
+     "meaning": "ما دوّر عليها",
+     "say": "القطعة مو موجودة بالسوق. يعني: ما دوّر عليها.",
+     "icon": "alert",
+     "nobg": true
+    },
+    {
+     "kind": "dict",
+     "phrase": "«مين ركّب لك هذا؟»",
+     "meaning": "الفاتورة بتكبر",
+     "say": "مين ركّب لك هذا؟ يعني: الفاتورة بتكبر.",
+     "icon": "wrench",
+     "nobg": true
+    },
+    {
+     "kind": "comment",
+     "text": "كمّلوا القاموس",
+     "comment": "«أمر عليك وأنا راجع»",
+     "say": "كمّلوا القاموس في التعليقات، وأقوى جملة نحطها في الجزء الثالث."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "قاموس المعلمين — الجزء الثاني 📖😂 أقوى جملة في التعليقات تدخل الجزء الثالث 👇",
+   "first_comment": "مع احترامنا لكل فني يحترم وقت الناس 🤝",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#ضحك",
+    "#قاموس_المعلمين",
+    "#فنيين"
+   ]
+  },
+  {
+   "id": "m-freon",
+   "format": "myth",
+   "trade": "تكييف",
+   "topic": "كل ما زاد الفريون برّد أكثر؟",
+   "scenes": [
+    {
+     "kind": "quiz",
+     "series": "صح ولا غلط؟",
+     "text": "«كل ما زاد الفريون، برّد المكيف أكثر»",
+     "options": [
+      "صح",
+      "غلط"
+     ],
+     "answer": 1,
+     "say": "صح ولا غلط؟ كل ما زاد الفريون، برّد المكيف أكثر. ثلاثة، اثنين، واحد.",
+     "broll": [
+      "air conditioner repair",
+      "hvac technician"
+     ],
+     "gen": "technician connecting refrigerant gauges to an AC outdoor unit",
+     "visual": "technician connecting refrigerant gauges to an AC outdoor unit"
+    },
+    {
+     "kind": "reveal",
+     "text": "غلط!",
+     "say": "غلط! الزيادة تضغط على الكمبروسر، وتقلل التبريد. المكيف يبي الكمية الصحيحة بس.",
+     "broll": [
+      "air conditioner",
+      "hvac"
+     ],
+     "gen": "air conditioner outdoor unit close-up",
+     "visual": "air conditioner outdoor unit close-up"
+    },
+    {
+     "text": "ناقص فريون؟ اسأل: وين التسريب؟",
+     "say": "والمكيف دايرة مقفلة، ما يستهلك فريون. إذا نقص، اسأل الفني: وين التسريب؟",
+     "label": "معلومة",
+     "icon": "ac",
+     "key": "التسريب؟",
      "broll": [
       "hvac technician",
+      "air conditioner repair"
+     ],
+     "gen": "technician checking an AC pipe connection for leaks",
+     "visual": "technician checking an AC pipe connection for leaks"
+    },
+    {
+     "kind": "comment",
+     "text": "كنت تعرفها؟",
+     "comment": "كل سنة أعبّي ولا أحد قال لي 😑",
+     "say": "كنت تعرف إن الفريون ما ينقص إلا من تسريب؟ قل لنا."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "صح ولا غلط؟ كل ما زاد الفريون برّد المكيف أكثر ❄️ جاوب 👇",
+   "first_comment": "سؤال واحد يحميك: «وين التسريب؟» 👌",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#تكييف",
+    "#صح_ولا_غلط",
+    "#فريون"
+   ]
+  },
+  {
+   "id": "tip-breaker",
+   "format": "tip",
+   "trade": "كهرباء",
+   "topic": "افحص الطبلون قبل لا تتصل",
+   "scenes": [
+    {
+     "text": "نص البيت طفى؟ شيّك هذا أول",
+     "key": "طفى؟",
+     "say": "نص البيت طفى، والباقي شغّال؟ قبل لا تتصل، شيّك هذا.",
+     "icon": "bolt",
+     "broll": [
+      "electrical panel",
+      "circuit breaker"
+     ],
+     "gen": "a residential electrical breaker panel, close-up",
+     "visual": "a residential electrical breaker panel, close-up"
+    },
+    {
+     "text": "دوّر القاطع اللي نازل",
+     "say": "افتح الطبلون، ودوّر القاطع اللي نازل لتحت أو في النص.",
+     "label": "الخطوة ١",
+     "icon": "bolt",
+     "key": "نازل",
+     "broll": [
+      "circuit breaker"
+     ],
+     "gen": "hand pointing to a tripped circuit breaker",
+     "visual": "hand pointing to a tripped circuit breaker",
+     "style": "head"
+    },
+    {
+     "text": "افصل الأجهزة ورجّعه",
+     "say": "افصل الأجهزة اللي على نفس الخط، وبعدين رجّع القاطع.",
+     "label": "الخطوة ٢",
+     "icon": "plug",
+     "key": "ورجّعه",
+     "broll": [
+      "circuit breaker",
+      "electrical panel"
+     ],
+     "gen": "hand switching a circuit breaker back on",
+     "visual": "hand switching a circuit breaker back on",
+     "style": "head"
+    },
+    {
+     "text": "طاح مرة ثانية؟ وقف هنا",
+     "say": "وإذا طاح مرة ثانية، لا ترفعه. فيه حمل زايد أو تماس، وتحتاج كهربائي.",
+     "label": "مهم",
+     "icon": "alert",
+     "key": "هنا",
+     "broll": [
+      "electrician",
+      "electrical panel"
+     ],
+     "gen": "electrician inspecting a breaker panel with a tester",
+     "visual": "electrician inspecting a breaker panel with a tester",
+     "style": "head"
+    },
+    {
+     "kind": "comment",
+     "text": "احفظها للطوارئ",
+     "comment": "انحلت من غير ما أتصل 😎",
+     "say": "احفظ المقطع للطوارئ، وقل لنا: كم مرة صار معك؟"
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "نص البيت طفى؟ ⚡ شيّك الطبلون قبل لا تتصل — وانتبه للخطوة الأخيرة 👇",
+   "first_comment": "لا تركّب قاطع أكبر من المطلوب أبداً — هذا يعطّل الحماية.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#كهرباء",
+    "#حيلة",
+    "#سلامة_المنزل"
+   ]
+  },
+  {
+   "id": "t-find",
+   "format": "types",
+   "trade": "كل الخدمات",
+   "topic": "أنواع الناس لما يدوّرون فني",
+   "scenes": [
+    {
+     "text": "أنواع الناس لما يدوّرون فني",
+     "key": "فني",
+     "say": "أنواع الناس لما يدوّرون فني.",
+     "icon": "phone",
+     "broll": [],
+     "gen": "",
+     "visual": ""
+    },
+    {
+     "style": "head",
+     "text": "الأول: يتصل على ٢٠ رقم من النت",
+     "key": "رقم",
+     "say": "الأول: يتصل على عشرين رقم من النت، ونصهم ما يرد.",
+     "label": "النوع ١",
+     "icon": "phone",
+     "nobg": true
+    },
+    {
+     "style": "head",
+     "text": "الثاني: يسأل قروب العيلة",
+     "key": "العيلة",
+     "say": "الثاني: يسأل قروب العيلة، ويجيه الرد بعد أسبوع.",
+     "label": "النوع ٢",
+     "icon": "clock",
+     "nobg": true
+    },
+    {
+     "style": "head",
+     "text": "الثالث: «أنا أصلحها»",
+     "key": "أصلحها»",
+     "say": "الثالث: يقول أنا أصلحها، ويخليها أسوأ.",
+     "label": "النوع ٣",
+     "icon": "wrench",
+     "nobg": true
+    },
+    {
+     "style": "head",
+     "text": "الرابع: طلب واحد في المنجز",
+     "key": "المنجز",
+     "say": "والرابع: يكتب طلبه مرة وحدة في المنجز، والفني يتواصل معه.",
+     "label": "النوع ٤",
+     "icon": "check",
+     "nobg": true
+    },
+    {
+     "kind": "comment",
+     "text": "وأنت أي نوع؟",
+     "comment": "الثالث.. وبعدين الأول 😂",
+     "say": "وأنت أي نوع؟ قل لنا في التعليقات."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "أنواع الناس لما يدوّرون فني 📱😂 وأنت أي نوع؟ 👇",
+   "first_comment": "الطلب مجاني والرابط في البايو 🔗",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#ضحك",
+    "#صيانة_منزلية",
+    "#فنيين"
+   ]
+  },
+  {
+   "id": "q-heater-temp",
+   "format": "quiz",
+   "trade": "سباكة",
+   "topic": "على كم تضبط السخان",
+   "scenes": [
+    {
+     "kind": "quiz",
+     "series": "سؤال المنجز",
+     "text": "على كم درجة الأفضل تضبط السخان؟",
+     "options": [
+      "٣٠ درجة",
+      "قرابة ٥٠",
+      "٧٠ وفوق"
+     ],
+     "answer": 1,
+     "say": "على كم درجة الأفضل تضبط السخان؟ ثلاثين؟ قرابة خمسين؟ ولا سبعين وفوق؟ ثلاثة، اثنين، واحد.",
+     "broll": [
+      "water heater"
+     ],
+     "gen": "an electric water heater with its temperature dial, close-up",
+     "visual": "an electric water heater with its temperature dial, close-up"
+    },
+    {
+     "kind": "reveal",
+     "text": "قرابة ٥٠ درجة",
+     "say": "قرابة خمسين درجة، حسب وزارة الطاقة الأمريكية. توفّر كهربا، وتحمي العيال من الحروق.",
+     "broll": [
+      "water heater",
+      "hot water"
+     ],
+     "gen": "hot water running from a tap with steam",
+     "visual": "hot water running from a tap with steam"
+    },
+    {
+     "text": "طقطقة؟ صدأ؟ موية تحته؟",
+     "say": "وإذا سمعت طقطقة، أو شفت صدأ أو موية تحت السخان، لا تطنّشه.",
+     "label": "انتبه",
+     "icon": "alert",
+     "key": "تحته؟",
+     "broll": [
+      "water heater",
+      "plumber"
+     ],
+     "gen": "plumber inspecting the bottom of a water heater tank",
+     "visual": "plumber inspecting the bottom of a water heater tank"
+    },
+    {
+     "kind": "comment",
+     "text": "على كم سخانك؟",
+     "comment": "على آخر شي.. وكل يوم أنحرق 😅",
+     "say": "على كم سخانك الحين؟ قل لنا."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "على كم درجة الأفضل تضبط السخان؟ 🔥🚿 جاوب قبل الجواب 👇",
+   "first_comment": "المصدر: وزارة الطاقة الأمريكية (١٢٠ فهرنهايت ≈ ٤٩ مئوية).",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#سخان",
+    "#سؤال_المنجز",
+    "#شتاء"
+   ]
+  },
+  {
+   "id": "c-handover",
+   "format": "checklist",
+   "trade": "كل الخدمات",
+   "topic": "افحص قبل تستلم الشقة",
+   "scenes": [
+    {
+     "text": "لا تستلم شقتك قبل هالـ٣",
+     "key": "تستلم",
+     "say": "لا تستلم شقتك الجديدة قبل ما تفحص هالثلاث.",
+     "icon": "home",
+     "broll": [
+      "apartment interior",
+      "empty room"
+     ],
+     "gen": "empty new Saudi apartment living room with marble floor",
+     "visual": "empty new Saudi apartment living room with marble floor"
+    },
+    {
+     "text": "افتح كل الحنفيات",
+     "say": "افتح كل الحنفيات مع بعض، وشوف الضغط والتصريف.",
+     "label": "١ من ٣",
+     "icon": "drop",
+     "key": "الحنفيات",
+     "broll": [
+      "faucet",
+      "bathroom sink"
+     ],
+     "gen": "water running from a bathroom faucet into a sink",
+     "visual": "water running from a bathroom faucet into a sink",
+     "style": "head"
+    },
+    {
+     "text": "جرّب كل فيش بشاحن جوالك",
+     "say": "جرّب كل فيش بشاحن جوالك. فيش ميت اليوم، مشكلة بعد الاستلام.",
+     "label": "٢ من ٣",
+     "icon": "plug",
+     "key": "جوالك",
+     "broll": [
+      "electric socket",
+      "phone charger"
+     ],
+     "gen": "phone charger plugged into a wall socket",
+     "visual": "phone charger plugged into a wall socket",
+     "style": "head"
+    },
+    {
+     "text": "طق على البلاط",
+     "say": "طق على البلاط بيدك. الصوت المجوّف يعني فراغ تحته.",
+     "label": "٣ من ٣",
+     "icon": "tile",
+     "key": "البلاط",
+     "broll": [
+      "floor tiles"
+     ],
+     "gen": "hand knocking on a floor tile",
+     "visual": "hand knocking on a floor tile",
+     "style": "head"
+    },
+    {
+     "kind": "comment",
+     "text": "وش تضيف؟",
+     "comment": "الأبواب.. افتحها وسكّرها كلها 🚪",
+     "say": "وش تضيف على القائمة؟ اكتبه لأحد بيستلم شقة."
+    }
+   ],
+   "services": true,
+   "tiktok_caption": "لا تستلم شقتك قبل هالـ٣ 🏠✅ احفظ المقطع وارسله لأحد بيستلم 👇",
+   "first_comment": "وإذا لقيت ملاحظات، المنجز يوصلك بالفني المناسب لكل وحدة.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#شقق",
+    "#استلام_شقة",
+    "#نصائح_منزلية"
+   ]
+  },
+  {
+   "id": "m-heater24",
+   "format": "myth",
+   "trade": "سباكة",
+   "topic": "السخان لازم يشتغل ٢٤ ساعة؟",
+   "scenes": [
+    {
+     "kind": "quiz",
+     "series": "صح ولا غلط؟",
+     "text": "«السخان لازم يشتغل ٢٤ ساعة»",
+     "options": [
+      "صح",
+      "غلط"
+     ],
+     "answer": 1,
+     "say": "صح ولا غلط؟ السخان لازم يشتغل أربعة وعشرين ساعة. ثلاثة، اثنين، واحد.",
+     "broll": [
+      "water heater"
+     ],
+     "gen": "electric water heater tank on a bathroom wall",
+     "visual": "electric water heater tank on a bathroom wall"
+    },
+    {
+     "kind": "reveal",
+     "text": "غلط!",
+     "say": "غلط! السخان يصرف كهربا عشان يحافظ على حرارة الموية، حتى وأنت نايم.",
+     "broll": [
+      "water heater"
+     ],
+     "gen": "water heater with a power switch",
+     "visual": "water heater with a power switch"
+    },
+    {
+     "text": "مؤقت بسيط يوفّر",
+     "say": "مؤقت بسيط يشغّله قبل وقت استخدامك، والكهربائي يركّبه لك بسهولة.",
+     "label": "الحل",
+     "icon": "clock",
+     "key": "يوفّر",
+     "broll": [
+      "electrician",
+      "timer switch"
+     ],
+     "gen": "electrician installing a timer switch on a wall",
+     "visual": "electrician installing a timer switch on a wall"
+    },
+    {
+     "kind": "comment",
+     "text": "سخانكم شغّال الحين؟",
+     "comment": "من يوم ركّبناه ما طفى 😅",
+     "say": "سخانكم شغّال الحين؟ قل لنا بصراحة."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "صح ولا غلط؟ السخان لازم يشتغل ٢٤ ساعة 🔥 جاوب 👇",
+   "first_comment": "المؤقت يقلل الهدر الاحتياطي للسخان. اسأل الكهربائي عن الأنسب لسخانك.",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#سخان",
+    "#صح_ولا_غلط",
+    "#ترشيد_الكهرباء"
+   ]
+  },
+  {
+   "id": "c-ramadan",
+   "format": "checklist",
+   "trade": "كل الخدمات",
+   "topic": "جهّز بيتك قبل رمضان",
+   "scenes": [
+    {
+     "text": "جهّز بيتك قبل رمضان",
+     "key": "رمضان",
+     "say": "رمضان قرّب. ثلاث أشياء جهّزها في بيتك من الحين.",
+     "icon": "calendar",
+     "broll": [],
+     "gen": "",
+     "visual": ""
+    },
+    {
+     "text": "الشفاط والفرن",
+     "say": "أولاً: المطبخ. الشفاط والفرن بيشتغلون كل يوم، افحصهم من الحين.",
+     "label": "١ من ٣",
+     "icon": "plug",
+     "key": "والفرن",
+     "broll": [
+      "kitchen hood",
+      "oven"
+     ],
+     "gen": "kitchen range hood above a stove",
+     "visual": "kitchen range hood above a stove",
+     "style": "head"
+    },
+    {
+     "text": "غسيل المكيفات قبل الزحمة",
+     "say": "ثانياً: المكيفات. غسّلها قبل زحمة الفنيين، والحر يبدأ بعده.",
+     "label": "٢ من ٣",
+     "icon": "ac",
+     "key": "الزحمة",
+     "broll": [
       "air conditioner cleaning"
      ],
-     "visual": "technician cleaning an air conditioner",
-     "gen": "a man's hands cleaning an air conditioner coil with a spray bottle"
+     "gen": "technician cleaning a split AC unit",
+     "visual": "technician cleaning a split AC unit",
+     "style": "head"
     },
     {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
+     "text": "الخلاطات والسخان",
+     "say": "ثالثاً: الخلاطات والسخان. أي تنقيط اليوم، إزعاج كل يوم في الشهر.",
+     "label": "٣ من ٣",
+     "icon": "drop",
+     "key": "والسخان",
+     "broll": [
+      "faucet",
+      "water heater"
+     ],
+     "gen": "chrome kitchen faucet close-up",
+     "visual": "chrome kitchen faucet close-up",
+     "style": "head"
+    },
+    {
+     "kind": "comment",
+     "text": "وش تجهّز أنت؟",
+     "comment": "أول شي.. الشفاط 😂",
+     "say": "وأنت، وش أول شي تجهّزه في بيتك قبل رمضان؟"
     }
    ],
-   "facebook": "فاتورة الكهرباء عالية؟ ⚡\nحسب كفاءة، التكييف ياخذ قرابة 70% من استهلاك البيت.\nوالمكيف اللي ما انغسل يشتغل أكثر عشان يبرّد نفس الغرفة.\nغسيل دوري، وخلّ الحرارة على 24.\nعلى كم تخلّون مكيفكم؟",
-   "first_comment": "على كم درجة تخلّون المكيف؟ 👇",
-   "whatsapp": "⚡ الفاتورة عالية؟\nالتكييف قرابة 70% من استهلاك البيت\nاطلب غسيل مكيفات من المنجز",
-   "poll": "على كم تخلّي مكيفك؟ ◀ 24 وفوق / أقل من 24",
+   "services": true,
+   "tiktok_caption": "جهّز بيتك قبل رمضان 🌙 ٣ أشياء من الحين 👇",
+   "first_comment": "احفظ المقطع وارسله لأهلك 🌙",
    "hashtags": [
     "#المدينة_المنورة",
     "#المنجز",
-    "#تكييف",
-    "#ترشيد_الكهرباء",
-    "#غسيل_مكيفات"
+    "#صيانة_منزلية",
+    "#رمضان",
+    "#تجهيز_البيت",
+    "#نصائح_منزلية"
    ]
   },
   {
-   "id": "build-wall",
-   "trade": "بناء ولياسة",
-   "topic": "بناء غرفة واختفاء المعلّم",
-   "reel": [
+   "id": "tip-heater",
+   "format": "tip",
+   "trade": "كهرباء",
+   "topic": "٣ قواعد للدفاية",
+   "scenes": [
     {
-     "text": "ناوي تبني؟ اسمع هذا",
-     "say": "ناوي تزيد غرفة أو تبني سور؟ قبل لا تبدأ، اسمع هذا.",
-     "icon": "building",
-     "key": "تبني؟",
-     "label": "",
+     "text": "الدفاية.. ٣ قواعد لا تكسرها",
+     "key": "الدفاية..",
+     "say": "الدفاية تدفّي، بس لها ثلاث قواعد لا تكسرها.",
+     "icon": "flame",
      "broll": [
-      "bricklayer",
-      "brick wall"
+      "electric heater"
      ],
-     "visual": "bricklayer building a brick wall",
-     "gen": "unfinished concrete block room extension on a Saudi house rooftop, cement bags, sunny"
+     "gen": "portable electric heater glowing in a dark living room",
+     "visual": "portable electric heater glowing in a dark living room"
     },
     {
-     "text": "المعلّم اختفى والشغل واقف",
-     "say": "كثير ناس يبدأ معهم المعلّم، وبعدين يختفي والشغل واقف نصّه.",
+     "text": "متر بعيد عن أي شي",
+     "say": "الأولى: خلها بعيد متر عن الستاير والكنب والبطانيات.",
+     "label": "١ من ٣",
+     "icon": "alert",
+     "key": "شي",
+     "broll": [
+      "electric heater",
+      "living room"
+     ],
+     "gen": "electric heater placed with clear space around it in a living room",
+     "visual": "electric heater placed with clear space around it in a living room",
+     "style": "head"
+    },
+    {
+     "text": "في الجدار، مو في توصيلة",
+     "say": "الثانية: شبّكها في الجدار مباشرة، مو في توصيلة.",
+     "label": "٢ من ٣",
+     "icon": "plug",
+     "key": "توصيلة",
+     "broll": [
+      "wall socket",
+      "plug"
+     ],
+     "gen": "plug inserted directly into a wall socket",
+     "visual": "plug inserted directly into a wall socket",
+     "style": "head"
+    },
+    {
+     "text": "نمت أو طلعت؟ طفّها",
+     "say": "الثالثة: إذا نمت أو طلعت من الغرفة، طفّها.",
+     "label": "٣ من ٣",
      "icon": "clock",
-     "key": "اختفى",
-     "label": "المشكلة",
+     "key": "طفّها",
      "broll": [
-      "construction site",
-      "bricks"
+      "electric heater"
      ],
-     "visual": "unfinished brick wall at a construction site",
-     "gen": "half-built block wall left unfinished with tools on the ground, construction site"
+     "gen": "hand switching off an electric heater",
+     "visual": "hand switching off an electric heater",
+     "style": "head"
     },
     {
-     "text": "اللياسة المستعجلة تتشقق",
-     "say": "واللياسة اللي تنعمل على عجل، تتشقق مع أول صيف.",
-     "icon": "alert",
-     "key": "تتشقق",
-     "label": "العاقبة",
-     "broll": [
-      "plastering",
-      "cement wall"
-     ],
-     "visual": "cracked plaster wall",
-     "gen": "close-up of a plastered wall covered with hairline cracks"
-    },
-    {
-     "text": "معلّم بناء ولياسة يتواصل معك",
-     "say": "في المنجز، تكتب طلبك مرة، ويتواصل معك معلّم بناء ولياسة.",
-     "icon": "check",
-     "key": "يتواصل",
-     "label": "الحل",
-     "broll": [
-      "plastering",
-      "mason"
-     ],
-     "visual": "worker plastering a wall with a trowel",
-     "gen": "a man's hands plastering a wall with a trowel and cement"
-    },
-    {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
+     "kind": "comment",
+     "text": "أرسلها لأحد يحتاجها",
+     "comment": "أمي لازم تشوف هذا 👀",
+     "say": "أرسل المقطع لأحد يحط الدفاية جنب الستارة."
     }
    ],
-   "facebook": "ناوي تزيد غرفة أو تبني سور؟ 🧱\nكثير ناس يبدأ معهم المعلّم، وبعدين يختفي والشغل واقف.\nواللياسة المستعجلة تتشقق مع أول صيف.\nاختيار المعلّم المناسب من البداية يوفّر عليك كثير.\nإيش أكثر شي يقلقك في البناء؟",
-   "first_comment": "ناوين تبنون ملحق أو غرفة؟ 👇",
-   "whatsapp": "🧱 ناوي تبني؟\nمعلّم بناء ولياسة من المنجز\nاطلب مجاناً",
-   "poll": "أكثر شي يقلقك في البناء؟ ◀ التأخير / الجودة",
+   "services": false,
+   "tiktok_caption": "الدفاية: ٣ قواعد لا تكسرها 🔥 أرسلها لأحد يحتاجها 👇",
+   "first_comment": "المصدر: الجمعية الوطنية للحماية من الحرائق (NFPA).",
    "hashtags": [
     "#المدينة_المنورة",
     "#المنجز",
-    "#بناء",
-    "#لياسة",
-    "#مقاولات"
+    "#صيانة_منزلية",
+    "#شتاء",
+    "#سلامة_المنزل",
+    "#حيلة"
    ]
   },
   {
-   "id": "cement-roof",
-   "trade": "سمنت بورد",
-   "topic": "ملحق السطح والرطوبة",
-   "reel": [
+   "id": "q-meter",
+   "format": "quiz",
+   "trade": "سباكة",
+   "topic": "فاتورة الموية زادت: وش أول خطوة",
+   "scenes": [
     {
-     "text": "أول مطرة.. والجدران انتفخت",
-     "say": "سوّيت ملحق في السطح، ومع أول مطرة الجدران انتفخت.",
-     "icon": "building",
-     "key": "انتفخت",
-     "label": "",
-     "broll": [
-      "construction",
-      "renovation"
+     "kind": "quiz",
+     "series": "سؤال المنجز",
+     "text": "فاتورة الموية زادت فجأة.. وش أول شي تسويه؟",
+     "options": [
+      "تشتكي على الشركة",
+      "تفحص العداد",
+      "تتجاهلها"
      ],
-     "visual": "rooftop room construction",
-     "gen": "rooftop room annex of a Saudi house with swollen water-damaged wall boards after rain"
+     "answer": 1,
+     "say": "فاتورة الموية زادت فجأة، وش أول شي تسويه؟ تشتكي؟ تفحص العداد؟ ولا تتجاهلها؟ ثلاثة، اثنين، واحد.",
+     "broll": [
+      "water meter"
+     ],
+     "gen": "residential water meter close-up",
+     "visual": "residential water meter close-up"
     },
     {
-     "text": "ألواح ما تتحمل الموية",
-     "say": "لأنهم ركّبوا ألواح داخلية، ما تتحمل الموية ولا الشمس.",
+     "kind": "reveal",
+     "text": "تفحص العداد",
+     "say": "تفحص العداد: سكّر كل الحنفيات، وصوّر القراءة، وارجع بعد ساعتين.",
+     "broll": [
+      "water meter"
+     ],
+     "gen": "phone photographing a water meter",
+     "visual": "phone photographing a water meter"
+    },
+    {
+     "text": "تغيّرت؟ تسريب مخفي",
+     "say": "إذا تغيّرت وأنت ما استخدمت موية، عندك تسريب مخفي يحتاج سبّاك.",
+     "label": "النتيجة",
      "icon": "alert",
-     "key": "الموية",
-     "label": "السبب",
+     "key": "مخفي",
      "broll": [
-      "construction worker",
-      "building construction"
+      "water leak",
+      "plumber"
      ],
-     "visual": "construction worker installing wall boards",
-     "gen": "close-up of swollen crumbling water-damaged wall board"
+     "gen": "plumber inspecting a damp wall",
+     "visual": "plumber inspecting a damp wall"
     },
     {
-     "text": "السمنت بورد للأماكن الرطبة",
-     "say": "والصحيح للأماكن الخارجية والرطبة هو السمنت بورد.",
+     "kind": "comment",
+     "text": "وش كان جوابك؟",
+     "comment": "أنا أول شي أشتكي 😂",
+     "say": "وش كان جوابك؟ قل لنا بصراحة."
+    }
+   ],
+   "services": false,
+   "tiktok_caption": "فاتورة الموية زادت فجأة.. وش أول شي تسويه؟ 💸 جاوب 👇",
+   "first_comment": "المصدر: وكالة حماية البيئة الأمريكية (EPA).",
+   "hashtags": [
+    "#المدينة_المنورة",
+    "#المنجز",
+    "#صيانة_منزلية",
+    "#سباكة",
+    "#سؤال_المنجز",
+    "#فاتورة_المياه"
+   ]
+  },
+  {
+   "id": "tip-hinge",
+   "format": "tip",
+   "trade": "نجارة",
+   "topic": "الباب اللي يصرّ",
+   "scenes": [
+    {
+     "text": "الباب يصرّ كل ما فتحته؟",
+     "key": "يصرّ",
+     "say": "الباب يصرّ كل ما فتحته؟ الحل يمكن ياخذ دقيقة.",
+     "icon": "door",
+     "broll": [
+      "door hinge",
+      "wooden door"
+     ],
+     "gen": "wooden interior door hinge close-up",
+     "visual": "wooden interior door hinge close-up"
+    },
+    {
+     "text": "رشّة زيت للمفصلات",
+     "say": "رش زيت مخصص للمفصلات من فوق، وحرّك الباب كم مرة.",
+     "label": "الخطوة ١",
+     "icon": "drop",
+     "key": "للمفصلات",
+     "broll": [
+      "door hinge"
+     ],
+     "gen": "spraying lubricant on a door hinge",
+     "visual": "spraying lubricant on a door hinge",
+     "style": "head"
+    },
+    {
+     "text": "امسح الزيادة",
+     "say": "امسح الزيادة بمنديل، عشان ما يوسّخ الأرض.",
+     "label": "الخطوة ٢",
      "icon": "check",
-     "key": "السمنت",
-     "label": "الصح",
+     "key": "الزيادة",
      "broll": [
-      "cement board",
-      "construction"
+      "door hinge",
+      "cleaning"
      ],
-     "visual": "cement board panels on a construction site",
-     "gen": "stack of grey cement boards on a construction site"
+     "gen": "wiping a door hinge with a cloth",
+     "visual": "wiping a door hinge with a cloth",
+     "style": "head"
     },
     {
-     "text": "فني سمنت بورد يركّبه صح",
-     "say": "اطلب فني سمنت بورد من المنجز، ويركّبه صح من البداية.",
+     "text": "يعلّق أو نازل؟ نجار",
+     "say": "وإذا الباب نازل أو يحك في الأرض، المشكلة في التركيب، وهنا تحتاج نجار.",
+     "label": "وإذا ما نفع؟",
      "icon": "hammer",
-     "key": "صح",
-     "label": "الحل",
+     "key": "نجار",
      "broll": [
-      "construction worker",
-      "renovation"
+      "carpenter",
+      "door"
      ],
-     "visual": "worker fixing boards with a drill",
-     "gen": "a man's gloved hands screwing a cement board panel onto a metal frame with a drill"
+     "gen": "carpenter adjusting a wooden door with a screwdriver",
+     "visual": "carpenter adjusting a wooden door with a screwdriver",
+     "style": "head"
     },
     {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
+     "kind": "comment",
+     "text": "كم باب يصرّ عندكم؟",
+     "comment": "كل أبواب البيت.. أوركسترا 🎻",
+     "say": "كم باب يصرّ عندكم؟ قل لنا."
     }
    ],
-   "facebook": "سوّيت ملحق في السطح، ومع أول مطرة الجدران انتفخت؟ 🌧️\nالسبب: ألواح داخلية ما تتحمل الموية ولا الشمس.\nللأماكن الخارجية والرطبة، الصحيح هو السمنت بورد.\nالاختيار الصح من البداية يوفّر عليك الإعادة.\nعندكم ملحق في السطح؟",
-   "first_comment": "ملحقكم بلوك ولا ألواح؟ 👇",
-   "whatsapp": "🏗️ ملحق السطح انتفخ؟\nالحل سمنت بورد مركّب صح\nاطلب فني من المنجز مجاناً",
-   "poll": "عندكم ملحق في السطح؟ ◀ إيه / ناوين",
+   "services": false,
+   "tiktok_caption": "الباب يصرّ كل ما فتحته؟ 🚪 الحل يمكن ياخذ دقيقة 👇",
+   "first_comment": "احفظ المقطع 👌",
    "hashtags": [
     "#المدينة_المنورة",
     "#المنجز",
-    "#سمنت_بورد",
-    "#ملاحق",
-    "#تشطيب"
-   ]
-  },
-  {
-   "id": "contractor-crew",
-   "trade": "كل الخدمات",
-   "topic": "مقاول ينقصه فني",
-   "reel": [
-    {
-     "text": "التسليم قرّب.. وينقصك فني",
-     "say": "عندك مشروع، والتسليم قرّب، وينقصك مبلّط أو دهّان.",
-     "icon": "calendar",
-     "key": "فني",
-     "label": "",
-     "broll": [
-      "construction site",
-      "renovation"
-     ],
-     "visual": "interior renovation work in progress",
-     "gen": "villa interior renovation in progress, stacked floor tiles, scaffolding, daylight"
-    },
-    {
-     "text": "كل يوم تأخير يكلّفك",
-     "say": "وكل يوم تأخير، يعني ضغط من العميل وخسارة من جيبك.",
-     "icon": "clock",
-     "key": "تأخير",
-     "label": "المشكلة",
-     "broll": [
-      "tiling",
-      "tile installation"
-     ],
-     "visual": "tiler laying floor tiles",
-     "trade": "تبليط",
-     "gen": "a man's hands laying large floor tiles with a trowel in an unfinished villa"
-    },
-    {
-     "text": "والبحث يضيّع يومك",
-     "say": "وتقضي يومك تتصل وتسأل، بدل ما تتابع الشغل.",
-     "icon": "phone",
-     "key": "يومك",
-     "label": "العاقبة",
-     "broll": [
-      "painter",
-      "paint roller"
-     ],
-     "visual": "painter rolling paint on a wall",
-     "trade": "دهان",
-     "gen": "half-painted villa interior wall with paint buckets and a roller"
-    },
-    {
-     "text": "فنيين من شبكة المنجز",
-     "say": "اكتب احتياجك في المنجز، ويتواصل معك فنيين من شبكتنا في المدينة.",
-     "icon": "check",
-     "key": "المنجز",
-     "label": "الحل",
-     "broll": [
-      "construction worker",
-      "builder"
-     ],
-     "visual": "construction workers on a building site",
-     "gen": "construction tools and materials organized at a villa site, hard hats"
-    },
-    {
-     "text": "اطلب فنيّك مجاناً من المنجز",
-     "say": "اطلب فنيّك مجاناً من المنجز. الرابط في البايو.",
-     "icon": "phone",
-     "key": "مجاناً"
-    }
-   ],
-   "facebook": "للمقاولين في المدينة 🏗️\nالتسليم قرّب، وينقصك مبلّط أو دهّان؟\nكل يوم تأخير يعني ضغط من العميل وخسارة من جيبك.\nاكتب احتياجك في المنجز، ويتواصل معك فنيين من شبكتنا.\nإيش أكثر تخصص تحتاجه في مشاريعك؟",
-   "first_comment": "أنت مقاول؟ إيش التخصص اللي ينقصك؟ 👇",
-   "whatsapp": "🏗️ مقاول وينقصك فني؟\nفنيين من شبكة المنجز في المدينة\nاطلب مجاناً",
-   "poll": "أكثر فني تحتاجه؟ ◀ مبلّط / دهّان",
-   "hashtags": [
-    "#المدينة_المنورة",
-    "#المنجز",
-    "#مقاولات",
-    "#مقاولين_المدينة",
-    "#عمالة"
+    "#صيانة_منزلية",
+    "#نجارة",
+    "#حيلة",
+    "#نصائح_منزلية"
    ]
   }
  ]
-    }
+}

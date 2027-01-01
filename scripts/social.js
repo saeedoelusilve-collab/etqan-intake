@@ -41,7 +41,7 @@ const TYPES = {
   6: { name: "قصة فني ما جاء", audience: "أصحاب البيوت", brief: "قصة قصيرة عن عناء البحث عن فني (مواعيد لا تُحترم، أرقام كثيرة، سعر يتغير) في تخصص اليوم، تنتهي بأن طلباً واحداً عبر المنجز وفّر هذا العناء", story: true },
   0: { name: "علامات خطر", audience: "أصحاب البيوت", brief: "علامتان مبكرتان في البيت تبدوان بسيطتين لكنهما تنذران بخسارة أو خطر، تُرويان كموقف يعيشه المشاهد" },
   1: { name: "الفنادق والشقق المفروشة", audience: "ملاك الفنادق والشقق الفندقية والمفروشة ومكاتب العقار", brief: "قصة غرفة معطلة في موسم الزوار: نزيل ينتظر، تقييم سيئ، إيراد يضيع؛ والحل فني من شبكة المنجز في أي تخصص بطلب واحد", story: true },
-  2: { name: "موقف طارئ", audience: "أصحاب البيوت", brief: "قصة عطل في أسوأ توقيت (حر الصيف، ضيوف، نهاية الأسبوع، الليل): ماذا تفعل في أول دقائق، ثم كيف تطلب الفني دون أن تضيع ساعات في الاتصالات", story: true },
+  2: { name: "موقف طارئ", audience: "أصحاب البيوت", brief: "قصة عطل في أسوأ توقيت (حر الصيف، برد الشتاء، نهاية الأسبوع، الليل): ماذا تفعل في أول دقائق، ثم كيف تطلب الفني دون أن تضيع ساعات في الاتصالات", story: true },
   3: { name: "خرافة تكلّفك", audience: "أصحاب البيوت", brief: "اعتقاد شائع يبدو صحيحاً لكنه يكلّف صاحبه مالاً، يُروى كموقف حدث لشخص، ثم الحقيقة المفاجئة" },
   4: { name: "المقاولون والمشاريع", audience: "المقاولون وأصحاب مشاريع التشطيب", brief: "قصة مشروع تأخر لأن عامل تخصص واحد لم يحضر، فتوقفت كل المراحل؛ والحل عمالة تشطيب من شبكة المنجز بطلب واحد", story: true },
   5: { name: "إعلان المنجز", audience: "كل أصحاب البيوت في المدينة", brief: "إعلان علامة عاطفي: ثلاثة مواقف سريعة لثلاثة أشخاص مختلفين في ثلاثة تخصصات، كلهم عانوا من البحث عن فني، والحل واحد: طلب واحد من المنجز", multi: true, story: true }
@@ -110,10 +110,10 @@ const PAINS = [
   "تتصل بخمسة أرقام من حراج وجروبات الواتساب وكل واحد يحولك على ثاني",
   "السعر يتغير بعد ما يبدأ الشغل، أو يطلب مبلغ زيارة قبل ما يشوف المشكلة",
   "شغل مستعجل يرجع يخرب بعد أسبوع وتعيد الدفع مرتين",
-  "العطل يجي في أسوأ وقت: حر الصيف، الضيوف جايين، نهاية الأسبوع، بالليل",
+  "العطل يجي في أسوأ وقت: حر الصيف، برد الشتاء، نهاية الأسبوع، بالليل",
   "ما تعرف مين تثق فيه، وتخاف تدخل أي أحد بيتك"
 ];
-const STORY = "صيغة القصة القصيرة الناجحة: شخصية (أنت أو شخص من المدينة باسم سعودي واضح أنه مثال) ← موقف محدد بالزمان والمكان ← تعقيد يزيد الضغط (من آلام الناس الحقيقية مع الفنيين) ← لحظة تحوّل: طلب واحد عبر المنجز ← نتيجة شعورية (راحة بال، وقت مع العائلة، بيت جاهز للضيوف). القصة تُقنع لأنها تشبه حياة المشاهد، لا لأنها تمدح الخدمة.";
+const STORY = "صيغة القصة القصيرة الناجحة: شخصية (أنت أو شخص من المدينة باسم سعودي واضح أنه مثال) ← موقف محدد بالزمان والمكان ← تعقيد يزيد الضغط (من آلام الناس الحقيقية مع الفنيين) ← لحظة تحوّل: طلب واحد عبر المنجز ← نتيجة شعورية (راحة بال، وقت مع العائلة، بيت مرتاح). القصة تُقنع لأنها تشبه حياة المشاهد، لا لأنها تمدح الخدمة.";
 
 const SERVICE_LIST = ["سباكة", "كهرباء", "تكييف", "أجهزة", "نجارة", "تبليط", "دهان", "جبس بورد", "سمنت بورد", "حدادة", "بناء"];
 
@@ -298,8 +298,8 @@ ${recent || "- لا يوجد"}
 25) منطق القصة: كل جملة لها فاعل واضح (مين سوّى إيش؟)، وكل مشهد نتيجة لما قبله، ولازم تظهر العاقبة الملموسة (بلاط انكسر، يوم ضاع، فلوس انصرفت مرتين) قبل الحل. لا تذكر أسماء أحياء بعينها، قل «في المدينة».
 26) text على الشاشة يلخّص فكرة say نفسها بكلمات قليلة، لا فكرة أخرى.
 27) استخدم كلمات أهل المدينة المألوفة فقط؛ إن شككت في كلمة عامية فاستخدم كلمة بيضاء يفهمها كل السعوديين.
-24) الإقناع يأتي من الصدق والتفاصيل الصغيرة المألوفة (صوت المكيف وهو يطفي، رسالة «جايك بعد العصر»، الضيوف على الباب)، لا من المديح.
-20) المشهد الأول يرسم موقفاً محدداً يراه المشاهد في رأسه (من؟ أين؟ متى؟) مثل: «الساعة عشرة بالليل، والضيوف بعد ساعة، والمكيف وقف». المخاطبة بصيغة «أنت» مباشرة.
+24) الإقناع يأتي من الصدق والتفاصيل الصغيرة المألوفة (صوت المكيف وهو يطفي، رسالة «جايك بعد العصر»، صوت النقطة بالليل)، لا من المديح.
+20) المشهد الأول يرسم موقفاً محدداً يراه المشاهد في رأسه (من؟ أين؟ متى؟) مثل: «الساعة عشرة بالليل، والسخان وقف، والعيال يبون يتروشون». المخاطبة بصيغة «أنت» مباشرة.
 21) ممنوع الوعود والادعاءات: «نضمن»، «ضمان»، «فوراً»، «خلال ساعة»، «معتمد»، «الأفضل»، «الأرخص»، «بلا غرامات»، «تطبيق». المنجز يوصلك بفنيين من شبكته، والطلب مجاني عبر الرابط في البايو، والفني يتواصل معك مباشرة — هذه فقط الوعود المسموحة.
 13) say نص يُقرأ بصوت معلّق إعلانات: جملة أو جملتان قصيرتان لكل مشهد (نَفَس واحد، 14 كلمة كحد أقصى)، تنتهي بنقطة أو علامة استفهام، وكل مشهد يبدأ بكلمة ربط تكمل ما قبله (لكن، والمشكلة، والحل، لذلك) لتصبح القصة متصلة. اكتب الأرقام بالكلمات.
 16) visual لكل مشهد عدا الأخير: جملة إنجليزية قصيرة تصف اللقطة المثالية بدقة (مثل: close-up of hands fixing a dripping faucet). يُفضّل لقطات الأيدي والأدوات والأشياء، لا وجوه الأشخاص.
@@ -449,7 +449,7 @@ function ideasPrompt(ctx) {
 - الجمهور: ${ctx.type.audience}
 - الموسم: ${ctx.season}${ctx.hijriSeason ? " | " + ctx.hijriSeason : ""}${ctx.occ ? " | " + ctx.occ : ""}
 
-المشاهد المستهدف: صاحب بيت في المدينة المنورة، عنده عائلة، صيفه فوق 45 درجة، يستقبل ضيوفاً وزواراً، تعب من فنيين لا يلتزمون أو يرفعون السعر، ويتصفح تيك توك وسناب بسرعة.
+المشاهد المستهدف: صاحب بيت في المدينة المنورة، عنده عائلة، صيفه فوق 45 درجة، تعب من فنيين لا يلتزمون أو يرفعون السعر، ويتصفح تيك توك وسناب بسرعة.
 
 ${facts.length ? "حقائق موثقة قوية (فكرة واحدة على الأقل يجب أن تُبنى على إحداها):\n" + facts.map(f => "- " + f).join("\n") : "لا توجد أرقام موثقة لهذا التخصص: لا تستخدم أي أرقام."}
 
@@ -469,7 +469,7 @@ ${ctx.type.story ? "اليوم يوم قصة: كل الأفكار الست يج�
 زوايا إضافية:
 ${ANGLES.map(a => "- " + a).join("\n")}
 
-شروط الفكرة القوية: محددة (شيء بعينه في البيت)، فيها عاقبة واضحة (مال، أمان، راحة العائلة، إحراج أمام الضيوف)، وفيها معلومة جديدة أو مفاجئة، وتنتهي بحاجة طبيعية لطلب فني.
+شروط الفكرة القوية: محددة (شيء بعينه في البيت)، فيها عاقبة واضحة (مال، أمان، راحة العائلة)، وفيها معلومة جديدة أو مفاجئة، وتنتهي بحاجة طبيعية لطلب فني.
 ممنوع: الأفكار الباهتة أو العامة (صوت بسيط، تزييت، تنظيف عادي، «تقلبات الجو»)، وتكرار هذه المواضيع الأخيرة:
 ${recent || "- لا يوجد"}
 ممنوع اختلاق أرقام أو إحصاءات أو شهادات عملاء.
@@ -507,19 +507,41 @@ async function pickIdea(ctx) {
 }
 
 const BANK_FILE = path.join(OUT, "bank.json");
+const BANK_USED = path.join(OUT, "bank_used.json");
 function fromBank(ctx) {
   if (/^(off|0|no|false)$/i.test(process.env.BANK || "")) return null;
   let items = [];
   try { items = JSON.parse(fs.readFileSync(BANK_FILE, "utf8")).items || []; } catch (e) { return null; }
-  const done = new Set(ctx.history.map(h => h.bank).filter(Boolean));
-  const e = items.find(x => x && x.id && !done.has(x.id) && Array.isArray(x.reel) && x.reel.length >= 4);
-  if (!e) { if (items.length) log("بنك السيناريوهات المعتمدة انتهى (" + items.length + ") — نرجع للتوليد الآلي"); return null; }
+  items = items.filter(x => x && x.id && ((Array.isArray(x.scenes) && x.scenes.length >= 3) || (Array.isArray(x.reel) && x.reel.length >= 4)));
+  if (!items.length) return null;
+  let used = {};
+  try { used = JSON.parse(fs.readFileSync(BANK_USED, "utf8")) || {}; } catch (e) {}
+  ctx.history.forEach(h => { if (h.bank && !used[h.bank]) used[h.bank] = h.date; });
+  // اللي ما انستخدم أولاً بالترتيب، وبعدين الأقدم استخداماً (تدوير تلقائي — ما نرجع للتوليد الآلي)
+  const fresh = items.filter(x => !used[x.id]);
+  const e = fresh.length ? fresh[0] : items.slice().sort((a, b) => String(used[a.id]).localeCompare(String(used[b.id])))[0];
+  used[e.id] = ctx.iso;
+  try { fs.writeFileSync(BANK_USED, JSON.stringify(used, null, 1), "utf8"); } catch (er) {}
   ctx.trade = e.trade || ctx.trade;
   ctx.bank = e.id;
+  log("من بنك المحتوى: «" + e.id + "» [" + (e.format || "story") + "] — " + e.topic + (fresh.length ? " (" + (fresh.length - 1) + " جديد متبقٍ)" : " (إعادة تدوير)"));
+  const label = ctx.trade === "كل الخدمات" ? "صيانة وتشطيب المنازل" : ctx.trade;
+  if (Array.isArray(e.scenes)) {
+    const full = e.scenes.map(x => Object.assign({ icon: "", key: "", label: "", broll: [], visual: "" }, x));
+    const shown = full.map(x => x.kind === "dict" ? x.phrase + " = " + x.meaning : x.text);
+    const cap = e.tiktok_caption || shown[0];
+    return {
+      topic: e.topic, hooks: [shown[0]], full: full, services: !!e.services,
+      reel: full.map((x, i) => ({ text: shown[i], say: x.say })),
+      snap: [shown[0], shown[1] || "", "المنجز — الرابط في البايو"], poll: e.poll || "",
+      facebook: cap + "\n\n" + (e.first_comment || ""), first_comment: e.first_comment || "",
+      tiktok_slides: shown, tiktok_caption: cap, whatsapp: cap,
+      haraj_title: (label + " في المدينة المنورة | المنجز").slice(0, 60),
+      hashtags: e.hashtags || ["#المدينة_المنورة", "#المنجز"], score: null, notes: "بنك المحتوى — " + (e.format || "")
+    };
+  }
   const r = e.reel.map(x => Object.assign({ icon: "", key: "", label: "", broll: "", visual: "" }, x));
   const first = String(e.facebook || "").split("\n")[0];
-  const label = ctx.trade === "كل الخدمات" ? "صيانة وتشطيب المنازل" : ctx.trade;
-  log("سيناريو معتمد من البنك: «" + e.id + "» — " + e.topic + " (" + (items.length - done.size - 1) + " متبقٍ)");
   return {
     topic: e.topic, hooks: [r[0].text], reel: r,
     snap: e.snap || [r[0].text, r[1].text, "اطلب فنيّك مجاناً من المنجز"],
@@ -762,6 +784,16 @@ function fb(t){var a=document.createElement("textarea");a.value=t;document.body.
   const html = render(c, ctx);
   fs.writeFileSync(path.join(OUT, "today.html"), html, "utf8");
   fs.writeFileSync(path.join(ARCHIVE, ctx.iso + ".html"), html.replace(/\.\.\/logo\.png/g, "../../logo.png"), "utf8");
+  if (c.full) {
+    const sc = c.full.slice(0, c.services ? 5 : 6);
+    if (c.services) sc.splice(sc.length - 1, 0, servicesScene(ctx, doy));
+    fs.writeFileSync(path.join(OUT, "reel.json"), JSON.stringify({ date: ctx.iso, trade: ctx.trade, scenes: sc }, null, 1), "utf8");
+    const hist0 = history.filter(x => x.date !== ctx.iso);
+    hist0.push({ date: ctx.iso, topic: c.topic, hook: (c.hooks || [])[0] || "", trade: ctx.trade, type: c.notes, angle: "", bank: ctx.bank || null, score: null });
+    fs.writeFileSync(HISTORY, JSON.stringify(hist0.slice(-60), null, 1), "utf8");
+    log("تم: social/today.html + reel.json + history.json");
+    return;
+  }
   const story = c.reel.slice(0, 5);
   if (story.length > 3) story.pop();
   const CTAS = VO === "fusha" ? [

@@ -484,6 +484,26 @@ def sfx():
         "-af", "highpass=f=500,lowpass=f=5000,volume=0.6", "-ac", "1", os.path.join(OUT, "whoosh.wav")])
     ff(["-f", "lavfi", "-i", "aevalsrc='0.4*(sin(2*PI*1318.5*t)+0.6*sin(2*PI*1975.5*t))*exp(-t*5)':s=%d:d=1.2" % SR,
         "-ac", "1", os.path.join(OUT, "ding.wav")])
+    ff(["-f", "lavfi", "-i", "aevalsrc='0.5*sin(2*PI*1800*t)*exp(-t*60)+0.3*(random(0)*2-1)*exp(-t*90)':s=%d:d=0.12" % SR,
+        "-af", "highpass=f=900", "-ac", "1", os.path.join(OUT, "tick.wav")])
+    ff(["-f", "lavfi", "-i", "aevalsrc='0.35*(sin(2*PI*880*t)*lt(t,0.14)+sin(2*PI*1318.5*t)*gte(t,0.12))*exp(-(t-0.12*gte(t,0.12))*6)':s=%d:d=0.9" % SR,
+        "-ac", "1", os.path.join(OUT, "correct.wav")])
+
+
+CD_WORDS = ("ثلاثة", "اثنين", "واحد")
+
+
+def cue_points(segs):
+    """أوقات تكتكة العد التنازلي في مشاهد الأسئلة، ووقت جرس الجواب الصحيح"""
+    ticks, rights = [], []
+    for s in segs:
+        if s.get("kind") == "quiz":
+            for w in s.get("words") or []:
+                if re.sub(r"[^\u0621-\u064A]", "", w["w"]) in CD_WORDS:
+                    ticks.append(s["start"] + w["s"])
+        if s.get("kind") == "reveal":
+            rights.append(s["start"] + 0.12)
+    return ticks, rights
 
 
 def main():
@@ -556,6 +576,13 @@ def main():
         ms = max(int((s["start"] - 0.22) * 1000), 0)
         filt.append("[%d:a]adelay=%d|%d,volume=0.45[w%d]" % (k, ms, ms, k))
         mix.append("[w%d]" % k)
+        k += 1
+    ticks, rights = cue_points(segs)
+    for tt, name, vol in [(x, "tick.wav", 0.55) for x in ticks] + [(x, "correct.wav", 0.5) for x in rights]:
+        inputs += ["-i", os.path.join(OUT, name)]
+        ms = max(int(tt * 1000), 0)
+        filt.append("[%d:a]adelay=%d|%d,volume=%.2f[c%d]" % (k, ms, ms, vol, k))
+        mix.append("[c%d]" % k)
         k += 1
     inputs += ["-i", os.path.join(OUT, "ding.wav")]
     ms = int((t + 0.35) * 1000)

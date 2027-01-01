@@ -1,0 +1,13 @@
+/img/t/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/img/h/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/fonts/*
+  Cache-Control: public, max-age=2592000
+/admin
+  X-Robots-Tag: noindex, nofollow
+  X-Frame-Options: DENY
+/quote
+  X-Robots-Tag: noindex, nofollow
+/dashboard
+  X-Robots-Tag: noindex, nofollow

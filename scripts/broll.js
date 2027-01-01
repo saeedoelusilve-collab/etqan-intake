@@ -366,7 +366,7 @@ async function freshUrl(it) {
 
   for (let i = 0; i < n - 1; i++) {
     const s = reel.scenes[i];
-    if (s.kind === "services") continue;
+    if (s.kind === "services" || s.nobg || s.kind === "dict" || s.kind === "comment") continue;
     if (Date.now() - T0 > SCENE_CAP) { log("تجاوزنا " + SCENE_CAP / 60000 + " دقيقة للمشاهد — نكمل من المكتبة فقط"); }
     const strade = s.trade || reel.trade;
     const tr = tinfo(strade);
