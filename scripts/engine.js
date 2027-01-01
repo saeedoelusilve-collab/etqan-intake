@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const BASE = "https://saeedoelusilve-collab.github.io/etqan-intake";
+const BASE = "https://almunjiz-eqy.pages.dev";
 const PORTAL = BASE + "/index.html";
 const ROOT = process.cwd();
 const PLAN = path.join(ROOT, "scripts", "plan.json");

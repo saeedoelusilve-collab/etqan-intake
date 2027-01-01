@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const SITE = "https://saeedoelusilve-collab.github.io/etqan-intake/home.html";
+const SITE = "https://almunjiz-eqy.pages.dev/home.html";
 const ROOT = process.cwd();
 const OUT = path.join(ROOT, "social");
 const ARCHIVE = path.join(OUT, "archive");
