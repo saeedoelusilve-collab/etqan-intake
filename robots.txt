@@ -40,4 +40,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://saeedoelusilve-collab.github.io/etqan-intake/sitemap.xml
+Sitemap: https://almunjiz-eqy.pages.dev/sitemap.xml

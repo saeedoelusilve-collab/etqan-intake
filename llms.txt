@@ -32,19 +32,19 @@
 
 ## الروابط
 
-- [الصفحة الرئيسية](https://saeedoelusilve-collab.github.io/etqan-intake/home.html): نظرة عامة على المنجز وكل التخصصات
-- [طلب فنيّ](https://saeedoelusilve-collab.github.io/etqan-intake/index.html): نموذج تقديم الطلب
-- [سباك في المدينة المنورة](https://saeedoelusilve-collab.github.io/etqan-intake/plumber.html): تسريبات، انسدادات، سخانات، تأسيس سباكة
-- [كهربائي في المدينة المنورة](https://saeedoelusilve-collab.github.io/etqan-intake/electrician.html): قواطع، تماس، إنارة، تمديدات
-- [فني تكييف في المدينة المنورة](https://saeedoelusilve-collab.github.io/etqan-intake/hvac.html): صيانة، فريون، تركيب مكيفات
-- [صيانة أجهزة كهربائية](https://saeedoelusilve-collab.github.io/etqan-intake/appliances.html): غسالات، ثلاجات، أفران
-- [نجار في المدينة المنورة](https://saeedoelusilve-collab.github.io/etqan-intake/carpenter.html): أبواب، دواليب، مطابخ خشبية
-- [مبلط في المدينة المنورة](https://saeedoelusilve-collab.github.io/etqan-intake/tiler.html): سيراميك، رخام، أرضيات
-- [دهان في المدينة المنورة](https://saeedoelusilve-collab.github.io/etqan-intake/painter.html): دهان داخلي، واجهات، ديكور
-- [جبس بورد في المدينة المنورة](https://saeedoelusilve-collab.github.io/etqan-intake/gypsum.html): أسقف معلقة، كرانيش، قواطع
-- [سمنت بورد في المدينة المنورة](https://saeedoelusilve-collab.github.io/etqan-intake/cementboard.html): واجهات، كلادينج، تكسية
-- [حداد في المدينة المنورة](https://saeedoelusilve-collab.github.io/etqan-intake/blacksmith.html): مظلات، أسوار، أبواب حديد
-- [بناء ولياسة في المدينة المنورة](https://saeedoelusilve-collab.github.io/etqan-intake/builder.html): جدران، ترميم، خرسانة
+- [الصفحة الرئيسية](https://almunjiz-eqy.pages.dev/home.html): نظرة عامة على المنجز وكل التخصصات
+- [طلب فنيّ](https://almunjiz-eqy.pages.dev/index.html): نموذج تقديم الطلب
+- [سباك في المدينة المنورة](https://almunjiz-eqy.pages.dev/plumber.html): تسريبات، انسدادات، سخانات، تأسيس سباكة
+- [كهربائي في المدينة المنورة](https://almunjiz-eqy.pages.dev/electrician.html): قواطع، تماس، إنارة، تمديدات
+- [فني تكييف في المدينة المنورة](https://almunjiz-eqy.pages.dev/hvac.html): صيانة، فريون، تركيب مكيفات
+- [صيانة أجهزة كهربائية](https://almunjiz-eqy.pages.dev/appliances.html): غسالات، ثلاجات، أفران
+- [نجار في المدينة المنورة](https://almunjiz-eqy.pages.dev/carpenter.html): أبواب، دواليب، مطابخ خشبية
+- [مبلط في المدينة المنورة](https://almunjiz-eqy.pages.dev/tiler.html): سيراميك، رخام، أرضيات
+- [دهان في المدينة المنورة](https://almunjiz-eqy.pages.dev/painter.html): دهان داخلي، واجهات، ديكور
+- [جبس بورد في المدينة المنورة](https://almunjiz-eqy.pages.dev/gypsum.html): أسقف معلقة، كرانيش، قواطع
+- [سمنت بورد في المدينة المنورة](https://almunjiz-eqy.pages.dev/cementboard.html): واجهات، كلادينج، تكسية
+- [حداد في المدينة المنورة](https://almunjiz-eqy.pages.dev/blacksmith.html): مظلات، أسوار، أبواب حديد
+- [بناء ولياسة في المدينة المنورة](https://almunjiz-eqy.pages.dev/builder.html): جدران، ترميم، خرسانة
 
 ## أسئلة شائعة
 
