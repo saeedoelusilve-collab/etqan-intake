@@ -1,54 +1,60 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "trade": "سباكة",
  "scenes": [
   {
-   "icon": "",
-   "key": "",
+   "icon": "thermo",
+   "key": "السخان",
    "label": "",
-   "broll": [
-    "dripping faucet",
-    "faucet"
-   ],
-   "visual": "close-up of a chrome faucet with a water drop falling into a white sink, moody light",
-   "kind": "quiz",
-   "series": "سؤال المنجز",
-   "text": "حنفية تنقّط نقطة كل ثانية.. كم لتر تهدر بالسنة؟",
-   "options": [
-    "١٬٠٠٠ لتر",
-    "٥٬٠٠٠ لتر",
-    "١١٬٠٠٠ لتر"
-   ],
-   "answer": 2,
-   "say": "حنفية تنقّط نقطة كل ثانية، كم لتر تهدر بالسنة؟ ألف؟ خمسة آلاف؟ ولا أحد عشر ألف؟ ثلاثة، اثنين، واحد.",
-   "gen": "close-up of a chrome faucet with a water drop falling into a white sink, moody light"
+   "broll": [],
+   "visual": "",
+   "text": "أنواع الناس لما يخرب السخان بالشتاء",
+   "say": "أنواع الناس لما يخرب السخان، في عز البرد.",
+   "gen": ""
   },
   {
-   "icon": "",
-   "key": "",
-   "label": "",
-   "broll": [
-    "water tap",
-    "sink"
-   ],
-   "visual": "water drops falling from a tap into a white basin, close-up",
-   "kind": "reveal",
-   "text": "قرابة ١١٬٠٠٠ لتر!",
-   "say": "قرابة أحد عشر ألف لتر بالسنة، حسب وكالة حماية البيئة الأمريكية.",
-   "gen": "water drops falling from a tap into a white basin, close-up"
+   "icon": "drop",
+   "key": "صحية»",
+   "label": "النوع ١",
+   "broll": [],
+   "visual": "",
+   "style": "head",
+   "text": "الأول: «عادي، الموية الباردة صحية»",
+   "say": "الأول: يقول عادي، الموية الباردة صحية، ويطلع من الحمام يرجف.",
+   "nobg": true
   },
   {
    "icon": "wrench",
-   "key": "صغيرة",
-   "label": "ليش؟",
-   "broll": [
-    "faucet repair",
-    "plumber"
-   ],
-   "visual": "a man's hands holding a small rubber washer next to a disassembled faucet",
-   "text": "والسبب غالباً جلدة صغيرة",
-   "say": "والغريب إن السبب غالباً جلدة صغيرة، ما تكلّف شي.",
-   "gen": "a man's hands holding a small rubber washer next to a disassembled faucet"
+   "key": "يوتيوب",
+   "label": "النوع ٢",
+   "broll": [],
+   "visual": "",
+   "style": "head",
+   "text": "الثاني: يفكّه من يوتيوب",
+   "say": "الثاني: يفتح يوتيوب، ويفك السخان بنفسه، ويطلع له برغي زايد.",
+   "nobg": true
+  },
+  {
+   "icon": "flame",
+   "key": "القدر",
+   "label": "النوع ٣",
+   "broll": [],
+   "visual": "",
+   "style": "head",
+   "text": "الثالث: يسخّن الموية في القدر",
+   "say": "الثالث: يرجع لأيام زمان، ويسخّن الموية في القدر.",
+   "nobg": true
+  },
+  {
+   "icon": "check",
+   "key": "المنجز",
+   "label": "النوع ٤",
+   "broll": [],
+   "visual": "",
+   "style": "head",
+   "text": "الرابع: يكتب طلبه في المنجز",
+   "say": "والرابع: يكتب طلبه في المنجز، والسبّاك يتواصل معه.",
+   "nobg": true
   },
   {
    "icon": "",
@@ -57,9 +63,9 @@
    "broll": [],
    "visual": "",
    "kind": "comment",
-   "text": "كم كان جوابك؟",
-   "comment": "قلت ألف.. طلعت أحد عشر ألف 😅",
-   "say": "كم كان جوابك قبل لا تعرف؟ قل لنا في التعليقات. وإذا عندك حنفية تنقّط، سبّاك المنجز في البايو."
+   "text": "وأنت أي نوع؟",
+   "comment": "أنا الثاني.. والبرغي للحين عندي 😂",
+   "say": "وأنت أي نوع؟ اعترف في التعليقات."
   }
  ]
 }
